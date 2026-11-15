@@ -224,7 +224,6 @@ var NAVTREEINDEX40 =
 "section-packages.html#autotoc_md3":[4,3],
 "section-packages.html#autotoc_md4":[4,4],
 "section-packages.html#autotoc_md5":[4,5],
-"section-packages.html#autotoc_md6":[4,6],
 "section-reference.html":[5],
 "section-start-here.html":[0],
 "section-working-on-deki.html":[6],
@@ -249,5 +248,6 @@ var NAVTREEINDEX40 =
 "struct_deki_1_1_alloc_context.html#ad1135b32d3c564f60c646e1414546902":[7,0,0,5,0],
 "struct_deki_1_1_alloc_context.html#ad1135b32d3c564f60c646e1414546902":[8,0,0,2,0],
 "struct_deki_1_1_asset_ref.html":[7,0,0,9],
-"struct_deki_1_1_asset_ref.html":[8,0,0,6]
+"struct_deki_1_1_asset_ref.html":[8,0,0,6],
+"struct_deki_1_1_asset_ref.html#a1029c62b4f588a353dbdd7fe69cc5661":[7,0,0,9,10]
 };

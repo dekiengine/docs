@@ -1,6 +1,5 @@
 var NAVTREEINDEX45 =
 {
-"struct_deki_editor_1_1_download_progress.html#a6a5b3eecb7e31277add12283d2f1515b":[7,0,2,48,3],
 "struct_deki_editor_1_1_download_progress.html#a6a5b3eecb7e31277add12283d2f1515b":[8,0,1,42,3],
 "struct_deki_editor_1_1_download_progress.html#a949dfad69feffe1f0038058565d72cef":[7,0,2,48,0],
 "struct_deki_editor_1_1_download_progress.html#a949dfad69feffe1f0038058565d72cef":[8,0,1,42,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX45 =
 "struct_deki_editor_1_1_fallback_def.html#a718cc57d9e67c08db16380fa9c9f1268":[7,0,2,58,0],
 "struct_deki_editor_1_1_fallback_def.html#a718cc57d9e67c08db16380fa9c9f1268":[8,0,1,52,0],
 "struct_deki_editor_1_1_feature_decision.html":[7,0,2,59],
-"struct_deki_editor_1_1_feature_decision.html":[8,0,1,53]
+"struct_deki_editor_1_1_feature_decision.html":[8,0,1,53],
+"struct_deki_editor_1_1_feature_decision.html#a22acf5312db1eb627da40e512347d794":[7,0,2,59,9]
 };

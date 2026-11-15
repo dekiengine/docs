@@ -41,8 +41,7 @@ var NAVTREE =
       [ "デバイスとプラットフォーム", "section-packages.html#autotoc_md31", null ],
       [ "ピンとバス", "section-packages.html#autotoc_md32", null ],
       [ "センサーとストレージ", "section-packages.html#autotoc_md33", null ],
-      [ "ネットワークと無線", "section-packages.html#autotoc_md34", null ],
-      [ "その他", "section-packages.html#autotoc_md35", null ]
+      [ "ネットワークと無線", "section-packages.html#autotoc_md34", null ]
     ] ],
     [ "リファレンス", "section-reference.html", "section-reference" ],
     [ "Deki の開発", "section-working-on-deki.html", "section-working-on-deki" ]

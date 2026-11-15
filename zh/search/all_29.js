@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['内存_0',['内存',['../guide-memory.html',1,'section-working-on-deki']]]
+  ['切换场景_0',['切换场景',['../guide-memory.html#autotoc_md10',1,'']]]
 ];

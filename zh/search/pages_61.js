@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['相机_0',['相机',['../guide-screens.html#autotoc_md22',1,'']]]
+  ['看懂数字_0',['看懂数字',['../guide-performance.html#autotoc_md21',1,'']]]
 ];

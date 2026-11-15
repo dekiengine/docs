@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['创建项目_0',['创建项目',['../guide-getting-started.html#guide-getting-started-create-a-project',1,'']]]
+  ['制作游戏_0',['制作游戏',['../section-making-a-game.html',1,'index']]]
 ];

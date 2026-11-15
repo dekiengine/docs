@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['切换场景_0',['切换场景',['../guide-memory.html#autotoc_md10',1,'']]]
+  ['创建项目_0',['创建项目',['../guide-getting-started.html#guide-getting-started-create-a-project',1,'']]]
 ];

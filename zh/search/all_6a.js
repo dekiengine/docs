@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['翻译对照表_0',['翻译对照表',['../guide-localization.html#guide-localization-translating-a-table',1,'']]]
+  ['自动选择的内容_0',['自动选择的内容',['../guide-performance.html#autotoc_md18',1,'']]]
 ];

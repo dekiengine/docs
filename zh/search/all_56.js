@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['概述_0',['概述',['../guide-font-system.html#guide-font-system-overview',1,'概述'],['../guide-sprite-system.html#guide-sprite-system-overview',1,'概述']]]
+  ['模拟设备_0',['模拟设备',['../guide-platforms.html#guide-platforms-simulating-a-device',1,'']]],
+  ['模板_1',['AssetRef&amp;lt;T&amp;gt; 模板',['../guide-asset-system.html#guide-asset-system-assetreft-template',1,'']]]
 ];

@@ -41,8 +41,7 @@ var NAVTREE =
       [ "设备与平台", "section-packages.html#autotoc_md31", null ],
       [ "引脚与总线", "section-packages.html#autotoc_md32", null ],
       [ "传感器与存储", "section-packages.html#autotoc_md33", null ],
-      [ "网络与无线电", "section-packages.html#autotoc_md34", null ],
-      [ "其他", "section-packages.html#autotoc_md35", null ]
+      [ "网络与无线电", "section-packages.html#autotoc_md34", null ]
     ] ],
     [ "参考", "section-reference.html", "section-reference" ],
     [ "参与 Deki 开发", "section-working-on-deki.html", "section-working-on-deki" ]

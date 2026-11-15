@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['放到设备上_0',['放到设备上',['../guide-getting-started.html#guide-getting-started-put-it-on-a-device',1,'']]],
-  ['放置只解析一次。没有回退。_1',['放置只解析一次。没有回退。',['../guide-memory.html#autotoc_md7',1,'']]]
+  ['数据手册不使用_20si，这没有问题_0',['数据手册不使用 SI，这没有问题',['../guide-units.html#guide-units-datasheets-do-not-use-si-and-that-is-fine',1,'']]],
+  ['数量在运行时变化时_1',['&lt;span class=&quot;tt&quot;&gt;Deki::Vector&amp;lt;T&amp;gt;&lt;/span&gt; - 数量在运行时变化时',['../guide-memory.html#autotoc_md13',1,'']]]
 ];

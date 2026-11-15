@@ -32,7 +32,6 @@ var NAVTREEINDEX1 =
 "section-packages.html#autotoc_md32":[4,3],
 "section-packages.html#autotoc_md33":[4,4],
 "section-packages.html#autotoc_md34":[4,5],
-"section-packages.html#autotoc_md35":[4,6],
 "section-reference.html":[5],
 "section-start-here.html":[0],
 "section-working-on-deki.html":[6],

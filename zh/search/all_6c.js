@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['表中的键类型_0',['表中的键类型',['../guide-asset-system.html#guide-asset-system-key-types-in-the-table',1,'']]],
-  ['表的两个版本_1',['表的两个版本',['../guide-asset-system.html#guide-asset-system-two-versions-of-the-table',1,'']]]
+  ['规则：guid_20始终表示“要从磁盘加载的文件”_0',['规则：&lt;span class=&quot;tt&quot;&gt;guid&lt;/span&gt; 始终表示“要从磁盘加载的文件”',['../guide-asset-system.html#guide-asset-system-rule-guid-always--the-file-to-load-from-disk',1,'']]],
+  ['规则_1',['规则',['../guide-memory.html#autotoc_md0',1,'规则'],['../guide-units.html#guide-units-the-rule',1,'规则']]],
+  ['规格_2',['规格',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-规格',1,'规格'],['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-规格',1,'规格'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-规格',1,'规格'],['../guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-规格',1,'规格'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-规格',1,'规格']]]
 ];

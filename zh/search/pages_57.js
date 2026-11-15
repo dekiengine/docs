@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['模拟设备_0',['模拟设备',['../guide-platforms.html#guide-platforms-simulating-a-device',1,'']]],
-  ['模板_1',['AssetRef&amp;lt;T&amp;gt; 模板',['../guide-asset-system.html#guide-asset-system-assetreft-template',1,'']]]
+  ['每次都由你选择_0',['区域 - 每次都由你选择',['../guide-memory.html#autotoc_md3',1,'']]],
+  ['每种屏幕看到什么_1',['每种屏幕看到什么',['../guide-screens.html#autotoc_md23',1,'']]]
 ];

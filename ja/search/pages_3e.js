@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['メモリの行き先を調べる_0',['メモリの行き先を調べる',['../guide-memory.html#autotoc_md9',1,'']]],
-  ['メモリ_1',['メモリ',['../guide-memory.html',1,'section-working-on-deki']]]
+  ['ラベルは自動で書かれる_0',['&lt;span class=&quot;tt&quot;&gt;AllocContext&lt;/span&gt; - ラベルは自動で書かれる',['../guide-memory.html#autotoc_md11',1,'']]]
 ];

@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['注册（编辑器）_0',['GUID 注册（编辑器）',['../guide-sprite-system.html#guide-sprite-system-guid-registration-editor',1,'']]],
-  ['注册_1',['注册',['../guide-font-system.html#guide-font-system-registration',1,'']]]
+  ['游戏写入的文件_0',['游戏写入的文件',['../guide-platforms.html#guide-platforms-files-the-game-writes',1,'']]],
+  ['游戏逻辑_1',['游戏逻辑',['../section-packages.html#autotoc_md30',1,'']]]
 ];

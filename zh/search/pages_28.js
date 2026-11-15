@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['其他_0',['其他',['../section-packages.html#autotoc_md35',1,'']]]
+  ['内存_0',['内存',['../guide-memory.html',1,'section-working-on-deki']]]
 ];

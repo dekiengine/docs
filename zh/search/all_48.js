@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['恢复_0',['恢复',['../guide-project-layout.html#guide-project-layout-recovery',1,'']]]
+  ['接下来_0',['接下来',['../guide-getting-started.html#guide-getting-started-where-to-go-next',1,'']]]
 ];

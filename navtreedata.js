@@ -49,8 +49,7 @@ var NAVTREE =
       [ "Devices and platforms", "section-packages.html#autotoc_md2", null ],
       [ "Pins and buses", "section-packages.html#autotoc_md3", null ],
       [ "Sensors and storage", "section-packages.html#autotoc_md4", null ],
-      [ "Networks and radio", "section-packages.html#autotoc_md5", null ],
-      [ "Other", "section-packages.html#autotoc_md6", null ]
+      [ "Networks and radio", "section-packages.html#autotoc_md5", null ]
     ] ],
     [ "Reference", "section-reference.html", "section-reference" ],
     [ "Working on Deki", "section-working-on-deki.html", "section-working-on-deki" ],

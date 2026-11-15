@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['次に読むもの_0',['次に読むもの',['../guide-getting-started.html#guide-getting-started-where-to-go-next',1,'']]]
+  ['毎回あなたが選ぶ_0',['領域 - 毎回あなたが選ぶ',['../guide-memory.html#autotoc_md3',1,'']]]
 ];
