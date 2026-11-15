@@ -112,7 +112,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.40.0</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.40.1</span>
    </div>
    <div id="projectbrief">Modular C++ 2D engine for embedded displays and desktop</div>
   </td>
@@ -210,7 +210,7 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:afda264ca500f002148faba9e0e3f82fa" id="r_afda264ca500f002148faba9e0e3f82fa"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespace_deki_editor.html#afda264ca500f002148faba9e0e3f82fa">DekiEditor::AtBuildPriority</a> (const std::string &amp;shellLine)</td></tr>
-<tr class="memdesc:afda264ca500f002148faba9e0e3f82fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shell line run at build priority where the process cannot be lowered before it starts (popen): <span class="tt">nice -n 10 /bin/sh -c '&lt;line&gt;'</span>.  <br /></td></tr>
+<tr class="memdesc:afda264ca500f002148faba9e0e3f82fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shell line run at build priority where the process cannot be lowered before it starts (popen): <span class="tt">nice -n 10 /bin/sh -c '&lt;line&gt;'</span>, with the job count of WithBuildJobs.  <br /></td></tr>
 <tr class="memitem:a383b7bdae23fe03f110cc0f27d30d80b" id="r_a383b7bdae23fe03f110cc0f27d30d80b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_deki_editor.html#a383b7bdae23fe03f110cc0f27d30d80b">DekiEditor::BuildJobCount</a> ()</td></tr>
 <tr class="memdesc:a383b7bdae23fe03f110cc0f27d30d80b"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many compile jobs a build starting now should run: one per core, but no more than free memory holds, and at least one.  <br /></td></tr>
 <tr class="memitem:a47c0a0ee2211584fe195adc8e4f6a5b6" id="r_a47c0a0ee2211584fe195adc8e4f6a5b6"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="namespace_deki_editor.html#a47c0a0ee2211584fe195adc8e4f6a5b6">DekiEditor::BuildPriorityFlag</a> ()</td></tr>
@@ -218,7 +218,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a6c024f63549d4acba558b700cf5c72df" id="r_a6c024f63549d4acba558b700cf5c72df"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_deki_editor.html#a6c024f63549d4acba558b700cf5c72df">DekiEditor::LowerBuildPriority</a> ()</td></tr>
 <tr class="memdesc:a6c024f63549d4acba558b700cf5c72df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lowers the calling process's priority.  <br /></td></tr>
 <tr class="memitem:ab3f4b414ad1fc57d9d1e1899fd2590cc" id="r_ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_deki_editor.html#ab3f4b414ad1fc57d9d1e1899fd2590cc">DekiEditor::PrepareBuildJobs</a> ()</td></tr>
-<tr class="memdesc:ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) to <a class="el" href="namespace_deki_editor.html#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a> for the processes this one starts next.  <br /></td></tr>
+<tr class="memdesc:ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows: sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) to <a class="el" href="namespace_deki_editor.html#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a> for the processes this one starts next.  <br /></td></tr>
+<tr class="memitem:ae441528a88cea7dd263265c34150df25" id="r_ae441528a88cea7dd263265c34150df25"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespace_deki_editor.html#ae441528a88cea7dd263265c34150df25">DekiEditor::WithBuildJobs</a> (const std::string &amp;shellLine)</td></tr>
+<tr class="memdesc:ae441528a88cea7dd263265c34150df25"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shell line that runs with the job count of PrepareBuildJobs: <span class="tt">export CMAKE_BUILD_PARALLEL_LEVEL=&lt;n&gt; IDF_PY_BUILD_JOBS=&lt;n&gt;; &lt;line&gt;</span>, leaving out a variable the user set.  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

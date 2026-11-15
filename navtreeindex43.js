@@ -1,5 +1,6 @@
 var NAVTREEINDEX43 =
 {
+"struct_deki_1_1_texture2_d_1_1_header.html#a961a9cf4834e1335d18d932a79b91c83":[7,0,0,67,0,5],
 "struct_deki_1_1_texture2_d_1_1_header.html#a961a9cf4834e1335d18d932a79b91c83":[8,0,0,64,0,5],
 "struct_deki_1_1_texture2_d_1_1_header.html#ab00eb8ae4018397f9f2107fda4c47516":[7,0,0,67,0,7],
 "struct_deki_1_1_texture2_d_1_1_header.html#ab00eb8ae4018397f9f2107fda4c47516":[8,0,0,64,0,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX43 =
 "struct_deki_editor_1_1_asset_picker_entry.html#ac818835b150a5fa6bdb7e9232f12842c":[7,0,2,18,8],
 "struct_deki_editor_1_1_asset_picker_entry.html#ac818835b150a5fa6bdb7e9232f12842c":[8,0,1,12,8],
 "struct_deki_editor_1_1_asset_picker_entry.html#ad152a5f05f26c800baba4d385e9df50f":[7,0,2,18,1],
-"struct_deki_editor_1_1_asset_picker_entry.html#ad152a5f05f26c800baba4d385e9df50f":[8,0,1,12,1],
-"struct_deki_editor_1_1_asset_picker_entry.html#ae5760200c07cf6bb563f63f3d0155c51":[7,0,2,18,6]
+"struct_deki_editor_1_1_asset_picker_entry.html#ad152a5f05f26c800baba4d385e9df50f":[8,0,1,12,1]
 };

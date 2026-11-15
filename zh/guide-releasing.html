@@ -113,7 +113,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.40.0</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.40.1</span>
    </div>
    <div id="projectbrief">面向嵌入式显示屏和桌面的模块化 C++ 2D 引擎</div>
   </td>
@@ -212,7 +212,7 @@ The promise to current users</h1>
 <li><b>A package releases only when it changed.</b> An unchanged package keeps its version and its <span class="tt">minEngine</span>, and keeps working with the new editor.</li>
 <li><b><span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> moves only when a release breaks packages</b> (a <span class="tt">kDekiReflectionAbiVersion</span> bump, or a change to what packages compile against). Moving it makes every older package refuse to load, so every package must then release with it.</li>
 <li><b>A package that needs something new says so in <span class="tt">minEngine</span>.</b> <span class="tt">requires</span> names packages but no versions, so <span class="tt">minEngine</span> is what stops an older editor from mixing a new package with old ones and failing to compile with nothing naming the cause. An editor that is too old refuses the package with "needs engine X or newer" instead.</li>
-<li><b>The editor goes out before the packages that need it</b>, and the registry last, so that message always has a download to point at.</li>
+<li><b>The editor goes out before the packages that need it</b>, and the registry after them, so that message always has a download to point at. A release that moves <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> cannot keep this fully; see 4.3.</li>
 </ol>
 <p>And one for whoever adds a package:</p>
 <ol type="1">
@@ -327,12 +327,13 @@ dry_run=true</span>.</p>
 <li><span class="tt">python tools/ci/check_version.py --tag X.Y.Z</span> must pass.</li>
 <li>Commit <span class="tt">X.Y.Z</span>, tag <span class="tt">X.Y.Z</span>, then push master and then the tag.</li>
 </ol>
-<p>The tag starts <span class="tt">.github/workflows/release.yml</span>. It builds the Windows and Linux archives and publishes the GitHub release <b>Deki Editor X.Y.Z</b>.</p>
+<p>The tag starts <span class="tt">.github/workflows/release.yml</span>. It builds the Windows, Linux and macOS archives, builds a new project with each, and publishes the GitHub release <b>Deki Editor X.Y.Z</b>.</p>
+<p><b>When <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> moved (rule 3), the new-project jobs fail until the registry is pushed.</b> <span class="tt">--new-project</span> installs the starter's packages from the public registry, which still lists the last release's, and the new editor refuses every one ("this editor needs X.Y.Z or newer"). So for such a release, do not wait here: go on with 4.4 and 4.5, then run the failed jobs again (<span class="tt">gh run rerun &lt;run id&gt; --failed</span>), and the release publishes. For those minutes the registry offers packages that need an editor nobody can download yet, so keep them short: have the package commits and the registry entries ready before tagging the editor. 0.40.0 went out this way.</p>
 <ul class="check">
-<li class="unchecked"><b>Wait for it to go green</b> before going on: <span class="tt">gh run watch</span> or the Actions tab.</li>
+<li class="unchecked"><b>Wait for it to go green</b> before going on: <span class="tt">gh run watch</span> or the Actions tab. When rule 3 applies, it goes green only after 4.5.</li>
 </ul>
 <ul class="check">
-<li class="unchecked"><b>Check the release</b> has both archives and their <span class="tt">.sha256</span> files.</li>
+<li class="unchecked"><b>Check the release</b> has all three archives and their <span class="tt">.sha256</span> files.</li>
 </ul>
 <p>If it fails, fix on master and run the workflow again for the same tag (<span class="tt">workflow_dispatch</span>, input <span class="tt">tag</span>). Never move a published tag; release a patch instead.</p>
 <h2 class="doxsection"><a class="anchor" id="guide-releasing-44-the-packages"></a>
@@ -351,7 +352,7 @@ dry_run=true</span>.</p>
 <p><b>A new package</b> first needs its repository at <span class="tt">dekiengine/&lt;id&gt;</span>. Create it public with a description, add it as <span class="tt">origin</span>, and push master. Its first release is the current <span class="tt">X.Y.Z</span>.</p>
 <h2 class="doxsection"><a class="anchor" id="guide-releasing-45-the-registry"></a>
 4.5 The registry</h2>
-<p>The registry is what users see, and a push to its master publishes at once, so it comes last.</p>
+<p>The registry is what users see, and a push to its master publishes at once, so it comes after the editor and the packages. When rule 3 applies, it comes before the editor's release is published (4.3).</p>
 <ol type="1">
 <li><b>For each releasing package, <span class="tt">deki-registry/packages/&lt;id&gt;.json</span>:</b><ul>
 <li>append <span class="tt">X.Y.Z</span> to <span class="tt">versions</span></li>

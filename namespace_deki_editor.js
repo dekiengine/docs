@@ -450,6 +450,7 @@ var namespace_deki_editor =
     [ "TrLabel", "namespace_deki_editor.html#a14bf080281126c993788ed44ec8ff2fd", null ],
     [ "TrMark", "namespace_deki_editor.html#aa961893c51e42ffce16bfeb741a0f7eb", null ],
     [ "UpdatePlatformFromPackage", "namespace_deki_editor.html#ad54788a5aca4084bc8ad50df803b3d62", null ],
+    [ "WithBuildJobs", "namespace_deki_editor.html#ae441528a88cea7dd263265c34150df25", null ],
     [ "WriteTextureTarget", "namespace_deki_editor.html#aef9a71605689871d2390a59b9d0178cb", null ],
     [ "g_FontDisplay", "namespace_deki_editor.html#ae17f27d7625f2b0a890d3f0e09f0fd7d", null ],
     [ "g_FontDisplaySmall", "namespace_deki_editor.html#ab3a9b61187a791764db3ae792967845d", null ],

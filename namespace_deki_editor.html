@@ -112,7 +112,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.40.0</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.40.1</span>
    </div>
    <div id="projectbrief">Modular C++ 2D engine for embedded displays and desktop</div>
   </td>
@@ -569,7 +569,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a3d43decea579881a3d86911197b6b9fe" id="r_a3d43decea579881a3d86911197b6b9fe"><td class="memItemLeft"><a class="el" href="#ac588badb739acc637ed497ed903d588c">AdoptPlatformResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3d43decea579881a3d86911197b6b9fe">AdoptPlatformTemplate</a> (const std::string &amp;projectPath, const std::string &amp;platformId, std::string &amp;detail)</td></tr>
 <tr class="memdesc:a3d43decea579881a3d86911197b6b9fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes <span class="tt">platformId</span> the project's own, copying a template if needed.  <br /></td></tr>
 <tr class="memitem:afda264ca500f002148faba9e0e3f82fa" id="r_afda264ca500f002148faba9e0e3f82fa"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#afda264ca500f002148faba9e0e3f82fa">AtBuildPriority</a> (const std::string &amp;shellLine)</td></tr>
-<tr class="memdesc:afda264ca500f002148faba9e0e3f82fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shell line run at build priority where the process cannot be lowered before it starts (popen): <span class="tt">nice -n 10 /bin/sh -c '&lt;line&gt;'</span>.  <br /></td></tr>
+<tr class="memdesc:afda264ca500f002148faba9e0e3f82fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shell line run at build priority where the process cannot be lowered before it starts (popen): <span class="tt">nice -n 10 /bin/sh -c '&lt;line&gt;'</span>, with the job count of WithBuildJobs.  <br /></td></tr>
 <tr class="memitem:ac55330ea1b1ccb3bc8048c0adb2a56de" id="r_ac55330ea1b1ccb3bc8048c0adb2a56de"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac55330ea1b1ccb3bc8048c0adb2a56de">AtomicWriteFile</a> (const std::string &amp;path, std::string_view content, std::string &amp;err, bool durable=true)</td></tr>
 <tr class="memdesc:ac55330ea1b1ccb3bc8048c0adb2a56de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replaces <span class="tt">path</span> with <span class="tt">content</span> atomically: writes a sibling <span class="tt">.tmp</span> file and renames it over the destination, so a crash mid-write cannot leave a partial file.  <br /></td></tr>
 <tr class="memitem:a7c6641c79133712f76c0a4f37570c0ff" id="r_a7c6641c79133712f76c0a4f37570c0ff"><td class="memItemLeft"><a class="el" href="#a8c67ad30b594830135ad4b626be3c7cc">TextureFormat</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7c6641c79133712f76c0a4f37570c0ff">AutomaticTextureFormat</a> (<a class="el" href="namespace_deki.html#adf997e436efe620d60266910d8f63061">Deki::ColorFormat</a> screen, bool hasAlpha)</td></tr>
@@ -717,7 +717,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a4dd3953d577702c03f364b774a77bda9"><td class="mdescLeft">&#160;</td><td class="mdescRight">A platform as JSON text, in the one form SavePlatformToFile writes.  <br /></td></tr>
 <tr class="memitem:a462fb0492dc13176c92ee2295328e39a" id="r_a462fb0492dc13176c92ee2295328e39a"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a462fb0492dc13176c92ee2295328e39a">PlatformToJson</a> (const <a class="el" href="struct_deki_editor_1_1_platform_config.html">PlatformConfig</a> &amp;config)</td></tr>
 <tr class="memitem:ab3f4b414ad1fc57d9d1e1899fd2590cc" id="r_ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab3f4b414ad1fc57d9d1e1899fd2590cc">PrepareBuildJobs</a> ()</td></tr>
-<tr class="memdesc:ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) to <a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a> for the processes this one starts next.  <br /></td></tr>
+<tr class="memdesc:ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows: sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) to <a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a> for the processes this one starts next.  <br /></td></tr>
 <tr class="memitem:af18534023fdadcb9ccefba86f67dc8af" id="r_af18534023fdadcb9ccefba86f67dc8af"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af18534023fdadcb9ccefba86f67dc8af">PrepareToolchainPath</a> ()</td></tr>
 <tr class="memdesc:af18534023fdadcb9ccefba86f67dc8af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows: puts <a class="el" href="#a2a9ff5b6807e82ffeb9cb0b77e730b34" title="Windows: the folder of the GNU toolchain projects are built with - the bundled toolchain&#39;s bin/,...">ToolchainBinDir()</a> at the front of this process's PATH unless it is on PATH already.  <br /></td></tr>
 <tr class="memitem:a6013ce82ec2c232030428377072f6e1a" id="r_a6013ce82ec2c232030428377072f6e1a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6013ce82ec2c232030428377072f6e1a">PreserveTargetRequirements</a> (const std::string &amp;scenePath, const nlohmann::json &amp;before)</td></tr>
@@ -861,6 +861,8 @@ Functions</h2></td></tr>
 <tr class="memitem:aa961893c51e42ffce16bfeb741a0f7eb" id="r_aa961893c51e42ffce16bfeb741a0f7eb"><td class="memItemLeft">constexpr const char *&#160;</td><td class="memItemRight"><a class="el" href="#aa961893c51e42ffce16bfeb741a0f7eb">TrMark</a> (const char *english)</td></tr>
 <tr class="memdesc:aa961893c51e42ffce16bfeb741a0f7eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks English text for translation where it is written, in a table of labels, without translating it: whatever shows it later passes it to <a class="el" href="#ab11cfb43b16d957e5c43123520cac074" title="english in the current language, or english itself when there is no translation.">Tr()</a>.  <br /></td></tr>
 <tr class="memitem:ad54788a5aca4084bc8ad50df803b3d62" id="r_ad54788a5aca4084bc8ad50df803b3d62"><td class="memItemLeft"><a class="el" href="struct_deki_editor_1_1_platform_sync_result.html">PlatformSyncResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad54788a5aca4084bc8ad50df803b3d62">UpdatePlatformFromPackage</a> (const std::string &amp;projectPath, const std::string &amp;platformId)</td></tr>
+<tr class="memitem:ae441528a88cea7dd263265c34150df25" id="r_ae441528a88cea7dd263265c34150df25"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ae441528a88cea7dd263265c34150df25">WithBuildJobs</a> (const std::string &amp;shellLine)</td></tr>
+<tr class="memdesc:ae441528a88cea7dd263265c34150df25"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shell line that runs with the job count of PrepareBuildJobs: <span class="tt">export CMAKE_BUILD_PARALLEL_LEVEL=&lt;n&gt; IDF_PY_BUILD_JOBS=&lt;n&gt;; &lt;line&gt;</span>, leaving out a variable the user set.  <br /></td></tr>
 <tr class="memitem:aef9a71605689871d2390a59b9d0178cb" id="r_aef9a71605689871d2390a59b9d0178cb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aef9a71605689871d2390a59b9d0178cb">WriteTextureTarget</a> (nlohmann::json &amp;tex, const std::string &amp;platformId, const <a class="el" href="struct_deki_editor_1_1_texture_target_settings.html">TextureTargetSettings</a> &amp;t)</td></tr>
 <tr class="memdesc:aef9a71605689871d2390a59b9d0178cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one target's values into <span class="tt">settings.texture</span>, always in the object form.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -1660,8 +1662,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>A shell line run at build priority where the process cannot be lowered before it starts (popen): <span class="tt">nice -n 10 /bin/sh -c '&lt;line&gt;'</span>. </p>
-<p>The line as it is on Windows, which uses BuildPriorityFlag instead. </p>
+<p>A shell line run at build priority where the process cannot be lowered before it starts (popen): <span class="tt">nice -n 10 /bin/sh -c '&lt;line&gt;'</span>, with the job count of WithBuildJobs. </p>
+<p>The line as it is on Windows, which uses BuildPriorityFlag and PrepareBuildJobs instead. </p>
 
 </div>
 </div>
@@ -3730,8 +3732,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) to <a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a> for the processes this one starts next. </p>
-<p>A value the user set before the editor started is left alone. </p>
+<p>Windows: sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) to <a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a> for the processes this one starts next. </p>
+<p>A value the user set before the editor started is left alone.</p>
+<p>Does nothing elsewhere. There, setenv while another thread reads the environment can crash that thread (SDL_Init copies it at startup), so the count goes into the shell line instead: WithBuildJobs and AtBuildPriority. </p>
 
 </div>
 </div>
@@ -5972,6 +5975,26 @@ children" are different questions here, and pairing on the wrong one is an easy 
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae441528a88cea7dd263265c34150df25" name="ae441528a88cea7dd263265c34150df25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae441528a88cea7dd263265c34150df25">&#9670;&#160;</a></span>WithBuildJobs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string DekiEditor::WithBuildJobs </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>shellLine</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>A shell line that runs with the job count of PrepareBuildJobs: <span class="tt">export CMAKE_BUILD_PARALLEL_LEVEL=&lt;n&gt; IDF_PY_BUILD_JOBS=&lt;n&gt;; &lt;line&gt;</span>, leaving out a variable the user set. </p>
+<p>The line as it is on Windows. </p>
 
 </div>
 </div>

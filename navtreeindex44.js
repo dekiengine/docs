@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"struct_deki_editor_1_1_asset_picker_entry.html#ae5760200c07cf6bb563f63f3d0155c51":[7,0,2,18,6],
 "struct_deki_editor_1_1_asset_picker_entry.html#ae5760200c07cf6bb563f63f3d0155c51":[8,0,1,12,6],
 "struct_deki_editor_1_1_asset_picker_entry.html#afbbc5dd8399269f3b888f7e3cbfbf070":[7,0,2,18,4],
 "struct_deki_editor_1_1_asset_picker_entry.html#afbbc5dd8399269f3b888f7e3cbfbf070":[8,0,1,12,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "struct_deki_editor_1_1_download_progress.html#a44380cfbb92594b0d0d620aef3ceb560":[7,0,2,48,4],
 "struct_deki_editor_1_1_download_progress.html#a44380cfbb92594b0d0d620aef3ceb560":[8,0,1,42,4],
 "struct_deki_editor_1_1_download_progress.html#a5522df7f837849e1e62c6b4d28a72d63":[7,0,2,48,1],
-"struct_deki_editor_1_1_download_progress.html#a5522df7f837849e1e62c6b4d28a72d63":[8,0,1,42,1],
-"struct_deki_editor_1_1_download_progress.html#a6a5b3eecb7e31277add12283d2f1515b":[7,0,2,48,3]
+"struct_deki_editor_1_1_download_progress.html#a5522df7f837849e1e62c6b4d28a72d63":[8,0,1,42,1]
 };

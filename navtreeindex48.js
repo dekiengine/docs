@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"struct_deki_editor_1_1_texture_settings.html#acdced4691f79e5db20e2203173f5afb5":[7,0,2,97,3],
 "struct_deki_editor_1_1_texture_settings.html#acdced4691f79e5db20e2203173f5afb5":[8,0,1,91,3],
 "struct_deki_editor_1_1_texture_settings.html#ad10b1e9aa5f0ba82b7db100b38fab73b":[7,0,2,97,6],
 "struct_deki_editor_1_1_texture_settings.html#ad10b1e9aa5f0ba82b7db100b38fab73b":[8,0,1,91,6],

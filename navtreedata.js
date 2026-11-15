@@ -124,7 +124,7 @@ var NAVTREEINDEX =
 "guide-components.html#guide-components-fields-in-the-inspector",
 "namespace_deki.html#a12d52725300eb20f76a0597fc3e32df4a675714e2978e42bb70d853ddbd95fb9e",
 "namespace_deki_editor.html#a137e92304ddda1f66b0a1bf3c7163a44",
-"namespace_deki_editor.html#ae44591c5c46a48f5fa9dc1f6329a4bae",
+"namespace_deki_editor.html#ae441528a88cea7dd263265c34150df25",
 "struct_deki_1_1_asset_ref.html#a1029c62b4f588a353dbdd7fe69cc5661",
 "struct_deki_1_1_memory_1_1_region.html#a2743bf0294172086e9384cd82f12c87a",
 "struct_deki_1_1_texture2_d_1_1_header.html#a961a9cf4834e1335d18d932a79b91c83",
