@@ -1,4 +1,4 @@
-var section_making_a_game =
+var section_guides =
 [
     [ "Components", "guide-components.html", [
       [ "A small one", "guide-components.html#guide-components-a-small-one", null ],
@@ -58,28 +58,28 @@ var section_making_a_game =
       [ "Use one", "guide-assets.html#guide-assets-use-one", null ],
       [ "Different settings per device", "guide-assets.html#guide-assets-different-settings-per-device", null ]
     ] ],
-    [ "画面", "guide-screens.html", [
-      [ "カメラ", "guide-screens.html#autotoc_md22", null ],
-      [ "各画面に映る範囲", "guide-screens.html#autotoc_md23", null ],
-      [ "画面に固定する", "guide-screens.html#autotoc_md24", null ],
-      [ "レシピ", "guide-screens.html#autotoc_md25", null ],
-      [ "プレビュー", "guide-screens.html#autotoc_md26", null ],
-      [ "カラーフォーマット", "guide-screens.html#autotoc_md27", null ],
-      [ "デバイス上では", "guide-screens.html#autotoc_md28", null ]
+    [ "화면", "guide-screens.html", [
+      [ "카메라", "guide-screens.html#autotoc_md22", null ],
+      [ "각 화면에 보이는 것", "guide-screens.html#autotoc_md23", null ],
+      [ "화면에 고정하기", "guide-screens.html#autotoc_md24", null ],
+      [ "레시피", "guide-screens.html#autotoc_md25", null ],
+      [ "미리보기", "guide-screens.html#autotoc_md26", null ],
+      [ "색상 포맷", "guide-screens.html#autotoc_md27", null ],
+      [ "장치에서", "guide-screens.html#autotoc_md28", null ]
     ] ],
-    [ "単位", "guide-units.html", [
-      [ "ルール", "guide-units.html#guide-units-the-rule", null ],
-      [ "保存されるもの", "guide-units.html#guide-units-what-is-stored", [
-        [ "時間に 2 つの決まりがある理由", "guide-units.html#guide-units-why-time-has-two-conventions", null ]
+    [ "단위", "guide-units.html", [
+      [ "규칙", "guide-units.html#guide-units-the-rule", null ],
+      [ "저장되는 것", "guide-units.html#guide-units-what-is-stored", [
+        [ "시간에 두 가지 규약이 있는 이유", "guide-units.html#guide-units-why-time-has-two-conventions", null ]
       ] ],
-      [ "データシートは SI を使わないが、それで問題ない", "guide-units.html#guide-units-datasheets-do-not-use-si-and-that-is-fine", null ],
-      [ "表示の変換", "guide-units.html#guide-units-display-conversion", null ],
-      [ "プロパティに単位を付ける", "guide-units.html#guide-units-adding-a-unit-to-a-property", null ]
+      [ "데이터시트는 SI를 쓰지 않으며, 그래도 괜찮습니다", "guide-units.html#guide-units-datasheets-do-not-use-si-and-that-is-fine", null ],
+      [ "표시 변환", "guide-units.html#guide-units-display-conversion", null ],
+      [ "프로퍼티에 단위 추가하기", "guide-units.html#guide-units-adding-a-unit-to-a-property", null ]
     ] ],
-    [ "言語", "guide-localization.html", [
-      [ "表を翻訳する", "guide-localization.html#guide-localization-translating-a-table", null ],
-      [ "コードでテキストを表示する", "guide-localization.html#guide-localization-showing-text-in-code", null ],
-      [ "パッケージ自身の名前", "guide-localization.html#guide-localization-a-packages-own-names", null ],
-      [ "フォント", "guide-localization.html#guide-localization-fonts", null ]
+    [ "언어", "guide-localization.html", [
+      [ "테이블 번역하기", "guide-localization.html#guide-localization-translating-a-table", null ],
+      [ "코드에서 텍스트 표시하기", "guide-localization.html#guide-localization-showing-text-in-code", null ],
+      [ "패키지 고유의 이름", "guide-localization.html#guide-localization-a-packages-own-names", null ],
+      [ "폰트", "guide-localization.html#guide-localization-fonts", null ]
     ] ]
 ];

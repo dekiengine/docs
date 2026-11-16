@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['ui_20widgets_0',['UI widgets',['../guide-ui-widgets.html',1,'section-making-a-game']]],
+  ['ui_20widgets_0',['UI widgets',['../guide-ui-widgets.html',1,'section-guides']]],
   ['uint16_1',['UInt16',['../namespace_deki.html#a12d52725300eb20f76a0597fc3e32df4a8bd950a9d7779b83f5c30046c9aaf1cf',1,'Deki::UInt16'],['../namespace_deki_1_1_scene_format.html#a759c33f8cda3706bb62b953f458489a6a8bd950a9d7779b83f5c30046c9aaf1cf',1,'Deki::SceneFormat::UInt16']]],
   ['uint32_2',['UInt32',['../namespace_deki.html#a12d52725300eb20f76a0597fc3e32df4ae7956ed7be1c5025a27ed3cb42a396bd',1,'Deki::UInt32'],['../namespace_deki_1_1_scene_format.html#a759c33f8cda3706bb62b953f458489a6ae7956ed7be1c5025a27ed3cb42a396bd',1,'Deki::SceneFormat::UInt32']]],
   ['uint64_3',['UInt64',['../namespace_deki.html#a12d52725300eb20f76a0597fc3e32df4aaf71234725f0470ccf993e263a8b820a',1,'Deki']]],
@@ -16,7 +16,7 @@ var searchData=
   ['unitmode_13',['UnitMode',['../namespace_deki.html#a916098f39eb516cdab1aab85d4c07ca3',1,'Deki']]],
   ['unitprojectsettings_14',['UnitProjectSettings',['../class_deki_1_1_unit_project_settings.html',1,'Deki']]],
   ['unitprojectsettings_2eh_15',['UnitProjectSettings.h',['../_unit_project_settings_8h.html',1,'']]],
-  ['units_16',['Units',['../guide-units.html',1,'section-making-a-game']]],
+  ['units_16',['Units',['../guide-units.html',1,'section-guides']]],
   ['units_20settings_17',['Units settings',['../engine-core.html#engine-units-settings',1,'Units settings'],['../settings.html#settings-units-settings',1,'Units settings']]],
   ['unixlike_18',['unixLike',['../struct_deki_editor_1_1_post_install_def.html#af0a65368124354cf17186fd666c763a4',1,'DekiEditor::PostInstallDef']]],
   ['unknown_19',['Unknown',['../namespace_deki_editor.html#ae6db2932853c76e2df52a32010e1c763a88183b946cc5f0e8c96b2e66e1c74a7e',1,'DekiEditor::Unknown'],['../_package_contract_8h.html#acd362f5eaa67456ced2f137fb023545ea88183b946cc5f0e8c96b2e66e1c74a7e',1,'Unknown:&#160;PackageContract.h']]],

@@ -12,7 +12,7 @@ var searchData=
   ['pattern_9',['Generated code pattern',['../guide-asset-system.html#guide-asset-system-generated-code-pattern',1,'']]],
   ['pattern_20guid_20vs_20source_10',['Dual-Field Pattern (guid vs source)',['../guide-asset-system.html#guide-asset-system-dual-field-pattern-guid-vs-source',1,'']]],
   ['per_20device_11',['Different settings per device',['../guide-assets.html#guide-assets-different-settings-per-device',1,'']]],
-  ['physics_12',['Physics',['../guide-physics.html',1,'section-making-a-game']]],
+  ['physics_12',['Physics',['../guide-physics.html',1,'section-guides']]],
   ['pinning_20to_20the_20screen_13',['Pinning to the screen',['../guide-screens.html#guide-screens-pinning-to-the-screen',1,'']]],
   ['pins_14',['Pins',['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-pins',1,'Pins'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-pins',1,'Pins'],['../guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-pins',1,'Pins']]],
   ['pins_20and_20buses_15',['Pins and buses',['../section-packages.html#autotoc_md3',1,'']]],

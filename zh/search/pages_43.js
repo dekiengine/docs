@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['延迟加载_0',['延迟加载',['../guide-asset-system.html#guide-asset-system-lazy-loading',1,'']]]
+  ['开发_0',['参与 Deki 开发',['../section-working-on-deki.html',1,'index']]]
 ];

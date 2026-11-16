@@ -14,7 +14,7 @@ var searchData=
   ['screen_20looks_20wrong_11',['If the screen looks wrong',['../guide-your-own-device.html#guide-your-own-device-if-the-screen-looks-wrong',1,'']]],
   ['screen_20sees_12',['What each screen sees',['../guide-screens.html#guide-screens-what-each-screen-sees',1,'']]],
   ['screenanchor_13',['ScreenAnchor',['../engine-core.html#engine-screenanchor',1,'']]],
-  ['screens_14',['Screens',['../guide-screens.html',1,'section-making-a-game']]],
+  ['screens_14',['Screens',['../guide-screens.html',1,'section-guides']]],
   ['script_20or_20an_20ai_20agent_15',['From a script or an AI agent',['../guide-performance.html#guide-performance-from-a-script-or-an-ai-agent',1,'']]],
   ['sections_16',['Engine sections',['../settings.html#engine-sections',1,'']]],
   ['seed_20formats_20never_20change_20these_17',['Seed Formats (NEVER CHANGE THESE)',['../guide-asset-system.html#guide-asset-system-seed-formats-never-change-these',1,'']]],

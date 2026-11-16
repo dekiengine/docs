@@ -31,7 +31,7 @@ var searchData=
   ['source_20프레임인_20이유_28',['guid = 부모, source = 프레임인 이유',['../guide-sprite-system.html#guide-sprite-system-why-guid--parent-source--frame',1,'']]],
   ['sourcesize_20청크_20타입_204_29',['SourceSize 청크 (타입 4)',['../guide-sprite-system.html#guide-sprite-system-sourcesize-chunk-type-4',1,'']]],
   ['sprite_20청크_20타입_201_30',['Sprite 청크 (타입 1)',['../guide-sprite-system.html#guide-sprite-system-sprite-chunk-type-1',1,'']]],
-  ['sprites_31',['Sprites',['../guide-sprites.html',1,'section-making-a-game']]],
+  ['sprites_31',['Sprites',['../guide-sprites.html',1,'section-guides']]],
   ['start_32',['Before you start',['../guide-hardware-checklist.html#guide-hardware-checklist-before-you-start',1,'']]],
   ['std_3a_3astring_20일반_20new_33',['&lt;span class=&quot;tt&quot;&gt;std::vector&lt;/span&gt;, &lt;span class=&quot;tt&quot;&gt;std::string&lt;/span&gt;, 일반 &lt;span class=&quot;tt&quot;&gt;new&lt;/span&gt;',['../guide-memory.html#autotoc_md14',1,'']]],
   ['std_3a_3avector_20std_3a_3astring_20일반_20new_34',['&lt;span class=&quot;tt&quot;&gt;std::vector&lt;/span&gt;, &lt;span class=&quot;tt&quot;&gt;std::string&lt;/span&gt;, 일반 &lt;span class=&quot;tt&quot;&gt;new&lt;/span&gt;',['../guide-memory.html#autotoc_md14',1,'']]],

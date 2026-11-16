@@ -216,7 +216,7 @@ var NAVTREEINDEX40 =
 "pages.html":[],
 "providers_2_vector_8h.html":[9,0,2,0,0,3,15],
 "section-devices.html":[2],
-"section-making-a-game.html":[1],
+"section-guides.html":[1],
 "section-packages.html":[4],
 "section-packages.html#autotoc_md0":[4,0],
 "section-packages.html#autotoc_md1":[4,1],

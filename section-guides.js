@@ -1,4 +1,4 @@
-var section_making_a_game =
+var section_guides =
 [
     [ "Components", "guide-components.html", [
       [ "A small one", "guide-components.html#guide-components-a-small-one", null ],
@@ -58,28 +58,29 @@ var section_making_a_game =
       [ "Use one", "guide-assets.html#guide-assets-use-one", null ],
       [ "Different settings per device", "guide-assets.html#guide-assets-different-settings-per-device", null ]
     ] ],
-    [ "화면", "guide-screens.html", [
-      [ "카메라", "guide-screens.html#autotoc_md22", null ],
-      [ "각 화면에 보이는 것", "guide-screens.html#autotoc_md23", null ],
-      [ "화면에 고정하기", "guide-screens.html#autotoc_md24", null ],
-      [ "레시피", "guide-screens.html#autotoc_md25", null ],
-      [ "미리보기", "guide-screens.html#autotoc_md26", null ],
-      [ "색상 포맷", "guide-screens.html#autotoc_md27", null ],
-      [ "장치에서", "guide-screens.html#autotoc_md28", null ]
+    [ "Screens", "guide-screens.html", [
+      [ "The camera", "guide-screens.html#guide-screens-the-camera", null ],
+      [ "What each screen sees", "guide-screens.html#guide-screens-what-each-screen-sees", null ],
+      [ "Pinning to the screen", "guide-screens.html#guide-screens-pinning-to-the-screen", null ],
+      [ "Recipes", "guide-screens.html#guide-screens-recipes", null ],
+      [ "Previewing", "guide-screens.html#guide-screens-previewing", null ],
+      [ "Colour formats", "guide-screens.html#guide-screens-colour-formats", null ],
+      [ "Size on the glass", "guide-screens.html#guide-screens-size-on-the-glass", null ],
+      [ "On the device", "guide-screens.html#guide-screens-on-the-device", null ]
     ] ],
-    [ "단위", "guide-units.html", [
-      [ "규칙", "guide-units.html#guide-units-the-rule", null ],
-      [ "저장되는 것", "guide-units.html#guide-units-what-is-stored", [
-        [ "시간에 두 가지 규약이 있는 이유", "guide-units.html#guide-units-why-time-has-two-conventions", null ]
+    [ "Units", "guide-units.html", [
+      [ "The rule", "guide-units.html#guide-units-the-rule", null ],
+      [ "What is stored", "guide-units.html#guide-units-what-is-stored", [
+        [ "Why time has two conventions", "guide-units.html#guide-units-why-time-has-two-conventions", null ]
       ] ],
-      [ "데이터시트는 SI를 쓰지 않으며, 그래도 괜찮습니다", "guide-units.html#guide-units-datasheets-do-not-use-si-and-that-is-fine", null ],
-      [ "표시 변환", "guide-units.html#guide-units-display-conversion", null ],
-      [ "프로퍼티에 단위 추가하기", "guide-units.html#guide-units-adding-a-unit-to-a-property", null ]
+      [ "Datasheets do not use SI, and that is fine", "guide-units.html#guide-units-datasheets-do-not-use-si-and-that-is-fine", null ],
+      [ "Display conversion", "guide-units.html#guide-units-display-conversion", null ],
+      [ "Adding a unit to a property", "guide-units.html#guide-units-adding-a-unit-to-a-property", null ]
     ] ],
-    [ "언어", "guide-localization.html", [
-      [ "테이블 번역하기", "guide-localization.html#guide-localization-translating-a-table", null ],
-      [ "코드에서 텍스트 표시하기", "guide-localization.html#guide-localization-showing-text-in-code", null ],
-      [ "패키지 고유의 이름", "guide-localization.html#guide-localization-a-packages-own-names", null ],
-      [ "폰트", "guide-localization.html#guide-localization-fonts", null ]
+    [ "Languages", "guide-localization.html", [
+      [ "Translating a table", "guide-localization.html#guide-localization-translating-a-table", null ],
+      [ "Showing text in code", "guide-localization.html#guide-localization-showing-text-in-code", null ],
+      [ "A package's own names", "guide-localization.html#guide-localization-a-packages-own-names", null ],
+      [ "Fonts", "guide-localization.html#guide-localization-fonts", null ]
     ] ]
 ];

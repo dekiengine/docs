@@ -1,7 +1,7 @@
 var searchData=
 [
   ['label_20writes_20itself_0',['&lt;span class=&quot;tt&quot;&gt;AllocContext&lt;/span&gt; - the label writes itself',['../guide-memory.html#guide-memory-alloccontext---the-label-writes-itself',1,'']]],
-  ['languages_1',['Languages',['../guide-localization.html',1,'section-making-a-game']]],
+  ['languages_1',['Languages',['../guide-localization.html',1,'section-guides']]],
   ['lay_20out_20the_20screen_2',['Lay out the screen',['../guide-first-app.html#guide-first-app-lay-out-the-screen',1,'']]],
   ['layer_3a_20imemoryprovider_3',['Platform layer: &lt;span class=&quot;tt&quot;&gt;IMemoryProvider&lt;/span&gt;',['../guide-memory.html#guide-memory-platform-layer-imemoryprovider',1,'']]],
   ['layout_4',['Layout',['../guide-project-layout.html#guide-project-layout-layout',1,'']]],

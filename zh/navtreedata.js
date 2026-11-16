@@ -26,7 +26,7 @@ var NAVTREE =
 [
   [ "Deki", "index.html", [
     [ "从这里开始", "section-start-here.html", "section-start-here" ],
-    [ "制作游戏", "section-making-a-game.html", "section-making-a-game" ],
+    [ "指南", "section-guides.html", "section-guides" ],
     [ "设备", "section-devices.html", "section-devices" ],
     [ "提升速度", "guide-performance.html", [
       [ "从设备开始", "guide-performance.html#autotoc_md17", null ],

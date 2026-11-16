@@ -1,4 +1,4 @@
-var section_making_a_game =
+var section_guides =
 [
     [ "Components", "guide-components.html", [
       [ "A small one", "guide-components.html#guide-components-a-small-one", null ],
@@ -58,29 +58,28 @@ var section_making_a_game =
       [ "Use one", "guide-assets.html#guide-assets-use-one", null ],
       [ "Different settings per device", "guide-assets.html#guide-assets-different-settings-per-device", null ]
     ] ],
-    [ "Screens", "guide-screens.html", [
-      [ "The camera", "guide-screens.html#guide-screens-the-camera", null ],
-      [ "What each screen sees", "guide-screens.html#guide-screens-what-each-screen-sees", null ],
-      [ "Pinning to the screen", "guide-screens.html#guide-screens-pinning-to-the-screen", null ],
-      [ "Recipes", "guide-screens.html#guide-screens-recipes", null ],
-      [ "Previewing", "guide-screens.html#guide-screens-previewing", null ],
-      [ "Colour formats", "guide-screens.html#guide-screens-colour-formats", null ],
-      [ "Size on the glass", "guide-screens.html#guide-screens-size-on-the-glass", null ],
-      [ "On the device", "guide-screens.html#guide-screens-on-the-device", null ]
+    [ "画面", "guide-screens.html", [
+      [ "カメラ", "guide-screens.html#autotoc_md22", null ],
+      [ "各画面に映る範囲", "guide-screens.html#autotoc_md23", null ],
+      [ "画面に固定する", "guide-screens.html#autotoc_md24", null ],
+      [ "レシピ", "guide-screens.html#autotoc_md25", null ],
+      [ "プレビュー", "guide-screens.html#autotoc_md26", null ],
+      [ "カラーフォーマット", "guide-screens.html#autotoc_md27", null ],
+      [ "デバイス上では", "guide-screens.html#autotoc_md28", null ]
     ] ],
-    [ "Units", "guide-units.html", [
-      [ "The rule", "guide-units.html#guide-units-the-rule", null ],
-      [ "What is stored", "guide-units.html#guide-units-what-is-stored", [
-        [ "Why time has two conventions", "guide-units.html#guide-units-why-time-has-two-conventions", null ]
+    [ "単位", "guide-units.html", [
+      [ "ルール", "guide-units.html#guide-units-the-rule", null ],
+      [ "保存されるもの", "guide-units.html#guide-units-what-is-stored", [
+        [ "時間に 2 つの決まりがある理由", "guide-units.html#guide-units-why-time-has-two-conventions", null ]
       ] ],
-      [ "Datasheets do not use SI, and that is fine", "guide-units.html#guide-units-datasheets-do-not-use-si-and-that-is-fine", null ],
-      [ "Display conversion", "guide-units.html#guide-units-display-conversion", null ],
-      [ "Adding a unit to a property", "guide-units.html#guide-units-adding-a-unit-to-a-property", null ]
+      [ "データシートは SI を使わないが、それで問題ない", "guide-units.html#guide-units-datasheets-do-not-use-si-and-that-is-fine", null ],
+      [ "表示の変換", "guide-units.html#guide-units-display-conversion", null ],
+      [ "プロパティに単位を付ける", "guide-units.html#guide-units-adding-a-unit-to-a-property", null ]
     ] ],
-    [ "Languages", "guide-localization.html", [
-      [ "Translating a table", "guide-localization.html#guide-localization-translating-a-table", null ],
-      [ "Showing text in code", "guide-localization.html#guide-localization-showing-text-in-code", null ],
-      [ "A package's own names", "guide-localization.html#guide-localization-a-packages-own-names", null ],
-      [ "Fonts", "guide-localization.html#guide-localization-fonts", null ]
+    [ "言語", "guide-localization.html", [
+      [ "表を翻訳する", "guide-localization.html#guide-localization-translating-a-table", null ],
+      [ "コードでテキストを表示する", "guide-localization.html#guide-localization-showing-text-in-code", null ],
+      [ "パッケージ自身の名前", "guide-localization.html#guide-localization-a-packages-own-names", null ],
+      [ "フォント", "guide-localization.html#guide-localization-fonts", null ]
     ] ]
 ];

@@ -15,7 +15,7 @@ var searchData=
   ['collider2d_12',['Collider2D',['../engine-core.html#engine-collider2d',1,'']]],
   ['colliders_13',['Colliders',['../guide-physics.html#guide-physics-colliders',1,'']]],
   ['coming_20from_20lvgl_14',['Coming from LVGL',['../guide-coming-from-lvgl.html',1,'section-start-here']]],
-  ['components_15',['Components',['../guide-components.html',1,'section-making-a-game']]],
+  ['components_15',['Components',['../guide-components.html',1,'section-guides']]],
   ['components_16',['Other components',['../guide-components.html#guide-components-other-components',1,'']]],
   ['connect_20it_17',['Connect it',['../guide-first-game.html#guide-first-game-connect-it',1,'']]],
   ['console_18',['Printing to the Console',['../guide-components.html#guide-components-printing-to-the-console',1,'']]],

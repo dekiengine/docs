@@ -24,7 +24,7 @@ var searchData=
   ['and_20the_20island_21',['Get the art and the island',['../guide-first-game.html#guide-first-game-get-the-art-and-the-island',1,'']]],
   ['and_20the_20site_22',['4.7 The docs and the site',['../guide-releasing.html#guide-releasing-47-the-docs-and-the-site',1,'']]],
   ['and_20trackball_23',['The T-Deck&apos;s keyboard and trackball',['../guide-input.html#guide-input-the-t-decks-keyboard-and-trackball',1,'']]],
-  ['animation_24',['Animation',['../guide-animation.html',1,'section-making-a-game']]],
+  ['animation_24',['Animation',['../guide-animation.html',1,'section-guides']]],
   ['animation_25',['Frame animation',['../guide-animation.html#guide-animation-frame-animation',1,'']]],
   ['api_20のその他の部分_26',['API のその他の部分',['../guide-memory.html#autotoc_md8',1,'']]],
   ['app_27',['Your first app',['../guide-first-app.html',1,'section-start-here']]],
@@ -32,5 +32,5 @@ var searchData=
   ['asset_5ftable_20bin_29',['アセット検索テーブル (asset_table.bin)',['../guide-asset-system.html#guide-asset-system-asset-lookup-table-asset_tablebin',1,'']]],
   ['assetref_20テンプレート_30',['AssetRef&amp;lt;T&amp;gt; テンプレート',['../guide-asset-system.html#guide-asset-system-assetreft-template',1,'']]],
   ['assetref_20フィールド_31',['AssetRef フィールド',['../guide-sprite-system.html#guide-sprite-system-assetref-fields-for-sprites',1,'スプライトの AssetRef フィールド'],['../guide-font-system.html#guide-font-system-assetref-fields-for-fonts',1,'フォントの AssetRef フィールド']]],
-  ['assets_32',['Assets',['../guide-assets.html',1,'section-making-a-game']]]
+  ['assets_32',['Assets',['../guide-assets.html',1,'section-guides']]]
 ];

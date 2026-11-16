@@ -10,7 +10,7 @@ var searchData=
   ['screenanchor_2eh_7',['ScreenAnchor.h',['../_screen_anchor_8h.html',1,'']]],
   ['screenscale_2eh_8',['ScreenScale.h',['../_screen_scale_8h.html',1,'']]],
   ['section_2ddevices_2emd_9',['section-devices.md',['../section-devices_8md.html',1,'']]],
-  ['section_2dmaking_2da_2dgame_2emd_10',['section-making-a-game.md',['../section-making-a-game_8md.html',1,'']]],
+  ['section_2dguides_2emd_10',['section-guides.md',['../section-guides_8md.html',1,'']]],
   ['section_2dpackages_2emd_11',['section-packages.md',['../section-packages_8md.html',1,'']]],
   ['section_2dreference_2emd_12',['section-reference.md',['../section-reference_8md.html',1,'']]],
   ['section_2dstart_2dhere_2emd_13',['section-start-here.md',['../section-start-here_8md.html',1,'']]],

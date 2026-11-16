@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['存储的内容_0',['存储的内容',['../guide-units.html#guide-units-what-is-stored',1,'']]]
+  ['安装编辑器_0',['安装编辑器',['../guide-getting-started.html#guide-getting-started-install-the-editor',1,'']]]
 ];

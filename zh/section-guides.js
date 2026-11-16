@@ -1,4 +1,4 @@
-var section_making_a_game =
+var section_guides =
 [
     [ "Components", "guide-components.html", [
       [ "A small one", "guide-components.html#guide-components-a-small-one", null ],

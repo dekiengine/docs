@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['画面に固定する_0',['画面に固定する',['../guide-screens.html#autotoc_md24',1,'']]],
-  ['画面を見てみる_1',['画面を見てみる',['../guide-getting-started.html#guide-getting-started-look-around',1,'']]],
-  ['画面_2',['画面',['../guide-screens.html',1,'section-making-a-game']]]
+  ['生成されるコードのパターン_0',['生成されるコードのパターン',['../guide-asset-system.html#guide-asset-system-generated-code-pattern',1,'']]],
+  ['生成される_20resolveobjectrefs_1',['生成される ResolveObjectRefs',['../guide-sprite-system.html#guide-sprite-system-generated-resolveobjectrefs',1,'']]]
 ];

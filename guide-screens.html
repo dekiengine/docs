@@ -88,7 +88,7 @@ window.addEventListener('load', function () {
     <a class="deki-tab deki-tab-api" href="annotated.html"><span class="deki-nav-label">api reference</span></a>
   </div>
   <div class="deki-bar-links">
-    <a href="https://dekiengine.com/"><span class="deki-nav-label">site</span></a>
+    <a href="https://dekiengine.com/engine/"><span class="deki-nav-label">engine</span></a>
     <a href="https://dekiengine.com/packages/"><span class="deki-nav-label">packages</span></a>
     <a href="https://dekiengine.com/blog/"><span class="deki-nav-label">blog</span></a>
     <span class="deki-bar-sep"></span>
@@ -114,7 +114,7 @@ window.addEventListener('load', function () {
   <td id="projectalign">
    <div id="projectname">Deki<span id="projectnumber">&#160;0.40.1</span>
    </div>
-   <div id="projectbrief">Modular C++ 2D engine for embedded displays and desktop</div>
+   <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
  </tr>
  </tbody>
@@ -241,7 +241,8 @@ What each screen sees</h1>
 <p>Keep what matters inside the narrowest screen you target, and build a little world beyond it for wider ones, or the player sees the camera's clear color there.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-screens-pinning-to-the-screen"></a>
 Pinning to the screen</h1>
-<p>A HUD belongs to the screen, not to the world: hearts in the top-left corner, a score in the top-right. Add <b>Screen Anchor</b> to the object and pick the point in its grid: a corner, the middle of an edge, or the centre. Its <b>Offset</b> is the distance from that point in meters, with Y up, so hearts 0.875 m in from the left and 1 m down are Top Left with an offset of (0.875, -1).</p>
+<p>A HUD belongs to the screen, not to the world: hearts in the top-left corner, a score in the top-right. Add <b>Screen Anchor</b> to the object and pick the point in its grid: a corner, the middle of an edge, or the centre.</p>
+<p>Its <b>Offset</b> is the distance from that point in meters, with Y up, so hearts 0.875 m in from the left and 1 m down are Top Left with an offset of (0.875, -1).</p>
 <p>The object then stays at that point on every screen and while the camera moves. It is sized in meters like everything else, so it scales with the camera: the same size on a 320x240 and a 536x240 screen, three times the pixels at 720p.</p>
 <ul>
 <li>The Transform's position is set by the anchor and shows greyed out. Rotation and scale still come from the Transform, and children follow the anchored object as usual.</li>
@@ -288,11 +289,16 @@ Size on the glass</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">GetScreenWidthMeters()</span>, <span class="tt">GetScreenHeightMeters()</span>  </td><td class="markdownTableBodyNone">The screen's size on the glass; 0 when unknown  </td></tr>
 </table>
-<p>The camera does not use it: every screen still shows the camera's ortho height. What changes on a small screen is the layout, which is the scene's to decide. With the camera's pixels per meter, one meter of world is <span class="tt">ppm / ppi * 0.0254</span> meters of glass, so a script can tell whether a button comes out big enough to tap (about 9 mm) and lay the screen out differently when it does not. The demo's menu is a 4x2 grid on the T-Deck and on a desktop, and a row of tiles twice the size, swiped left and right, on the AMOLED.</p>
+<p>The camera does not use it: every screen still shows the camera's ortho height. What changes on a small screen is the layout, which is the scene's to decide.</p>
+<p>With the camera's pixels per meter, one meter of world is <span class="tt">ppm / ppi * 0.0254</span> meters of glass, so a script can tell whether a button comes out big enough to tap (about 9 mm) and lay the screen out differently when it does not.</p>
+<p>The demo's menu is a 4x2 grid on the T-Deck and on a desktop, and a row of tiles twice the size, swiped left and right, on the AMOLED.</p>
 <p>A screen of unknown size (a desktop window, a platform that does not say) reports 0, and a layout should keep its usual form there. The Play view uses the previewed platform's diagonal; a resolution added with Add... can be given one. <span class="tt"><a class="el" href="namespace_deki_editor.html">DekiEditor</a> --render-scenes</span> uses the platform's, and <span class="tt">DEKI_RENDER_INCHES</span> gives another.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-screens-on-the-device"></a>
 On the device</h1>
-<p>The framebuffer is the display's own size and format, read when the display starts. One build runs on screens of different sizes. A platform's <span class="tt">screenWidth</span>, <span class="tt">screenHeight</span> and <span class="tt">colorFormat</span> are what the editor previews and what the desktop build opens its window as. </p>
+<p>The framebuffer is the display's own size and format, read when the display starts. One build runs on screens of different sizes. A platform's <span class="tt">screenWidth</span>, <span class="tt">screenHeight</span> and <span class="tt">colorFormat</span> are what the editor previews and what the desktop build opens its window as.</p>
+<p> 
+<nav class="deki-steps"><a class="deki-step deki-step-back" href="guide-assets.html"><span>Previous</span>Assets</a><a class="deki-step deki-step-on" href="guide-units.html"><span>Next</span>Units</a></nav>
+ </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
@@ -300,7 +306,7 @@ On the device</h1>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="index.html">Deki</a></li><li class="navelem"><a href="section-making-a-game.html">Making a game</a></li>
+    <li class="navelem"><a href="index.html">Deki</a></li><li class="navelem"><a href="section-guides.html">Guides</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>

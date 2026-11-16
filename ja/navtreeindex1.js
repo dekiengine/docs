@@ -24,7 +24,7 @@ var NAVTREEINDEX1 =
 "index.html":[],
 "pages.html":[],
 "section-devices.html":[2],
-"section-making-a-game.html":[1],
+"section-guides.html":[1],
 "section-packages.html":[4],
 "section-packages.html#autotoc_md29":[4,0],
 "section-packages.html#autotoc_md30":[4,1],

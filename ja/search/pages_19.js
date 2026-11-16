@@ -30,7 +30,7 @@ var searchData=
   ['source_27',['二重フィールドのパターン (guid と source)',['../guide-asset-system.html#guide-asset-system-dual-field-pattern-guid-vs-source',1,'']]],
   ['sourcesize_20チャンク_20type_204_28',['SourceSize チャンク (type 4)',['../guide-sprite-system.html#guide-sprite-system-sourcesize-chunk-type-4',1,'']]],
   ['sprite_20チャンク_20type_201_29',['Sprite チャンク (type 1)',['../guide-sprite-system.html#guide-sprite-system-sprite-chunk-type-1',1,'']]],
-  ['sprites_30',['Sprites',['../guide-sprites.html',1,'section-making-a-game']]],
+  ['sprites_30',['Sprites',['../guide-sprites.html',1,'section-guides']]],
   ['start_31',['Before you start',['../guide-hardware-checklist.html#guide-hardware-checklist-before-you-start',1,'']]],
   ['std_3a_3avector、std_3a_3astring、通常の_20new_32',['&lt;span class=&quot;tt&quot;&gt;std::vector&lt;/span&gt;、&lt;span class=&quot;tt&quot;&gt;std::string&lt;/span&gt;、通常の &lt;span class=&quot;tt&quot;&gt;new&lt;/span&gt;',['../guide-memory.html#autotoc_md14',1,'']]],
   ['storage_33',['6. Storage',['../guide-hardware-checklist.html#guide-hardware-checklist-6-storage',1,'']]],

@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['ui_20widgets_0',['UI widgets',['../guide-ui-widgets.html',1,'section-making-a-game']]],
+  ['ui_20widgets_0',['UI widgets',['../guide-ui-widgets.html',1,'section-guides']]],
   ['unit_20to_20a_20property_1',['Adding a unit to a property',['../guide-units.html#guide-units-adding-a-unit-to-a-property',1,'']]],
-  ['units_2',['Units',['../guide-units.html',1,'section-making-a-game']]],
+  ['units_2',['Units',['../guide-units.html',1,'section-guides']]],
   ['units_20settings_3',['Units settings',['../engine-core.html#engine-units-settings',1,'Units settings'],['../settings.html#settings-units-settings',1,'Units settings']]],
   ['up_4',['4.8 Clean up',['../guide-releasing.html#guide-releasing-48-clean-up',1,'']]],
   ['up_20for_20you_5',['up for you',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-what-is-set-up-for-you',1,'What is set up for you'],['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-what-is-set-up-for-you',1,'What is set up for you'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-what-is-set-up-for-you',1,'What is set up for you'],['../guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-what-is-set-up-for-you',1,'What is set up for you'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-what-is-set-up-for-you',1,'What is set up for you']]],

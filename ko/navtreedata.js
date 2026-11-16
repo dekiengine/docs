@@ -26,7 +26,7 @@ var NAVTREE =
 [
   [ "Deki", "index.html", [
     [ "여기서 시작", "section-start-here.html", "section-start-here" ],
-    [ "게임 만들기", "section-making-a-game.html", "section-making-a-game" ],
+    [ "가이드", "section-guides.html", "section-guides" ],
     [ "디바이스", "section-devices.html", "section-devices" ],
     [ "빠르게 만들기", "guide-performance.html", [
       [ "디바이스에서 시작하기", "guide-performance.html#autotoc_md17", null ],

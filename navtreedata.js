@@ -26,7 +26,7 @@ var NAVTREE =
 [
   [ "Deki", "index.html", [
     [ "Start here", "section-start-here.html", "section-start-here" ],
-    [ "Making a game", "section-making-a-game.html", "section-making-a-game" ],
+    [ "Guides", "section-guides.html", "section-guides" ],
     [ "Devices", "section-devices.html", "section-devices" ],
     [ "Speed", "guide-performance.html", [
       [ "What a frame is made of", "guide-performance.html#guide-performance-what-a-frame-is-made-of", null ],

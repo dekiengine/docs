@@ -6,7 +6,7 @@ var searchData=
   ['t_20display_20s3_20amoled_3',['LilyGO T-Display S3 AMOLED',['../guide-device-lilygo-t-display-s3-amoled.html',1,'section-devices']]],
   ['take_20it_20further_4',['Take it further',['../guide-first-app.html#guide-first-app-take-it-further',1,'Take it further'],['../guide-first-game.html#guide-first-game-take-it-further',1,'Take it further']]],
   ['tex_20ファイルの形式_202dtx_5',['.tex ファイルの形式 (2DTX)',['../guide-sprite-system.html#guide-sprite-system-tex-file-format-2dtx',1,'']]],
-  ['text_6',['Text',['../guide-text.html',1,'section-making-a-game']]],
+  ['text_6',['Text',['../guide-text.html',1,'section-guides']]],
   ['text_7',['Show text',['../guide-text.html#guide-text-show-text',1,'']]],
   ['textureimporter_8',['インポートのパイプライン: TextureImporter',['../guide-sprite-system.html#guide-sprite-system-import-pipeline-textureimporter',1,'']]],
   ['the_20art_20and_20the_20island_9',['Get the art and the island',['../guide-first-game.html#guide-first-game-get-the-art-and-the-island',1,'']]],

@@ -11,7 +11,7 @@ var searchData=
   ['g_5ffontuibold_8',['g_FontUIBold',['../namespace_deki_editor.html#a526ef26d0ad8bbb468c512d3d32a4225',1,'DekiEditor']]],
   ['g_5ffontuimed_9',['g_FontUIMed',['../namespace_deki_editor.html#a67f0fc7edc443eb1cbd4d12b89314324',1,'DekiEditor']]],
   ['g_5ffontuismall_10',['g_FontUISmall',['../namespace_deki_editor.html#a41c8f980892fdbe39192a896ebb85d0b',1,'DekiEditor']]],
-  ['game_11',['game',['../section-making-a-game.html',1,'Making a game'],['../guide-first-game.html',1,'Your first game']]],
+  ['game_11',['Your first game',['../guide-first-game.html',1,'section-start-here']]],
   ['game_20logic_12',['Game logic',['../section-packages.html#autotoc_md1',1,'']]],
   ['game_20on_20it_13',['game on it',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-putting-a-game-on-it',1,'Putting a game on it'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-putting-a-game-on-it',1,'Putting a game on it']]],
   ['game_20writes_14',['Files the game writes',['../guide-platforms.html#guide-platforms-files-the-game-writes',1,'']]],
@@ -376,7 +376,8 @@ var searchData=
   ['guide_2dui_2dwidgets_2emd_373',['guide-ui-widgets.md',['../guide-ui-widgets_8md.html',1,'']]],
   ['guide_2dunits_2emd_374',['guide-units.md',['../guide-units_8md.html',1,'']]],
   ['guide_2dyour_2down_2ddevice_2emd_375',['guide-your-own-device.md',['../guide-your-own-device_8md.html',1,'']]],
-  ['guids_20are_20generated_376',['Where deterministic GUIDs are generated',['../guide-asset-system.html#guide-asset-system-where-deterministic-guids-are-generated',1,'']]],
-  ['guidtoabsolutepath_377',['GUIDToAbsolutePath',['../class_deki_editor_1_1_asset_database.html#aca93b40a31903c92a276914c1041925c',1,'DekiEditor::AssetDatabase']]],
-  ['guidtoassetpath_378',['GUIDToAssetPath',['../class_deki_editor_1_1_asset_database.html#aab3a44496406cdce6da621164d0df456',1,'DekiEditor::AssetDatabase']]]
+  ['guides_376',['Guides',['../section-guides.html',1,'index']]],
+  ['guids_20are_20generated_377',['Where deterministic GUIDs are generated',['../guide-asset-system.html#guide-asset-system-where-deterministic-guids-are-generated',1,'']]],
+  ['guidtoabsolutepath_378',['GUIDToAbsolutePath',['../class_deki_editor_1_1_asset_database.html#aca93b40a31903c92a276914c1041925c',1,'DekiEditor::AssetDatabase']]],
+  ['guidtoassetpath_379',['GUIDToAssetPath',['../class_deki_editor_1_1_asset_database.html#aab3a44496406cdce6da621164d0df456',1,'DekiEditor::AssetDatabase']]]
 ];

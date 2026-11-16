@@ -6,7 +6,7 @@ var searchData=
   ['t_20display_20s3_20amoled_3',['LilyGO T-Display S3 AMOLED',['../guide-device-lilygo-t-display-s3-amoled.html',1,'section-devices']]],
   ['take_20it_20further_4',['Take it further',['../guide-first-app.html#guide-first-app-take-it-further',1,'Take it further'],['../guide-first-game.html#guide-first-game-take-it-further',1,'Take it further']]],
   ['tex_20文件格式（2dtx）_5',['.tex 文件格式（2DTX）',['../guide-sprite-system.html#guide-sprite-system-tex-file-format-2dtx',1,'']]],
-  ['text_6',['Text',['../guide-text.html',1,'section-making-a-game']]],
+  ['text_6',['Text',['../guide-text.html',1,'section-guides']]],
   ['text_7',['Show text',['../guide-text.html#guide-text-show-text',1,'']]],
   ['the_20art_20and_20the_20island_8',['Get the art and the island',['../guide-first-game.html#guide-first-game-get-the-art-and-the-island',1,'']]],
   ['the_20button_9',['The button',['../guide-first-app.html#guide-first-app-the-button',1,'']]],

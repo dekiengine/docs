@@ -88,7 +88,7 @@ window.addEventListener('load', function () {
     <a class="deki-tab deki-tab-api" href="annotated.html"><span class="deki-nav-label">api reference</span></a>
   </div>
   <div class="deki-bar-links">
-    <a href="https://dekiengine.com/"><span class="deki-nav-label">site</span></a>
+    <a href="https://dekiengine.com/engine/"><span class="deki-nav-label">engine</span></a>
     <a href="https://dekiengine.com/packages/"><span class="deki-nav-label">packages</span></a>
     <a href="https://dekiengine.com/blog/"><span class="deki-nav-label">blog</span></a>
     <span class="deki-bar-sep"></span>
@@ -114,7 +114,7 @@ window.addEventListener('load', function () {
   <td id="projectalign">
    <div id="projectname">Deki<span id="projectnumber">&#160;0.40.1</span>
    </div>
-   <div id="projectbrief">Modular C++ 2D engine for embedded displays and desktop</div>
+   <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
  </tr>
  </tbody>
@@ -203,7 +203,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 <p> 
 <div class="deki-home">
 <div class="deki-hero">
-<div>
 <h1 class="deki-home-title">Deki documentation</h1>
 <p class="deki-home-lede">A modular C++ engine with a visual editor, for 2D and 3D, on embedded devices and the desktop.</p>
 <p class="deki-actions">
@@ -212,17 +211,16 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 <a href="annotated.html">API reference</a>
 </p>
 </div>
-<img src="editor.png" alt="The editor with the demo project open"/>
+<div class="deki-starts">
+<a class="deki-start" href="guide-getting-started.html"><span class="deki-start-step">1</span><span class="deki-start-title">Getting started</span><span class="deki-start-text">Install the editor, make a project and run your code on a device.</span></a>
+<a class="deki-start" href="guide-first-game.html"><span class="deki-start-step">2</span><span class="deki-start-title">Your first game</span><span class="deki-start-text">Build a tiny farm: walk, plant and pick, step by step.</span></a>
+<a class="deki-start" href="guide-first-app.html"><span class="deki-start-step">3</span><span class="deki-start-title">Your first app</span><span class="deki-start-text">Build a countdown timer with a dial and a slider, step by step.</span></a>
 </div>
+<p class="deki-start-more"><a href="guide-project-layout.html">Project layout</a> &middot; <a href="guide-coming-from-lvgl.html">Coming from LVGL</a></p>
 <div class="deki-cards">
-<section class="deki-card"><h2>Start here</h2><ul>
-<li><a href="guide-getting-started.html">Getting started</a></li>
-<li><a href="guide-first-game.html">Your first game</a></li>
-<li><a href="guide-first-app.html">Your first app</a></li>
-<li><a href="guide-project-layout.html">Project layout</a></li>
-<li><a href="guide-coming-from-lvgl.html">Coming from LVGL</a></li>
-</ul></section>
-<section class="deki-card"><h2>Making a game</h2><ul>
+<section class="deki-card"><h2>Guides</h2>
+<p class="deki-card-lede">How screens, art, text and interfaces work.</p>
+<ul>
 <li><a href="guide-components.html">Components</a></li>
 <li><a href="guide-sprites.html">Sprites</a></li>
 <li><a href="guide-animation.html">Animation</a></li>
@@ -235,7 +233,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 <li><a href="guide-units.html">Units</a></li>
 <li><a href="guide-localization.html">Languages</a></li>
 </ul></section>
-<section class="deki-card"><h2>Devices</h2><ul>
+<section class="deki-card"><h2>Devices</h2>
+<p class="deki-card-lede">Every supported device, and how to add your own.</p>
+<ul>
 <li><a href="guide-device-anbernic-rg40xx-h.html">Anbernic RG40XX H</a></li>
 <li><a href="guide-device-lilygo-t-deck.html">LilyGO T-Deck</a></li>
 <li><a href="guide-device-lilygo-t-deck-plus.html">LilyGO T-Deck Plus</a></li>
@@ -244,12 +244,15 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 <li><a href="guide-your-own-device.html">Use your own device</a></li>
 <li><a href="guide-platforms.html">Platforms</a></li>
 </ul></section>
-<section class="deki-card"><h2>Speed</h2><ul>
+<section class="deki-card"><h2>Speed</h2>
+<ul>
 <li><a href="guide-performance.html#guide-performance-profiler">Profiler</a></li>
 <li><a href="guide-performance.html#guide-performance-on-a-device">On a device</a></li>
 <li><a href="guide-performance.html#guide-performance-memory-panel">Memory panel</a></li>
 </ul></section>
-<section class="deki-card"><h2>Reference</h2><ul>
+<section class="deki-card"><h2>Reference</h2>
+<p class="deki-card-lede">Every component and setting, generated from the code.</p>
+<ul>
 <li><a href="engine-core.html">Engine core</a></li>
 <li><a href="settings.html">Project settings</a></li>
 <li><a href="https://github.com/dekiengine/deki-editor">Editor repository</a></li>
@@ -263,10 +266,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div>
 </div>
 </p>
-<div style="display:none"></div><div style="display:none"><a class="el" href="section-start-here.html" title="Start here">Start here</a> <a class="el" href="section-making-a-game.html" title="Making a game">Making a game</a> <a class="el" href="section-devices.html" title="Devices">Devices</a> <a class="el" href="guide-performance.html" title="Speed">Speed</a> <a class="el" href="section-packages.html" title="Packages">Packages</a> <a class="el" href="section-reference.html" title="Reference">Reference</a> <a class="el" href="section-working-on-deki.html" title="Working on Deki">Working on Deki</a></div><div style="display:none"><div class="image">
-<img src="editor.png" alt=""/>
-</div>
-    </div><div style="display:none"></div> </div></div><!-- PageDoc -->
+<div style="display:none"></div><div style="display:none"><a class="el" href="section-start-here.html" title="Start here">Start here</a> <a class="el" href="section-guides.html" title="Guides">Guides</a> <a class="el" href="section-devices.html" title="Devices">Devices</a> <a class="el" href="guide-performance.html" title="Speed">Speed</a> <a class="el" href="section-packages.html" title="Packages">Packages</a> <a class="el" href="section-reference.html" title="Reference">Reference</a> <a class="el" href="section-working-on-deki.html" title="Working on Deki">Working on Deki</a></div><div style="display:none"></div> </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
 </div><!-- doc-content -->

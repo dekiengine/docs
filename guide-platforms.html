@@ -88,7 +88,7 @@ window.addEventListener('load', function () {
     <a class="deki-tab deki-tab-api" href="annotated.html"><span class="deki-nav-label">api reference</span></a>
   </div>
   <div class="deki-bar-links">
-    <a href="https://dekiengine.com/"><span class="deki-nav-label">site</span></a>
+    <a href="https://dekiengine.com/engine/"><span class="deki-nav-label">engine</span></a>
     <a href="https://dekiengine.com/packages/"><span class="deki-nav-label">packages</span></a>
     <a href="https://dekiengine.com/blog/"><span class="deki-nav-label">blog</span></a>
     <span class="deki-bar-sep"></span>
@@ -114,7 +114,7 @@ window.addEventListener('load', function () {
   <td id="projectalign">
    <div id="projectname">Deki<span id="projectnumber">&#160;0.40.1</span>
    </div>
-   <div id="projectbrief">Modular C++ 2D engine for embedded displays and desktop</div>
+   <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
  </tr>
  </tbody>
@@ -236,8 +236,10 @@ What a platform is</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">assetStorage</span>  </td><td class="markdownTableBodyNone">Where a build keeps the game's assets: <span class="tt">internal</span> (the default) or <span class="tt">external</span>. See below.  </td></tr>
 </table>
-<p>What a capability means is the packages' to say, not the editor's. A package whose code tests one at compile time names it in its <span class="tt">package.json</span> <span class="tt">capabilityDefines</span>, and a build for a platform that provides it defines <span class="tt">DEKI_CAPABILITY_&lt;NAME&gt;</span> (<span class="tt">opengl</span> is <span class="tt">DEKI_CAPABILITY_OPENGL</span>, named by deki-rendering, deki-3d and deki-sdl3-integration). A package that draws textures filtered names the capability it does that with in <span class="tt">filtersTexturesWith</span>, so an image's Filter setting applies on a platform that provides it and is drawn Point elsewhere.</p>
-<p>The <b>boot scene</b> holds a <span class="tt"><a class="el" href="class_deki_1_1_platform_setup_component.html" title="Runs the boot scene&#39;s SetupComponents (such as SDCardComponent) one at a time, in order,...">Deki::PlatformSetupComponent</a></span> whose <span class="tt">setupComponents</span> list names, in order, the setup steps that bring the hardware up: a power pin, the display, an I2C bus, touch. Each entry is <span class="tt">{id, typeId}</span>: the id of the child object holding the step, and the hash of the step's qualified class name (<span class="tt"><a class="el" href="namespace_deki.html#a83e2a8e59b9ade12ac092ce334e4bb50" title="FNV-1a of a C string; the hash behind every type and property id.">Deki::HashString</a></span>). A wrong <span class="tt">typeId</span> does not fail; the step silently never runs. <span class="tt">ShippedPlatformTemplates</span> in the editor's tests checks every boot scene the packages ship.</p>
+<p>What a capability means is the packages' to say, not the editor's. A package whose code tests one at compile time names it in its <span class="tt">package.json</span> <span class="tt">capabilityDefines</span>, and a build for a platform that provides it defines <span class="tt">DEKI_CAPABILITY_&lt;NAME&gt;</span> (<span class="tt">opengl</span> is <span class="tt">DEKI_CAPABILITY_OPENGL</span>, named by deki-rendering, deki-3d and deki-sdl3-integration).</p>
+<p>A package that draws textures filtered names the capability it does that with in <span class="tt">filtersTexturesWith</span>, so an image's Filter setting applies on a platform that provides it and is drawn Point elsewhere.</p>
+<p>The <b>boot scene</b> holds a <span class="tt"><a class="el" href="class_deki_1_1_platform_setup_component.html" title="Runs the boot scene&#39;s SetupComponents (such as SDCardComponent) one at a time, in order,...">Deki::PlatformSetupComponent</a></span> whose <span class="tt">setupComponents</span> list names, in order, the setup steps that bring the hardware up: a power pin, the display, an I2C bus, touch. Each entry is <span class="tt">{id, typeId}</span>: the id of the child object holding the step, and the hash of the step's qualified class name (<span class="tt"><a class="el" href="namespace_deki.html#a83e2a8e59b9ade12ac092ce334e4bb50" title="FNV-1a of a C string; the hash behind every type and property id.">Deki::HashString</a></span>).</p>
+<p>A wrong <span class="tt">typeId</span> does not fail; the step silently never runs. <span class="tt">ShippedPlatformTemplates</span> in the editor's tests checks every boot scene the packages ship.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-platforms-where-the-assets-go"></a>
 Where the assets go</h1>
 <p>A build keeps the game's assets in one of two places:</p>
@@ -249,12 +251,16 @@ Where the assets go</h1>
 <p><span class="tt">project_data.bin</span> records the choice, so the engine knows where to look.</p>
 <h2 class="doxsection"><a class="anchor" id="guide-platforms-files-the-game-writes"></a>
 Files the game writes</h2>
-<p>A game writes its own files, such as saves, under <span class="tt">F:/</span> too (<span class="tt">F:/save.bin</span>). On an ESP32 they go to the user data partition at the end of the flash (1 MB on a 16 MB device, 512 KB on 8 MB, 128 KB on 4 MB). Flashing a new build never touches it, so saves survive updates. The game's own data is never written: opening one of its files to write fails, and the log says why. In the desktop build they go to <span class="tt">userdata/</span> beside it, and in a Tactility app to <span class="tt">internal/</span> in the app's user data, with the same rule.</p>
+<p>A game writes its own files, such as saves, under <span class="tt">F:/</span> too (<span class="tt">F:/save.bin</span>). On an ESP32 they go to the user data partition at the end of the flash (1 MB on a 16 MB device, 512 KB on 8 MB, 128 KB on 4 MB). Flashing a new build never touches it, so saves survive updates.</p>
+<p>The game's own data is never written: opening one of its files to write fails, and the log says why.</p>
+<p>In the desktop build they go to <span class="tt">userdata/</span> beside it, and in a Tactility app to <span class="tt">internal/</span> in the app's user data, with the same rule.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-platforms-simulating-a-device"></a>
 Simulating a device</h1>
 <p>A device whose backend has a simulator (QEMU for an ESP32 or ESP32-S3) can be built to run there: tick <b>Simulate in QEMU</b> in the Build panel, then Build and <b>Run</b>. From the command line:</p>
 <div class="fragment"><div class="line">DekiEditor --build-firmware --deploy --simulate --platform lilygo_t_deck_plus &lt;project&gt;</div>
-</div><!-- fragment --><p>The simulated build keeps every step of the device's boot scene and adds the simulator's own after them (the QEMU screen), in a copy under its build directory (<span class="tt">generated/build/&lt;platform&gt;_qemu/simulation/boot.scene</span>). Where the simulator has to run a step another way, the copy says so: an SD card wired for SPI goes on QEMU's SD host. The build log lists each change. The platform's <span class="tt">boot.scene</span>, its normal build and the firmware flashed to the device are not changed, and nothing the simulator needs is compiled into them.</p>
+</div><!-- fragment --><p>The simulated build keeps every step of the device's boot scene and adds the simulator's own after them (the QEMU screen), in a copy under its build directory (<span class="tt">generated/build/&lt;platform&gt;_qemu/simulation/boot.scene</span>).</p>
+<p>Where the simulator has to run a step another way, the copy says so: an SD card wired for SPI goes on QEMU's SD host. The build log lists each change.</p>
+<p>The platform's <span class="tt">boot.scene</span>, its normal build and the firmware flashed to the device are not changed, and nothing the simulator needs is compiled into them.</p>
 <p>The simulated device has an SD card, made fresh for each build in <span class="tt">simulation/sd_card</span>: the assets, as the SD Card Deploy panel would copy them, for a target that keeps them on the card; empty for one that keeps them inside.</p>
 <p>A backend offers this with <span class="tt">ITargetBuilder::SupportsSimulation</span>, <span class="tt">GetSimulatorName</span> and <span class="tt">MakeSimulationBootScene</span> (with <span class="tt">AddSimulationSteps</span> from <span class="tt"><a class="el" href="_simulation_boot_scene_8h.html">deki-editor/build/SimulationBootScene.h</a></span>), and reads <span class="tt">BuildOptions::simulate</span> for the rest: its own build directory, the card, and what deploy does.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-platforms-where-platforms-come-from"></a>
@@ -341,7 +347,10 @@ From the command line</h1>
 <div class="fragment"><div class="line">DekiEditor --tool update_platform --args &#39;{&quot;platform_id&quot;:&quot;lilygo_t_deck_plus&quot;}&#39; &lt;project&gt;</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="guide-platforms-in-the-code"></a>
 In the code</h1>
-<p><span class="tt"><a class="el" href="_platform_config_8h.html">deki-editor/build/PlatformConfig.h</a></span> is the platform and the registry. <span class="tt"><a class="el" href="_platform_templates_8h.html">deki-editor/build/PlatformTemplates.h</a></span> is everything on this page about packages: finding offers, adopting, the origin record, update and restore. Both are in the editor's SDK, so a package's build backend can use them. </p>
+<p><span class="tt"><a class="el" href="_platform_config_8h.html">deki-editor/build/PlatformConfig.h</a></span> is the platform and the registry. <span class="tt"><a class="el" href="_platform_templates_8h.html">deki-editor/build/PlatformTemplates.h</a></span> is everything on this page about packages: finding offers, adopting, the origin record, update and restore. Both are in the editor's SDK, so a package's build backend can use them.</p>
+<p> 
+<nav class="deki-steps"><a class="deki-step deki-step-back" href="guide-your-own-device.html"><span>Previous</span>Use your own device</a><a class="deki-step deki-step-on" href="guide-performance.html"><span>Next</span>Speed</a></nav>
+ </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->

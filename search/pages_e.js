@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['game_0',['game',['../section-making-a-game.html',1,'Making a game'],['../guide-first-game.html',1,'Your first game']]],
+  ['game_0',['Your first game',['../guide-first-game.html',1,'section-start-here']]],
   ['game_20logic_1',['Game logic',['../section-packages.html#autotoc_md1',1,'']]],
   ['game_20on_20it_2',['game on it',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-putting-a-game-on-it',1,'Putting a game on it'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-putting-a-game-on-it',1,'Putting a game on it']]],
   ['game_20writes_3',['Files the game writes',['../guide-platforms.html#guide-platforms-files-the-game-writes',1,'']]],
@@ -25,5 +25,6 @@ var searchData=
   ['guid_20registration_20editor_22',['GUID Registration (Editor)',['../guide-sprite-system.html#guide-sprite-system-guid-registration-editor',1,'']]],
   ['guid_20stays_20in_20sync_23',['How font.guid stays in sync',['../guide-font-system.html#guide-font-system-how-fontguid-stays-in-sync',1,'']]],
   ['guid_20vs_20source_24',['Dual-Field Pattern (guid vs source)',['../guide-asset-system.html#guide-asset-system-dual-field-pattern-guid-vs-source',1,'']]],
-  ['guids_20are_20generated_25',['Where deterministic GUIDs are generated',['../guide-asset-system.html#guide-asset-system-where-deterministic-guids-are-generated',1,'']]]
+  ['guides_25',['Guides',['../section-guides.html',1,'index']]],
+  ['guids_20are_20generated_26',['Where deterministic GUIDs are generated',['../guide-asset-system.html#guide-asset-system-where-deterministic-guids-are-generated',1,'']]]
 ];

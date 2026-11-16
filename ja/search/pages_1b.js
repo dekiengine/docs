@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['ui_20widgets_0',['UI widgets',['../guide-ui-widgets.html',1,'section-making-a-game']]],
+  ['ui_20widgets_0',['UI widgets',['../guide-ui-widgets.html',1,'section-guides']]],
   ['up_1',['4.8 Clean up',['../guide-releasing.html#guide-releasing-48-clean-up',1,'']]],
   ['up_20for_20you_2',['up for you',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-what-is-set-up-for-you',1,'What is set up for you'],['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-what-is-set-up-for-you',1,'What is set up for you'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-what-is-set-up-for-you',1,'What is set up for you'],['../guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-what-is-set-up-for-you',1,'What is set up for you'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-what-is-set-up-for-you',1,'What is set up for you']]],
   ['use_20one_3',['Use one',['../guide-assets.html#guide-assets-use-one',1,'']]],

@@ -10,7 +10,7 @@ var searchData=
   ['takes_20it_3a_20call_20sites_20and_20the_20memory_20panel_7',['What takes it: call sites, and the Memory panel',['../guide-memory.html#guide-memory-what-takes-it-call-sites-and-the-memory-panel',1,'']]],
   ['template_8',['AssetRef&amp;lt;T&amp;gt; Template',['../guide-asset-system.html#guide-asset-system-assetreft-template',1,'']]],
   ['tex_20file_20format_202dtx_9',['.tex File Format (2DTX)',['../guide-sprite-system.html#guide-sprite-system-tex-file-format-2dtx',1,'']]],
-  ['text_10',['Text',['../guide-text.html',1,'section-making-a-game']]],
+  ['text_10',['Text',['../guide-text.html',1,'section-guides']]],
   ['text_11',['Show text',['../guide-text.html#guide-text-show-text',1,'']]],
   ['text_20in_20code_12',['Showing text in code',['../guide-localization.html#guide-localization-showing-text-in-code',1,'']]],
   ['textureimporter_13',['Import Pipeline: TextureImporter',['../guide-sprite-system.html#guide-sprite-system-import-pipeline-textureimporter',1,'']]],

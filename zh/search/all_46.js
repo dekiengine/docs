@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['快速入门_0',['快速入门',['../guide-getting-started.html',1,'section-start-here']]]
+  ['恢复_0',['恢复',['../guide-project-layout.html#guide-project-layout-recovery',1,'']]]
 ];
