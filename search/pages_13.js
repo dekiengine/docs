@@ -1,24 +1,12 @@
 var searchData=
 [
-  ['label_20writes_20itself_0',['&lt;span class=&quot;tt&quot;&gt;AllocContext&lt;/span&gt; - the label writes itself',['../guide-memory.html#guide-memory-alloccontext---the-label-writes-itself',1,'']]],
-  ['languages_1',['Languages',['../guide-localization.html',1,'section-guides']]],
-  ['lay_20out_20the_20screen_2',['Lay out the screen',['../guide-first-app.html#guide-first-app-lay-out-the-screen',1,'']]],
-  ['layer_3a_20imemoryprovider_3',['Platform layer: &lt;span class=&quot;tt&quot;&gt;IMemoryProvider&lt;/span&gt;',['../guide-memory.html#guide-memory-platform-layer-imemoryprovider',1,'']]],
-  ['layout_4',['Layout',['../guide-project-layout.html#guide-project-layout-layout',1,'']]],
-  ['layout_5',['Project layout',['../guide-project-layout.html',1,'section-start-here']]],
-  ['lazy_20loading_6',['Lazy Loading',['../guide-asset-system.html#guide-asset-system-lazy-loading',1,'']]],
-  ['lilygo_20t_20deck_7',['LilyGO T-Deck',['../guide-device-lilygo-t-deck.html',1,'section-devices']]],
-  ['lilygo_20t_20deck_20plus_8',['LilyGO T-Deck Plus',['../guide-device-lilygo-t-deck-plus.html',1,'section-devices']]],
-  ['lilygo_20t_20display_20s3_20amoled_9',['LilyGO T-Display S3 AMOLED',['../guide-device-lilygo-t-display-s3-amoled.html',1,'section-devices']]],
-  ['line_10',['From the command line',['../guide-platforms.html#guide-platforms-from-the-command-line',1,'']]],
-  ['lint_11',['The lint',['../guide-memory.html#guide-memory-the-lint',1,'']]],
-  ['load_20from_20disk_12',['Rule: &lt;span class=&quot;tt&quot;&gt;guid&lt;/span&gt; always = &quot;the file to load from disk&quot;',['../guide-asset-system.html#guide-asset-system-rule-guid-always--the-file-to-load-from-disk',1,'']]],
-  ['loading_13',['Lazy Loading',['../guide-asset-system.html#guide-asset-system-lazy-loading',1,'']]],
-  ['loading_20flow_14',['Asset Loading Flow',['../guide-asset-system.html#guide-asset-system-asset-loading-flow',1,'']]],
-  ['logic_15',['Game logic',['../section-packages.html#autotoc_md1',1,'']]],
-  ['look_20around_16',['Look around',['../guide-getting-started.html#guide-getting-started-look-around',1,'']]],
-  ['looks_17',['Changing how it looks',['../guide-ui-widgets.html#guide-ui-widgets-changing-how-it-looks',1,'']]],
-  ['looks_20wrong_18',['If the screen looks wrong',['../guide-your-own-device.html#guide-your-own-device-if-the-screen-looks-wrong',1,'']]],
-  ['lookup_20table_20asset_5ftable_20bin_19',['Asset Lookup Table (asset_table.bin)',['../guide-asset-system.html#guide-asset-system-asset-lookup-table-asset_tablebin',1,'']]],
-  ['lvgl_20',['Coming from LVGL',['../guide-coming-from-lvgl.html',1,'section-start-here']]]
+  ['keep_20the_20data_20file_20with_20it_0',['Keep the .data file with it',['../guide-assets.html#guide-assets-keep-the-data-file-with-it',1,'']]],
+  ['key_20files_1',['Key Files',['../guide-asset-system.html#guide-asset-system-key-files',1,'Key Files'],['../guide-font-system.html#guide-font-system-key-files',1,'Key Files'],['../guide-sprite-system.html#guide-sprite-system-key-files',1,'Key Files']]],
+  ['key_20held_20down_2',['Is a key held down?',['../guide-input.html#guide-input-is-a-key-held-down',1,'']]],
+  ['key_20just_20go_20down_3',['Did a key just go down?',['../guide-input.html#guide-input-did-a-key-just-go-down',1,'']]],
+  ['key_20types_20in_20the_20table_4',['Key types in the table',['../guide-asset-system.html#guide-asset-system-key-types-in-the-table',1,'']]],
+  ['keyboard_20and_20trackball_5',['The T-Deck&apos;s keyboard and trackball',['../guide-input.html#guide-input-the-t-decks-keyboard-and-trackball',1,'']]],
+  ['keys_6',['Keys',['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-keys',1,'']]],
+  ['keys_20and_20focus_7',['Keys and focus',['../guide-ui-widgets.html#guide-ui-widgets-keys-and-focus',1,'']]],
+  ['know_8',['know',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-good-to-know',1,'Good to know'],['../guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-good-to-know',1,'Good to know'],['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-good-to-know',1,'Good to know'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-good-to-know',1,'Good to know'],['../guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-good-to-know',1,'Good to know'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-good-to-know',1,'Good to know'],['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-good-to-know',1,'Good to know'],['../guide-physics.html#guide-physics-good-to-know',1,'Good to know']]]
 ];

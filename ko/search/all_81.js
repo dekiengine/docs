@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['주요_20파일_0',['주요 파일',['../guide-asset-system.html#guide-asset-system-key-files',1,'주요 파일'],['../guide-font-system.html#guide-font-system-key-files',1,'주요 파일'],['../guide-sprite-system.html#guide-sprite-system-key-files',1,'주요 파일']]]
+  ['좋은_20프로젝트_20설정_0',['알아 두면 좋은 프로젝트 설정',['../guide-performance.html#autotoc_md35',1,'']]]
 ];

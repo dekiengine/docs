@@ -59,13 +59,13 @@ var section_guides =
       [ "Different settings per device", "guide-assets.html#guide-assets-different-settings-per-device", null ]
     ] ],
     [ "画面", "guide-screens.html", [
-      [ "カメラ", "guide-screens.html#autotoc_md22", null ],
-      [ "各画面に映る範囲", "guide-screens.html#autotoc_md23", null ],
-      [ "画面に固定する", "guide-screens.html#autotoc_md24", null ],
-      [ "レシピ", "guide-screens.html#autotoc_md25", null ],
-      [ "プレビュー", "guide-screens.html#autotoc_md26", null ],
-      [ "カラーフォーマット", "guide-screens.html#autotoc_md27", null ],
-      [ "デバイス上では", "guide-screens.html#autotoc_md28", null ]
+      [ "カメラ", "guide-screens.html#autotoc_md47", null ],
+      [ "各画面に映る範囲", "guide-screens.html#autotoc_md48", null ],
+      [ "画面に固定する", "guide-screens.html#autotoc_md49", null ],
+      [ "レシピ", "guide-screens.html#autotoc_md50", null ],
+      [ "プレビュー", "guide-screens.html#autotoc_md51", null ],
+      [ "カラーフォーマット", "guide-screens.html#autotoc_md52", null ],
+      [ "デバイス上では", "guide-screens.html#autotoc_md53", null ]
     ] ],
     [ "単位", "guide-units.html", [
       [ "ルール", "guide-units.html#guide-units-the-rule", null ],

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['数値の読み方_0',['数値の読み方',['../guide-performance.html#autotoc_md21',1,'']]]
+  ['採用_3a_20プロジェクトはコピーを受け取る_0',['採用: プロジェクトはコピーを受け取る',['../guide-platforms.html#autotoc_md43',1,'']]]
 ];

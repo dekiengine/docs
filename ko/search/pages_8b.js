@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['케이퍼빌리티_20이름입니다_0',['영역 이름은 케이퍼빌리티 이름입니다',['../guide-memory.html#autotoc_md6',1,'']]]
+  ['컴포넌트_0',['컴포넌트',['../engine-core.html#engine-components',1,'']]],
+  ['컴포넌트_20레퍼런스_1',['컴포넌트 레퍼런스',['../engine-core.html#engine-component-reference',1,'']]],
+  ['컴포넌트_20작성하기_2',['컴포넌트 작성하기',['../guide-getting-started.html#guide-getting-started-write-a-component',1,'']]]
 ];

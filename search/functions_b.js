@@ -27,5 +27,6 @@ var searchData=
   ['missingcapabilities_24',['MissingCapabilities',['../namespace_deki_editor_1_1_c_make_gen.html#a5da71b32db273daf61f2e9392ed31481',1,'DekiEditor::CMakeGen']]],
   ['mix_25',['Mix',['../namespace_deki_editor_1_1_motion.html#ab7e8391770a59aadb0d31d0fb6152641',1,'DekiEditor::Motion']]],
   ['modifyasset_26',['ModifyAsset',['../class_deki_editor_1_1_editor_u_i.html#aeeb4f300257263da987934862772c16f',1,'DekiEditor::EditorUI']]],
-  ['multiply_27',['Multiply',['../class_deki_1_1_color.html#aececf1046c56363c579c79e65e52ab21',1,'Deki::Color']]]
+  ['mouseray_27',['MouseRay',['../class_deki_editor_1_1_scene_view.html#a70895add4760637b198270fc3d03cea2',1,'DekiEditor::SceneView']]],
+  ['multiply_28',['Multiply',['../class_deki_1_1_color.html#aececf1046c56363c579c79e65e52ab21',1,'Deki::Color']]]
 ];

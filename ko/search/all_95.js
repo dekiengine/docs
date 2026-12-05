@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['포맷_0',['색상 포맷',['../guide-screens.html#autotoc_md27',1,'']]]
+  ['편집_20업데이트_20복원_0',['출처: 편집, 업데이트, 복원',['../guide-platforms.html#autotoc_md45',1,'']]]
 ];

@@ -1,49 +1,49 @@
 var section_working_on_deki =
 [
     [ "メモリ", "guide-memory.html", [
-      [ "ルール", "guide-memory.html#autotoc_md0", null ],
-      [ "<span class=\"tt\">Deki::Buffer&lt;T&gt;</span> - これを使う", "guide-memory.html#autotoc_md1", [
-        [ "アリーナを使わない理由", "guide-memory.html#autotoc_md2", null ]
+      [ "ルール", "guide-memory.html#autotoc_md15", null ],
+      [ "<span class=\"tt\">Deki::Buffer&lt;T&gt;</span> - これを使う", "guide-memory.html#autotoc_md16", [
+        [ "アリーナを使わない理由", "guide-memory.html#autotoc_md17", null ]
       ] ],
-      [ "領域 - 毎回あなたが選ぶ", "guide-memory.html#autotoc_md3", [
-        [ "領域は名前なので、パッケージが独自に追加できる", "guide-memory.html#autotoc_md4", null ],
-        [ "領域を提供するのはデバイスの仕事", "guide-memory.html#autotoc_md5", null ],
-        [ "領域名はケーパビリティ名でもある", "guide-memory.html#autotoc_md6", null ],
-        [ "配置は 1 回で決まる。フォールバックはない", "guide-memory.html#autotoc_md7", null ]
+      [ "領域 - 毎回あなたが選ぶ", "guide-memory.html#autotoc_md18", [
+        [ "領域は名前なので、パッケージが独自に追加できる", "guide-memory.html#autotoc_md19", null ],
+        [ "領域を提供するのはデバイスの仕事", "guide-memory.html#autotoc_md20", null ],
+        [ "領域名はケーパビリティ名でもある", "guide-memory.html#autotoc_md21", null ],
+        [ "配置は 1 回で決まる。フォールバックはない", "guide-memory.html#autotoc_md22", null ]
       ] ],
-      [ "API のその他の部分", "guide-memory.html#autotoc_md8", [
-        [ "メモリの行き先を調べる", "guide-memory.html#autotoc_md9", null ],
-        [ "シーンの切り替え", "guide-memory.html#autotoc_md10", null ]
+      [ "API のその他の部分", "guide-memory.html#autotoc_md23", [
+        [ "メモリの行き先を調べる", "guide-memory.html#autotoc_md24", null ],
+        [ "シーンの切り替え", "guide-memory.html#autotoc_md25", null ]
       ] ],
-      [ "<span class=\"tt\">AllocContext</span> - ラベルは自動で書かれる", "guide-memory.html#autotoc_md11", [
-        [ "取り除く", "guide-memory.html#autotoc_md12", null ]
+      [ "<span class=\"tt\">AllocContext</span> - ラベルは自動で書かれる", "guide-memory.html#autotoc_md26", [
+        [ "取り除く", "guide-memory.html#autotoc_md27", null ]
       ] ],
-      [ "<span class=\"tt\">Deki::Vector&lt;T&gt;</span> - 実行時に個数が変わる場合", "guide-memory.html#autotoc_md13", [
-        [ "<span class=\"tt\">std::vector</span>、<span class=\"tt\">std::string</span>、通常の <span class=\"tt\">new</span>", "guide-memory.html#autotoc_md14", null ]
+      [ "<span class=\"tt\">Deki::Vector&lt;T&gt;</span> - 実行時に個数が変わる場合", "guide-memory.html#autotoc_md28", [
+        [ "<span class=\"tt\">std::vector</span>、<span class=\"tt\">std::string</span>、通常の <span class=\"tt\">new</span>", "guide-memory.html#autotoc_md29", null ]
       ] ],
-      [ "プラットフォームレイヤー: <span class=\"tt\">IMemoryProvider</span>", "guide-memory.html#autotoc_md15", null ],
-      [ "lint", "guide-memory.html#autotoc_md16", null ]
+      [ "プラットフォームレイヤー: <span class=\"tt\">IMemoryProvider</span>", "guide-memory.html#autotoc_md30", null ],
+      [ "lint", "guide-memory.html#autotoc_md31", null ]
     ] ],
     [ "アセットシステム", "guide-asset-system.html", [
-      [ "AssetRef&lt;T&gt; テンプレート", "guide-asset-system.html#guide-asset-system-assetreft-template", [
-        [ "遅延読み込み", "guide-asset-system.html#guide-asset-system-lazy-loading", null ]
+      [ "AssetRef&lt;T&gt; テンプレート", "guide-asset-system.html#autotoc_md0", [
+        [ "遅延読み込み", "guide-asset-system.html#autotoc_md1", null ]
       ] ],
-      [ "二重フィールドのパターン (guid と source)", "guide-asset-system.html#guide-asset-system-dual-field-pattern-guid-vs-source", [
-        [ "ルール: <span class=\"tt\">guid</span> は常に「ディスクから読み込むファイル」", "guide-asset-system.html#guide-asset-system-rule-guid-always--the-file-to-load-from-disk", null ],
-        [ "スプライトとフォントが異なる理由", "guide-asset-system.html#guide-asset-system-why-sprites-and-fonts-differ", null ],
-        [ "生成されるコードのパターン", "guide-asset-system.html#guide-asset-system-generated-code-pattern", null ]
+      [ "二重フィールドのパターン (guid と source)", "guide-asset-system.html#autotoc_md2", [
+        [ "ルール: <span class=\"tt\">guid</span> は常に「ディスクから読み込むファイル」", "guide-asset-system.html#autotoc_md3", null ],
+        [ "スプライトとフォントが異なる理由", "guide-asset-system.html#autotoc_md4", null ],
+        [ "生成されるコードのパターン", "guide-asset-system.html#autotoc_md5", null ]
       ] ],
-      [ "決定的な GUID の生成", "guide-asset-system.html#guide-asset-system-deterministic-guid-generation", [
-        [ "シードの形式 (絶対に変更しないでください)", "guide-asset-system.html#guide-asset-system-seed-formats-never-change-these", null ],
-        [ "決定的な GUID が生成される場所", "guide-asset-system.html#guide-asset-system-where-deterministic-guids-are-generated", null ]
+      [ "決定的な GUID の生成", "guide-asset-system.html#autotoc_md6", [
+        [ "シードの形式 (絶対に変更しないでください)", "guide-asset-system.html#autotoc_md7", null ],
+        [ "決定的な GUID が生成される場所", "guide-asset-system.html#autotoc_md8", null ]
       ] ],
-      [ "アセット検索テーブル (asset_table.bin)", "guide-asset-system.html#guide-asset-system-asset-lookup-table-asset_tablebin", [
-        [ "ハッシュ関数 (FNV-1a 32 ビット)", "guide-asset-system.html#guide-asset-system-hash-function-fnv-1a-32-bit", null ],
-        [ "テーブル内のキーの種類", "guide-asset-system.html#guide-asset-system-key-types-in-the-table", null ],
-        [ "テーブルの 2 つのバージョン", "guide-asset-system.html#guide-asset-system-two-versions-of-the-table", null ]
+      [ "アセット検索テーブル (asset_table.bin)", "guide-asset-system.html#autotoc_md9", [
+        [ "ハッシュ関数 (FNV-1a 32 ビット)", "guide-asset-system.html#autotoc_md10", null ],
+        [ "テーブル内のキーの種類", "guide-asset-system.html#autotoc_md11", null ],
+        [ "テーブルの 2 つのバージョン", "guide-asset-system.html#autotoc_md12", null ]
       ] ],
-      [ "アセットの読み込みの流れ", "guide-asset-system.html#guide-asset-system-asset-loading-flow", null ],
-      [ "主なファイル", "guide-asset-system.html#guide-asset-system-key-files", null ]
+      [ "アセットの読み込みの流れ", "guide-asset-system.html#autotoc_md13", null ],
+      [ "主なファイル", "guide-asset-system.html#autotoc_md14", null ]
     ] ],
     [ "スプライトシステム", "guide-sprite-system.html", [
       [ "概要", "guide-sprite-system.html#guide-sprite-system-overview", null ],

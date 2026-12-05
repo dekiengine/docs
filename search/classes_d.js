@@ -13,7 +13,9 @@ var searchData=
   ['platformtemplate_10',['PlatformTemplate',['../struct_deki_editor_1_1_platform_template.html',1,'DekiEditor']]],
   ['postinstalldef_11',['PostInstallDef',['../struct_deki_editor_1_1_post_install_def.html',1,'DekiEditor']]],
   ['power_12',['Power',['../class_deki_1_1_power.html',1,'Deki']]],
-  ['propertybinding_13',['PropertyBinding',['../struct_deki_1_1_property_binding.html',1,'Deki']]],
-  ['propertyinfo_14',['PropertyInfo',['../struct_deki_1_1_property_info.html',1,'Deki']]],
-  ['propertyref_15',['PropertyRef',['../struct_deki_1_1_property_ref.html',1,'Deki']]]
+  ['profilersource_13',['ProfilerSource',['../class_deki_editor_1_1_profiler_source.html',1,'DekiEditor']]],
+  ['profilerspan_14',['ProfilerSpan',['../struct_deki_editor_1_1_profiler_span.html',1,'DekiEditor']]],
+  ['propertybinding_15',['PropertyBinding',['../struct_deki_1_1_property_binding.html',1,'Deki']]],
+  ['propertyinfo_16',['PropertyInfo',['../struct_deki_1_1_property_info.html',1,'Deki']]],
+  ['propertyref_17',['PropertyRef',['../struct_deki_1_1_property_ref.html',1,'Deki']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['時間に_202_20つの決まりがある理由_0',['時間に 2 つの決まりがある理由',['../guide-units.html#guide-units-why-time-has-two-conventions',1,'']]]
+  ['提供元_3a_20編集、アップデート、復元_0',['提供元: 編集、アップデート、復元',['../guide-platforms.html#autotoc_md44',1,'']]]
 ];

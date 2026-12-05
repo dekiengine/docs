@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['概述_0',['概述',['../guide-font-system.html#guide-font-system-overview',1,'概述'],['../guide-sprite-system.html#guide-sprite-system-overview',1,'概述']]]
+  ['核心_20设置_0',['核心 设置',['../engine-core.html#engine-core-settings',1,'核心 设置'],['../settings.html#settings-core-settings',1,'核心 设置']]]
 ];

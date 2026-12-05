@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['を使わないが、それで問題ない_0',['データシートは SI を使わないが、それで問題ない',['../guide-units.html#guide-units-datasheets-do-not-use-si-and-that-is-fine',1,'']]],
-  ['を呼び出すもの_3a_1',['EnsureFontSizeBaked を呼び出すもの:',['../guide-font-system.html#guide-font-system-who-calls-ensurefontsizebaked',1,'']]]
+  ['はじめに_0',['はじめに',['../guide-getting-started.html',1,'section-start-here']]],
+  ['は常に「ディスクから読み込むファイル」_1',['ルール: &lt;span class=&quot;tt&quot;&gt;guid&lt;/span&gt; は常に「ディスクから読み込むファイル」',['../guide-asset-system.html#autotoc_md3',1,'']]]
 ];

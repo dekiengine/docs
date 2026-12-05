@@ -62,26 +62,12 @@ window.addEventListener('load', function () {
 </head>
 <body>
 <div class="deki-bar">
-  <a class="deki-brand" href="https://dekiengine.com/zh/">
-    <!-- The site's cat, hugo-dekiengine/layouts/partials/deki-cat.html, kept still by deki.css.
-         Its clip path is gone: only the entrance animation needs it. -->
-    <svg class="brand-mark deki-cat" aria-hidden="true" focusable="false" viewBox="0 0 16 9" width="32" height="18" shape-rendering="crispEdges"><style>.deki-cat .cat-paws{opacity:1}
-@keyframes deki-cat-paws-in{0%{opacity:0}30.77%{opacity:1}100%{opacity:1}}
-.deki-cat .cat-paws{animation:deki-cat-paws-in 1.3s step-end 0s both}
-.deki-cat .cat-peek{transform:none}
-@keyframes deki-cat-peek-in{0%{transform:translateY(8px)}46.15%{transform:translateY(7px)}53.85%{transform:translateY(6px)}61.54%{transform:translateY(5px)}69.23%{transform:translateY(4px)}76.92%{transform:translateY(3px)}84.62%{transform:translateY(2px)}92.31%{transform:translateY(1px)}100%{transform:none}}
-.deki-cat .cat-peek{animation:deki-cat-peek-in 1.3s step-end 0s both}
-.deki-cat .cat-shut{opacity:0}
-@keyframes deki-cat-shut-idle{0%{opacity:0}8.53%{opacity:1}8.81%{opacity:0}41.96%{opacity:1}42.24%{opacity:0}42.58%{opacity:1}42.87%{opacity:0}77.26%{opacity:1}79.82%{opacity:0}100%{opacity:0}}
-.deki-cat .cat-shut{animation:deki-cat-shut-idle 35.18s step-end 1.3s infinite}
-.deki-cat .cat-face{transform:none}
-@keyframes deki-cat-face-idle{0%{transform:none}18.76%{transform:translate(-1px,0px)}22.74%{transform:none}51.39%{transform:translate(1px,0px)}55.37%{transform:none}65.32%{transform:translate(0px,-1px)}68.73%{transform:none}88.35%{transform:translate(-1px,0px)}90.62%{transform:translate(1px,0px)}92.89%{transform:none}100%{transform:none}}
-.deki-cat .cat-face{animation:deki-cat-face-idle 35.18s step-end 1.3s infinite}
-.deki-cat .cat-ear{transform:none}
-@keyframes deki-cat-ear-idle{0%{transform:none}31.27%{transform:translateY(1px)}31.5%{transform:none}31.78%{transform:translateY(1px)}32.01%{transform:none}100%{transform:none}}
-.deki-cat .cat-ear{animation:deki-cat-ear-idle 35.18s step-end 1.3s infinite}
-@media (prefers-reduced-motion:reduce){.deki-cat *{animation:none!important}}</style><g><g><g class="cat-peek"><g class="cat-ear"><rect x="12" y="0" width="1" height="1" fill="#3bc3ff"/><rect x="11" y="1" width="2" height="1" fill="#3bc3ff"/></g><rect x="3" y="0" width="1" height="1" fill="#3bc3ff"/><rect x="3" y="1" width="2" height="1" fill="#3bc3ff"/><rect x="3" y="2" width="10" height="1" fill="#3bc3ff"/><rect x="2" y="3" width="12" height="1" fill="#3bc3ff"/><rect x="2" y="4" width="12" height="1" fill="#3bc3ff"/><rect x="2" y="5" width="12" height="1" fill="#3bc3ff"/><rect x="2" y="6" width="12" height="1" fill="#3bc3ff"/><rect x="2" y="7" width="12" height="1" fill="#3bc3ff"/><g class="cat-face"><rect x="4" y="4" width="1" height="1" fill="#0a0b0d"/><rect x="5" y="4" width="1" height="1" fill="#e8e6e1"/><rect x="10" y="4" width="1" height="1" fill="#0a0b0d"/><rect x="11" y="4" width="1" height="1" fill="#e8e6e1"/><rect x="4" y="5" width="2" height="1" fill="#0a0b0d"/><rect x="10" y="5" width="2" height="1" fill="#0a0b0d"/><rect x="7" y="6" width="2" height="1" fill="#ff8fb8"/><g class="cat-shut"><rect x="4" y="4" width="2" height="1" fill="#3bc3ff"/><rect x="10" y="4" width="2" height="1" fill="#3bc3ff"/></g></g></g></g><g class="cat-paws"><rect x="3" y="7" width="2" height="1" fill="#9de1ff"/><rect x="11" y="7" width="2" height="1" fill="#9de1ff"/></g><rect x="0" y="8" width="16" height="1" fill="#0c82bf"/></g></svg>
-    <span class="deki-brand-name">DEKI<span class="deki-slash">/</span>ENGINE</span>
+  <a class="deki-brand" href="https://dekiengine.com/zh/" aria-label="Deki">
+    <!-- The Deki icon and wordmark, as on the site (hugo-dekiengine/layouts/partials/deki-logo.html),
+         from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
+         every link here loads a whole page. -->
+    <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
+    <svg class="deki-wordmark" aria-hidden="true" focusable="false" viewBox="-4 -4 298.0 78.9"><g transform="translate(0.00 58.08) skewX(-10)"><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(8.80 8.80)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.92 7.92)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.04 7.04)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(6.16 6.16)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(5.28 5.28)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(4.40 4.40)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(3.52 3.52)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(2.64 2.64)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(1.76 1.76)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(0.88 0.88)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" fill="#E8E6E1"/></g></svg>
   </a>
   <span class="deki-bar-tag">文档</span>
   <div class="deki-tabs">
@@ -113,7 +99,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.40.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.0</span>
    </div>
    <div id="projectbrief">带可视化编辑器的模块化 C++ 引擎，支持 2D 和 3D</div>
   </td>
@@ -201,7 +187,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-memory.h
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_build_2docs_2md-zh_2guide-memory"></a></p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md0"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
 规则</h1>
 <p><b>在设备上运行的代码中，每一次分配都要经过引擎。</b> 无论是引擎的运行时代码还是包的运行时代码，都不得使用 <span class="tt">new[]</span>、<span class="tt">malloc</span> 或 <span class="tt">heap_caps_*</span>。<span class="tt">Deki::Memory</span> 是统筹者；<span class="tt">Deki::Buffer&lt;T&gt;</span> 则几乎总是你需要的东西。</p>
 <p>这不是代码风格上的偏好，并且由 <a href="https://github.com/dekiengine/deki-editor/blob/master/tools/ci/check_allocations.py"><span class="tt">tools/ci/check_allocations.py</span></a> 强制执行。这条规则必须成立的三个原因：</p>
@@ -210,7 +196,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-memory.h
 <li><b>只有引擎知道内存应该放在哪里。</b> 这块设备是否有外部 RAM、外部 RAM 慢多少、某个外设能否访问某个区域，这些都是平台的属性，而不是调用方的属性。自行选择区域的调用方，换到下一块设备上就是错的。</li>
 <li><b><span class="tt">Deki::Memory</span> 同时也负责统计和泄漏检查。</b> 统计数据、重复释放防护以及（调试构建中的）泄漏表都在它背后。绕过它的分配是不可见的。</li>
 </ol>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
 <span class="tt">Deki::Buffer&lt;T&gt;</span> - 请使用它</h1>
 <p><span class="tt">&lt;deki/providers/Buffer.h&gt;</span>。一个拥有所有权的数组，通过 <span class="tt">Deki::Memory</span> 分配，并会自行释放。</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;deki/providers/Buffer.h&gt;</span></div>
@@ -234,10 +220,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-memory.h
 <li><span class="tt">Reset()</span> 提前释放；<span class="tt">Release()</span> 交出原始指针，之后由调用方负责调用 <span class="tt">Deki::Memory::Free</span>。按照设计，<span class="tt">Release</span> 很少使用。</li>
 </ul>
 <p>唯一没有自动化的是*内存是否到手*：在创建缓冲区的地方检查一次 <span class="tt">if (!buffer)</span>，而不是在其后的每个分支中逐层回退。</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
 为什么不用 arena</h2>
 <p>帧 arena 同样可以省去失败处理，但它必须预先确定大小。一个足以容纳单次全屏渐变烘焙的 arena 会预留 150 KB，无论项目是否用到渐变；在只有几百 KB 堆的芯片上，这相当于为一个可能并不存在的功能占用了一半内存。arena 在有余量的地方才划算。这里的大多数分配都是长期存在的，并且本来就归某个对象所有：字形表、像素数据、粒子列、帧缓冲区，这正是 RAII 所服务的，而 arena 不是。</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
 区域 - 每次都由你选择</h1>
 <p><span class="tt">&lt;deki/providers/Memory.h&gt;</span>。<b>没有默认值，也不做任何推断。</b> 每个分配调用都要指定一个区域，省略它就无法编译。</p>
 <table class="markdownTable">
@@ -249,7 +235,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-memory.h
 <td class="markdownTableBodyNone"><span class="tt">Deki::Memory::External</span>  </td><td class="markdownTableBodyNone">设备有 PSRAM 时使用 PSRAM。以 MB 计，但明显更慢：它要通过 SPI 访问  </td></tr>
 </table>
 <p><span class="tt">Deki::Memory::AllocateDma(bytes, region)</span> 额外加上一个约束：DMA 引擎必须能够读取该内存块。这与放置位置是正交的：无论设备将帧缓冲区放在内部还是 PSRAM 中，它都必须可被访问，因此它是一个单独的入口点，而不是第三个区域。</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
 区域就是一个名称，所以包可以添加自己的区域</h2>
 <p>引擎自带两个区域。这个集合是开放的：</p>
 <div class="fragment"><div class="line"><span class="comment">// in a board-support package - no engine change, no registration call</span></div>
@@ -262,13 +248,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-memory.h
 </div><!-- fragment --><p>包将自己的区域放在<b>自己的命名空间</b>中，而不是放在 <span class="tt">Deki::Memory</span> 中。它本来也做不到（类是封闭的），而这正是关键所在。两个都想要 <span class="tt">Rtc</span> 常量的设备包不会冲突，因为语言本身会把它们分开。常量放在哪里从来都不重要：区域的身份是其名称的哈希值，所以把它从一个命名空间移到另一个命名空间不会带来任何变化。</p>
 <p><span class="tt">Region()</span> 在编译期用引擎其余部分使用的同一个 FNV-1a 对名称进行哈希，因此区域是一个常量表达式，提供者可以对它使用 switch。</p>
 <p><b>两个包命名了同一个区域，就表示同一个区域</b>。正是这样，两个设备包无需协调就能在 <span class="tt">"rtc"</span> 上达成一致，就像两个包都要求 <span class="tt">spi</span> 能力一样。无法应对的情况是两个包用同一个词表示*不同*的东西，所以对不是你发明的名称要加上限定：<span class="tt">particles.scratch</span>、<span class="tt">esp32.rtc</span>。由于分配头只存储 id，调试构建会报告哈希值相同的两个不同名称。</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
 提供区域是设备的职责</h2>
 <p>包可以*命名*一个区域；只有设备的 <span class="tt">IMemoryProvider</span> 才能提供它。不认识 <span class="tt">esp32.rtc</span> 的提供者会返回 nullptr，失败信息中会写出该区域的名称：</p>
 <div class="fragment"><div class="line">Failed to allocate 64 bytes in &#39;esp32.rtc&#39; for &#39;void Battery::Save()&#39;</div>
 <div class="line">at Battery.cpp:88 (0 bytes free there)</div>
 </div><!-- fragment --><p>它不会被替换为其他区域。对 <span class="tt">Rtc</span> 来说这一点尤其重要：它的意义在于在深度睡眠后保留数据，因此如果悄悄换成普通 RAM，数据就会恰好在本应保留的那一刻丢失。</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
 区域名称就是能力名称</h2>
 <p>目标将其拥有的区域作为能力公布，前缀为 <span class="tt">memory:</span>：</p>
 <table class="markdownTable">
@@ -284,7 +270,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-memory.h
 <p>因此，需要某个区域的包只需声明它，构建就会在任何东西运行之前，按名称拒绝缺少该区域的目标：</p>
 <div class="fragment"><div class="line">&quot;platformRequires&quot;: [&quot;memory:esp32.rtc&quot;]</div>
 </div><!-- fragment --><p>这两部分不会产生偏差，因为 <span class="tt">Region("esp32.rtc")</span> 和 <span class="tt">"memory:esp32.rtc"</span> 是同一个标记加上前缀，而不是由某人保持同步的两份列表。能力名称使用小写字母以及 <span class="tt">.</span>、<span class="tt">-</span>、<span class="tt">:</span> 和 <span class="tt">_</span>；声明 <span class="tt">"WiFi"</span> 的平台会在加载时收到警告，因为精确字符串匹配会悄无声息地永远不生效。</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 放置只解析一次。没有回退。</h2>
 <p>如果所选区域已满，分配会<b>失败并返回 null</b>。它不会在另一个区域中重试。这是有意为之：</p>
 <ul>
@@ -293,7 +279,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-memory.h
 </ul>
 <p>失败时会记录分配的内容、大小、区域，以及未尝试回退。每个调用方本来就必须处理 null。</p>
 <p>没有外部 RAM 的设备会把所有内容解析到内部。这不是回退；那是唯一存在的区域。</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 API 的其余部分</h1>
 <p><span class="tt">Deki::Memory</span>（<span class="tt">&lt;deki/providers/Memory.h&gt;</span>），用于 <span class="tt">Buffer&lt;T&gt;</span> 无法覆盖的情况：</p>
 <div class="fragment"><div class="line"><span class="keywordtype">void</span>* Allocate(<span class="keywordtype">size_t</span> size, Memory::Region region, AllocContext ctx = {});</div>
@@ -308,7 +294,7 @@ API 的其余部分</h1>
 <li><span class="tt">Memory::Initialize</span> 在启动时记录一次空闲的内部和外部 RAM，这样项目就可以根据真实数字来确定规模，而不是等到第一条内存不足的日志。</li>
 <li><span class="tt">AllocateInternal</span> / <span class="tt">FreeInternal</span> 绕过放置决策，是为平台层准备的。不要在组件中使用它们。</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
 查明内存去了哪里</h2>
 <div class="fragment"><div class="line">Deki::Memory::LogStats(<span class="stringliteral">&quot;after level load&quot;</span>);</div>
 <div class="line"><span class="comment">// Memory at after level load: 48216 bytes allocated (48216 internal, 0 external);</span></div>
@@ -321,12 +307,12 @@ API 的其余部分</h1>
 <img src="memory-panel.png" alt=""/>
 <div class="caption">
 估算设备上场景的内存面板</div></div>
-    <h2 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+    <h2 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
 切换场景</h2>
 <div class="fragment"><div class="line">Deki::Engine::GetInstance().OpenScene(nextScene);  <span class="comment">// AssetRef&lt;Scene&gt;</span></div>
 </div><!-- fragment --><p><span class="tt">OpenScene</span> 在帧结束时先释放要离开的场景，再加载下一个场景，因此两者永远不会同时占用内存。自己加载下一个场景再调用 <span class="tt">SetRootScene</span> 会同时持有两者：在 T-Deck Plus 上这样从演示的菜单进入草地场景，内部 RAM 只剩 16 字节。不存在的场景不会被打开，游戏会停留在当前场景。</p>
 <p>在设备上，它随后会释放只有离开的场景使用的资源（精灵、字体、动画），因此游戏占用的内存是当前场景所需的，而不是访问过的每个场景的。移除大量对象后，调用 <span class="tt">Engine::ReleaseUnusedAssets()</span> 可以做同样的事。只要活动对象上某个组件的 <span class="tt">AssetRef</span> 字段指向某个资源，它就会被保留。请用 <span class="tt">AssetRef</span> 持有资源：在其他地方持有的 <span class="tt">AssetRef</span> 会在下次请求时重新加载资源，但跨帧保存从 <span class="tt">Get()</span> 得到的原始指针，只有在仍有东西使用该资源时才有效。</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
 <span class="tt">AllocContext</span> - 标签自动生成</h1>
 <p>每个分配调用都接受一个 <span class="tt">AllocContext</span>，而几乎没有人需要写它：</p>
 <div class="fragment"><div class="line">posX.Allocate(capacity, Deki::Memory::Internal);</div>
@@ -339,13 +325,13 @@ API 的其余部分</h1>
 <div class="line">&#39;void ParticlePool::SetCapacity(size_t)&#39; at ParticlePool.h:48</div>
 </div><!-- fragment --><p><b>它指明的是调用方，而不是引擎。</b> <span class="tt">Buffer&lt;T&gt;::Allocate</span> 和 <span class="tt">Memory::Allocate</span> 都接受上下文并将其转发，而不是重新使用默认值，因此记录的位置是*你*写下调用的地方，而不是 <span class="tt">Buffer.h</span>。有一个测试专门断言这一点，因为如果搞错了，引擎中的每次分配都会报告一个看似合理的文件，结果是自信满满却毫无用处。</p>
 <p><b>不复制任何内容。</b> 每个成员都指向一个具有静态存储期的字符串字面量，这也是调试泄漏表可以持有该指针的原因。</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
 去除它</h2>
 <p>捕获在每种构建中都是开启的。它在 <b>ESP32-S3 固件上占用 4,272 字节，即 1.5 MB 镜像的 0.28%</b>，每个调用位置约 40 字节，便宜到不值得考虑。</p>
 <p>对于需要收回这部分闪存的构建，定义 <span class="tt">DEKI_STRIP_ALLOC_CONTEXT</span>。<span class="tt">AllocContext</span> 会变成一个空结构体，二进制文件中不会出现任何路径或函数名，失败时只报告它试图做什么，而不声称来源：</p>
 <div class="fragment"><div class="line">Failed to allocate 153600 bytes in internal RAM (126556 bytes free there)</div>
 </div><!-- fragment --><p>注意，去除和未去除的构建布局不同，因此引擎和调用它的包必须保持一致，这与 <span class="tt">MemoryStats</span> 已有的约束相同。</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
 <span class="tt">Deki::Vector&lt;T&gt;</span> - 数量在运行时变化时</h1>
 <p><span class="tt">&lt;deki/providers/Vector.h&gt;</span>。<span class="tt">Buffer&lt;T&gt;</span> 适用于分配时就已知的数量。当数量会变化且没有固定上限时，在设备上 <span class="tt">std::vector</span> 就是错误的选择：<span class="tt">push_back</span> 会调用 <span class="tt">operator new</span>，而在关闭异常的情况下它无法报告内存耗尽，于是中止，设备重启。</p>
 <p><span class="tt">Deki::Vector</span> 就是这种形态，只改了在这里唯一重要的一点：所有可能分配的操作都返回 <span class="tt">bool</span>：</p>
@@ -365,7 +351,7 @@ API 的其余部分</h1>
 <li>对 <span class="tt">T</span> 的约束与 <span class="tt">Buffer</span> 相同：可平凡复制且可平凡析构。增长时用 <span class="tt">memcpy</span> 移动元素。</li>
 </ul>
 <p>优先使用 <span class="tt">Buffer</span>。这里大多数“动态”数据最后都会发现有一个项目早已知道的上限，而固定分配不会像反复增长那样让小堆产生碎片。</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
 <span class="tt">std::vector</span>、<span class="tt">std::string</span> 和普通的 <span class="tt">new</span></h2>
 <p>这些会调用 <span class="tt">operator new</span>，<span class="tt">Deki::Buffer&lt;T&gt;</span> 无法替代它。在设备构建中，引擎会替换这些运算符本身（<a href="https://github.com/dekiengine/deki-engine/blob/master/src/providers/OperatorNew.cpp"><span class="tt">src/providers/OperatorNew.cpp</span></a>），这会带来两处变化：</p>
 <ul>
@@ -390,7 +376,7 @@ API 的其余部分</h1>
 <p>这里有意不决定放置位置。像已移除的 <span class="tt">Auto</span> 规则那样按大小分流，会悄悄把一个大的 <span class="tt">std::vector</span> 移到 PSRAM 中，让热循环变慢，而原因在代码中完全看不出来。想要外部内存的调用方会指定 <span class="tt">Deki::Memory::External</span> 并使用 <span class="tt">Deki::Buffer</span>；<span class="tt">operator new</span> 无从得知，所以它不去猜。</p>
 <p>它只在 <span class="tt">__cpp_exceptions</span> 未定义的地方编译，也就是恰好存在中止问题的那些构建。主机和编辑器构建保留标准运算符。超对齐形式（<span class="tt">align_val_t</span>）留给 libstdc++，以便它们保持成对匹配。</p>
 <p>所以：对于运行时会变化的数量，使用 <span class="tt">Deki::Vector&lt;T&gt;</span> 并处理 <span class="tt">false</span>。对于大小来自文件、场景或屏幕的任何东西，使用 <span class="tt">Deki::Buffer&lt;T&gt;</span>。<span class="tt">std::vector</span> 仍然适用于编辑器和工具代码；而在设备上，它的内存耗尽现在是一次有日志记录的中止，而不是无声的中止。</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
 平台层：<span class="tt">IMemoryProvider</span></h1>
 <p><span class="tt">&lt;deki/providers/IMemoryProvider.h&gt;</span>。平台提供一个实现，并在 <span class="tt">Memory::Initialize()</span> 之前交给引擎：</p>
 <div class="fragment"><div class="line">Deki::Memory::SetBackend(<span class="keyword">new</span> MyBoardMemoryProvider());  <span class="comment">// takes ownership</span></div>
@@ -403,7 +389,7 @@ API 的其余部分</h1>
 <p><span class="tt">AllocateRaw</span> / <span class="tt">FreeRaw</span> / <span class="tt">GetRawBlockSize</span> 是第四对函数外加一个查询：全局 <span class="tt">operator new</span> 所经由的、按自然对齐分配的普通分配器，这样设备的堆既能为引擎放置的一切服务，也能为 <span class="tt">std::vector</span> 和标量 <span class="tt">new</span> 服务。它们默认使用 <span class="tt">malloc</span>/<span class="tt">free</span>，在平台无法回答时 <span class="tt">GetRawBlockSize</span> 返回 0，这只会影响 <span class="tt">LogStats</span> 的准确性。这一对要么都重写，要么都不重写。</p>
 <p><span class="tt">AllocateDMA</span> 与 <span class="tt">AllocateInternal</span> 分开，是因为在 ESP32-S3 上大部分内部 RAM 可被 DMA 访问，但并非全部；显示外设读取不可访问的帧缓冲区时，得到的是悄无声息的数据损坏，而不是错误。ESP32 提供者会显式请求 <span class="tt">MALLOC_CAP_DMA</span>。重写 <span class="tt">AllocateInternal</span>/<span class="tt">FreeInternal</span> 中任意一个的人必须两个都重写：这一对必须匹配（ESP32 提供者使用 16 字节对齐的 <span class="tt">heap_caps_aligned_alloc</span>，这也让 blit 调度器能够启用 S3 的 SIMD 内核，以及 <span class="tt">heap_caps_free</span>）。</p>
 <p><b><span class="tt">IMemoryProvider</span> 是包 ABI 的一部分</b>，因此它的虚函数由 <a href="https://github.com/dekiengine/deki-editor/blob/master/tools/ci/check_abi.py"><span class="tt">tools/ci/check_abi.py</span></a> 锁定。添加、删除或重新排序其中任何一个都会移动 vtable 槽位，并且需要在同一个提交中提升 <span class="tt">kDekiReflectionAbiVersion</span>。</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md31"></a>
 lint 检查</h1>
 <div class="fragment"><div class="line">python tools/ci/check_allocations.py            # packages beside the repo</div>
 <div class="line">python tools/ci/check_allocations.py --verbose  # also list files and waivers</div>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['수_20있습니다_0',['영역은 이름이므로 패키지가 직접 추가할 수 있습니다',['../guide-memory.html#autotoc_md4',1,'']]]
+  ['센서와_20저장소_0',['센서와 저장소',['../section-packages.html#autotoc_md59',1,'']]]
 ];

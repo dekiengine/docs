@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['작성됩니다_0',['&lt;span class=&quot;tt&quot;&gt;AllocContext&lt;/span&gt; - 레이블은 저절로 작성됩니다',['../guide-memory.html#autotoc_md11',1,'']]],
-  ['작성하기_1',['컴포넌트 작성하기',['../guide-getting-started.html#guide-getting-started-write-a-component',1,'']]]
+  ['자동으로_20정해지는_20것_0',['자동으로 정해지는 것',['../guide-performance.html#autotoc_md33',1,'']]]
 ];

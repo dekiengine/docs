@@ -1,49 +1,49 @@
 var section_working_on_deki =
 [
     [ "内存", "guide-memory.html", [
-      [ "规则", "guide-memory.html#autotoc_md0", null ],
-      [ "<span class=\"tt\">Deki::Buffer&lt;T&gt;</span> - 请使用它", "guide-memory.html#autotoc_md1", [
-        [ "为什么不用 arena", "guide-memory.html#autotoc_md2", null ]
+      [ "规则", "guide-memory.html#autotoc_md15", null ],
+      [ "<span class=\"tt\">Deki::Buffer&lt;T&gt;</span> - 请使用它", "guide-memory.html#autotoc_md16", [
+        [ "为什么不用 arena", "guide-memory.html#autotoc_md17", null ]
       ] ],
-      [ "区域 - 每次都由你选择", "guide-memory.html#autotoc_md3", [
-        [ "区域就是一个名称，所以包可以添加自己的区域", "guide-memory.html#autotoc_md4", null ],
-        [ "提供区域是设备的职责", "guide-memory.html#autotoc_md5", null ],
-        [ "区域名称就是能力名称", "guide-memory.html#autotoc_md6", null ],
-        [ "放置只解析一次。没有回退。", "guide-memory.html#autotoc_md7", null ]
+      [ "区域 - 每次都由你选择", "guide-memory.html#autotoc_md18", [
+        [ "区域就是一个名称，所以包可以添加自己的区域", "guide-memory.html#autotoc_md19", null ],
+        [ "提供区域是设备的职责", "guide-memory.html#autotoc_md20", null ],
+        [ "区域名称就是能力名称", "guide-memory.html#autotoc_md21", null ],
+        [ "放置只解析一次。没有回退。", "guide-memory.html#autotoc_md22", null ]
       ] ],
-      [ "API 的其余部分", "guide-memory.html#autotoc_md8", [
-        [ "查明内存去了哪里", "guide-memory.html#autotoc_md9", null ],
-        [ "切换场景", "guide-memory.html#autotoc_md10", null ]
+      [ "API 的其余部分", "guide-memory.html#autotoc_md23", [
+        [ "查明内存去了哪里", "guide-memory.html#autotoc_md24", null ],
+        [ "切换场景", "guide-memory.html#autotoc_md25", null ]
       ] ],
-      [ "<span class=\"tt\">AllocContext</span> - 标签自动生成", "guide-memory.html#autotoc_md11", [
-        [ "去除它", "guide-memory.html#autotoc_md12", null ]
+      [ "<span class=\"tt\">AllocContext</span> - 标签自动生成", "guide-memory.html#autotoc_md26", [
+        [ "去除它", "guide-memory.html#autotoc_md27", null ]
       ] ],
-      [ "<span class=\"tt\">Deki::Vector&lt;T&gt;</span> - 数量在运行时变化时", "guide-memory.html#autotoc_md13", [
-        [ "<span class=\"tt\">std::vector</span>、<span class=\"tt\">std::string</span> 和普通的 <span class=\"tt\">new</span>", "guide-memory.html#autotoc_md14", null ]
+      [ "<span class=\"tt\">Deki::Vector&lt;T&gt;</span> - 数量在运行时变化时", "guide-memory.html#autotoc_md28", [
+        [ "<span class=\"tt\">std::vector</span>、<span class=\"tt\">std::string</span> 和普通的 <span class=\"tt\">new</span>", "guide-memory.html#autotoc_md29", null ]
       ] ],
-      [ "平台层：<span class=\"tt\">IMemoryProvider</span>", "guide-memory.html#autotoc_md15", null ],
-      [ "lint 检查", "guide-memory.html#autotoc_md16", null ]
+      [ "平台层：<span class=\"tt\">IMemoryProvider</span>", "guide-memory.html#autotoc_md30", null ],
+      [ "lint 检查", "guide-memory.html#autotoc_md31", null ]
     ] ],
     [ "资源系统", "guide-asset-system.html", [
-      [ "AssetRef&lt;T&gt; 模板", "guide-asset-system.html#guide-asset-system-assetreft-template", [
-        [ "延迟加载", "guide-asset-system.html#guide-asset-system-lazy-loading", null ]
+      [ "AssetRef&lt;T&gt; 模板", "guide-asset-system.html#autotoc_md0", [
+        [ "延迟加载", "guide-asset-system.html#autotoc_md1", null ]
       ] ],
-      [ "双字段模式（guid 与 source）", "guide-asset-system.html#guide-asset-system-dual-field-pattern-guid-vs-source", [
-        [ "规则：<span class=\"tt\">guid</span> 始终表示“要从磁盘加载的文件”", "guide-asset-system.html#guide-asset-system-rule-guid-always--the-file-to-load-from-disk", null ],
-        [ "精灵和字体为何不同", "guide-asset-system.html#guide-asset-system-why-sprites-and-fonts-differ", null ],
-        [ "生成代码的模式", "guide-asset-system.html#guide-asset-system-generated-code-pattern", null ]
+      [ "双字段模式（guid 与 source）", "guide-asset-system.html#autotoc_md2", [
+        [ "规则：<span class=\"tt\">guid</span> 始终表示“要从磁盘加载的文件”", "guide-asset-system.html#autotoc_md3", null ],
+        [ "精灵和字体为何不同", "guide-asset-system.html#autotoc_md4", null ],
+        [ "生成代码的模式", "guide-asset-system.html#autotoc_md5", null ]
       ] ],
-      [ "确定性 GUID 生成", "guide-asset-system.html#guide-asset-system-deterministic-guid-generation", [
-        [ "种子格式（绝对不要更改）", "guide-asset-system.html#guide-asset-system-seed-formats-never-change-these", null ],
-        [ "生成确定性 GUID 的位置", "guide-asset-system.html#guide-asset-system-where-deterministic-guids-are-generated", null ]
+      [ "确定性 GUID 生成", "guide-asset-system.html#autotoc_md6", [
+        [ "种子格式（绝对不要更改）", "guide-asset-system.html#autotoc_md7", null ],
+        [ "生成确定性 GUID 的位置", "guide-asset-system.html#autotoc_md8", null ]
       ] ],
-      [ "资源查找表（asset_table.bin）", "guide-asset-system.html#guide-asset-system-asset-lookup-table-asset_tablebin", [
-        [ "哈希函数（FNV-1a 32 位）", "guide-asset-system.html#guide-asset-system-hash-function-fnv-1a-32-bit", null ],
-        [ "表中的键类型", "guide-asset-system.html#guide-asset-system-key-types-in-the-table", null ],
-        [ "表的两个版本", "guide-asset-system.html#guide-asset-system-two-versions-of-the-table", null ]
+      [ "资源查找表（asset_table.bin）", "guide-asset-system.html#autotoc_md9", [
+        [ "哈希函数（FNV-1a 32 位）", "guide-asset-system.html#autotoc_md10", null ],
+        [ "表中的键类型", "guide-asset-system.html#autotoc_md11", null ],
+        [ "表的两个版本", "guide-asset-system.html#autotoc_md12", null ]
       ] ],
-      [ "资源加载流程", "guide-asset-system.html#guide-asset-system-asset-loading-flow", null ],
-      [ "关键文件", "guide-asset-system.html#guide-asset-system-key-files", null ]
+      [ "资源加载流程", "guide-asset-system.html#autotoc_md13", null ],
+      [ "关键文件", "guide-asset-system.html#autotoc_md14", null ]
     ] ],
     [ "精灵系统", "guide-sprite-system.html", [
       [ "概述", "guide-sprite-system.html#guide-sprite-system-overview", null ],

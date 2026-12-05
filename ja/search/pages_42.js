@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['レシピ_0',['レシピ',['../guide-screens.html#autotoc_md25',1,'']]]
+  ['リファレンス_0',['リファレンス',['../section-reference.html',1,'index']]]
 ];

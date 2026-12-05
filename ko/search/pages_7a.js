@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['전용_0',['미리보기 모드 (에디터 전용)',['../guide-font-system.html#guide-font-system-preview-mode-editor-only',1,'']]]
+  ['저장되는_20것_0',['저장되는 것',['../guide-units.html#guide-units-what-is-stored',1,'']]],
+  ['저장소_1',['센서와 저장소',['../section-packages.html#autotoc_md59',1,'']]],
+  ['저절로_20작성됩니다_2',['&lt;span class=&quot;tt&quot;&gt;AllocContext&lt;/span&gt; - 레이블은 저절로 작성됩니다',['../guide-memory.html#autotoc_md26',1,'']]]
 ];

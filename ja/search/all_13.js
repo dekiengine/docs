@@ -1,11 +1,10 @@
 var searchData=
 [
-  ['lay_20out_20the_20screen_0',['Lay out the screen',['../guide-first-app.html#guide-first-app-lay-out-the-screen',1,'']]],
-  ['lilygo_20t_20deck_1',['LilyGO T-Deck',['../guide-device-lilygo-t-deck.html',1,'section-devices']]],
-  ['lilygo_20t_20deck_20plus_2',['LilyGO T-Deck Plus',['../guide-device-lilygo-t-deck-plus.html',1,'section-devices']]],
-  ['lilygo_20t_20display_20s3_20amoled_3',['LilyGO T-Display S3 AMOLED',['../guide-device-lilygo-t-display-s3-amoled.html',1,'section-devices']]],
-  ['lint_4',['lint',['../guide-memory.html#autotoc_md16',1,'']]],
-  ['looks_5',['Changing how it looks',['../guide-ui-widgets.html#guide-ui-widgets-changing-how-it-looks',1,'']]],
-  ['looks_20wrong_6',['If the screen looks wrong',['../guide-your-own-device.html#guide-your-own-device-if-the-screen-looks-wrong',1,'']]],
-  ['lvgl_7',['Coming from LVGL',['../guide-coming-from-lvgl.html',1,'section-start-here']]]
+  ['keep_20the_20data_20file_20with_20it_0',['Keep the .data file with it',['../guide-assets.html#guide-assets-keep-the-data-file-with-it',1,'']]],
+  ['key_20held_20down_1',['Is a key held down?',['../guide-input.html#guide-input-is-a-key-held-down',1,'']]],
+  ['key_20just_20go_20down_2',['Did a key just go down?',['../guide-input.html#guide-input-did-a-key-just-go-down',1,'']]],
+  ['keyboard_20and_20trackball_3',['The T-Deck&apos;s keyboard and trackball',['../guide-input.html#guide-input-the-t-decks-keyboard-and-trackball',1,'']]],
+  ['keys_4',['Keys',['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-keys',1,'']]],
+  ['keys_20and_20focus_5',['Keys and focus',['../guide-ui-widgets.html#guide-ui-widgets-keys-and-focus',1,'']]],
+  ['know_6',['know',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-good-to-know',1,'Good to know'],['../guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-good-to-know',1,'Good to know'],['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-good-to-know',1,'Good to know'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-good-to-know',1,'Good to know'],['../guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-good-to-know',1,'Good to know'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-good-to-know',1,'Good to know'],['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-good-to-know',1,'Good to know'],['../guide-physics.html#guide-physics-good-to-know',1,'Good to know']]]
 ];

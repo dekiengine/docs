@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['存储的内容_0',['存储的内容',['../guide-units.html#guide-units-what-is-stored',1,'']]]
+  ['始终表示“要从磁盘加载的文件”_0',['规则：&lt;span class=&quot;tt&quot;&gt;guid&lt;/span&gt; 始终表示“要从磁盘加载的文件”',['../guide-asset-system.html#autotoc_md3',1,'']]]
 ];

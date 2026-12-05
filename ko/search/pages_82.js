@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['지연_20로딩_0',['지연 로딩',['../guide-asset-system.html#guide-asset-system-lazy-loading',1,'']]],
-  ['지정_1',['에디터에서의 지정',['../guide-sprite-system.html#guide-sprite-system-assignment-in-editor',1,'']]]
+  ['주요_20파일_0',['주요 파일',['../guide-asset-system.html#autotoc_md14',1,'주요 파일'],['../guide-font-system.html#guide-font-system-key-files',1,'주요 파일'],['../guide-sprite-system.html#guide-sprite-system-key-files',1,'주요 파일']]]
 ];

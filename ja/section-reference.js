@@ -5,6 +5,9 @@ var section_reference =
       [ "コンポーネントリファレンス", "engine-core.html#engine-component-reference", [
         [ "Collider2D", "engine-core.html#engine-collider2d", null ],
         [ "Joint2D", "engine-core.html#engine-joint2d", null ],
+        [ "MeshLaidOverComponent", "engine-core.html#engine-meshlaidovercomponent", null ],
+        [ "MeshSourceComponent", "engine-core.html#engine-meshsourcecomponent", null ],
+        [ "MeshStandInComponent", "engine-core.html#engine-meshstandincomponent", null ],
         [ "PlatformSetupComponent", "engine-core.html#engine-platformsetupcomponent", null ],
         [ "RendererComponent", "engine-core.html#engine-renderercomponent", null ],
         [ "ScreenAnchor", "engine-core.html#engine-screenanchor", null ],

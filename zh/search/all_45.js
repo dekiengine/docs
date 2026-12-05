@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['快速入门_0',['快速入门',['../guide-getting-started.html',1,'section-start-here']]]
+  ['开发_0',['参与 Deki 开发',['../section-working-on-deki.html',1,'index']]]
 ];

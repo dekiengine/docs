@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['설정하는_20것_0',['디바이스에서 설정하는 것',['../guide-performance.html#autotoc_md19',1,'']]],
-  ['설정_1',['설정',['../engine-core.html#engine-units-settings',1,'단위 설정'],['../settings.html#settings-units-settings',1,'단위 설정'],['../guide-performance.html#autotoc_md20',1,'알아 두면 좋은 프로젝트 설정'],['../engine-core.html#engine-core-settings',1,'코어 설정'],['../settings.html#settings-core-settings',1,'코어 설정'],['../settings.html',1,'프로젝트 설정'],['../engine-core.html#engine-project-settings',1,'프로젝트 설정']]],
-  ['설치_2',['에디터 설치',['../guide-getting-started.html#guide-getting-started-install-the-editor',1,'']]]
+  ['생성된_20resolveobjectrefs_0',['생성된 ResolveObjectRefs',['../guide-sprite-system.html#guide-sprite-system-generated-resolveobjectrefs',1,'']]],
+  ['생성하는_20곳_1',['결정적 GUID를 생성하는 곳',['../guide-asset-system.html#autotoc_md8',1,'']]],
+  ['생성_2',['생성',['../guide-asset-system.html#autotoc_md6',1,'결정적 GUID 생성'],['../guide-font-system.html#guide-font-system-guid-generation',1,'GUID 생성'],['../guide-sprite-system.html#guide-sprite-system-guid-generation',1,'GUID 생성'],['../guide-sprite-system.html#guide-sprite-system-subasset-generation',1,'SubAsset 생성']]],
+  ['생성_20코드_20패턴_3',['생성 코드 패턴',['../guide-asset-system.html#autotoc_md5',1,'']]]
 ];

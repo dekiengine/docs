@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['構成_0',['構成',['../guide-project-layout.html#guide-project-layout-layout',1,'']]],
-  ['構造のバージョン_1',['構造のバージョン',['../guide-project-layout.html#guide-project-layout-structure-version',1,'']]]
+  ['時間に_202_20つの決まりがある理由_0',['時間に 2 つの決まりがある理由',['../guide-units.html#guide-units-why-time-has-two-conventions',1,'']]]
 ];

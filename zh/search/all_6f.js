@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['语言_0',['语言',['../guide-localization.html',1,'section-guides']]]
+  ['认识界面_0',['认识界面',['../guide-getting-started.html#guide-getting-started-look-around',1,'']]]
 ];

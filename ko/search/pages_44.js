@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['메모리가_20어디에_20쓰였는지_20알아내기_0',['메모리가 어디에 쓰였는지 알아내기',['../guide-memory.html#autotoc_md9',1,'']]],
-  ['메모리_1',['메모리',['../guide-memory.html',1,'section-working-on-deki']]]
+  ['매번_20직접_20고릅니다_0',['영역 - 매번 직접 고릅니다',['../guide-memory.html#autotoc_md18',1,'']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['仕様_0',['仕様',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-仕様',1,'仕様'],['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-仕様',1,'仕様'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-仕様',1,'仕様'],['../guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-仕様',1,'仕様'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-仕様',1,'仕様']]]
+  ['主なファイル_0',['主なファイル',['../guide-asset-system.html#autotoc_md14',1,'主なファイル'],['../guide-font-system.html#guide-font-system-key-files',1,'主なファイル'],['../guide-sprite-system.html#guide-sprite-system-key-files',1,'主なファイル']]]
 ];

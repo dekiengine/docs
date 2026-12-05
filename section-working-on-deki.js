@@ -38,6 +38,7 @@ var section_working_on_deki =
         [ "Seed Formats (NEVER CHANGE THESE)", "guide-asset-system.html#guide-asset-system-seed-formats-never-change-these", null ],
         [ "Where deterministic GUIDs are generated", "guide-asset-system.html#guide-asset-system-where-deterministic-guids-are-generated", null ]
       ] ],
+      [ "Package assets", "guide-asset-system.html#guide-asset-system-package-assets", null ],
       [ "Asset Lookup Table (asset_table.bin)", "guide-asset-system.html#guide-asset-system-asset-lookup-table-asset_tablebin", [
         [ "Hash function (FNV-1a 32-bit)", "guide-asset-system.html#guide-asset-system-hash-function-fnv-1a-32-bit", null ],
         [ "Key types in the table", "guide-asset-system.html#guide-asset-system-key-types-in-the-table", null ],

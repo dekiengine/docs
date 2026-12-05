@@ -29,19 +29,20 @@ var NAVTREE =
     [ "ガイド", "section-guides.html", "section-guides" ],
     [ "デバイス", "section-devices.html", "section-devices" ],
     [ "高速化", "guide-performance.html", [
-      [ "デバイスから始める", "guide-performance.html#autotoc_md17", null ],
-      [ "自動で選ばれるもの", "guide-performance.html#autotoc_md18", null ],
-      [ "デバイスで設定するもの", "guide-performance.html#autotoc_md19", null ],
-      [ "知っておくとよいプロジェクト設定", "guide-performance.html#autotoc_md20", null ],
-      [ "数値の読み方", "guide-performance.html#autotoc_md21", null ]
+      [ "デバイスから始める", "guide-performance.html#autotoc_md32", null ],
+      [ "自動で選ばれるもの", "guide-performance.html#autotoc_md33", null ],
+      [ "デバイスで設定するもの", "guide-performance.html#autotoc_md34", null ],
+      [ "知っておくとよいプロジェクト設定", "guide-performance.html#autotoc_md35", null ],
+      [ "数値の読み方", "guide-performance.html#autotoc_md36", null ]
     ] ],
     [ "パッケージ", "section-packages.html", [
-      [ "グラフィックスとサウンド", "section-packages.html#autotoc_md29", null ],
-      [ "ゲームロジック", "section-packages.html#autotoc_md30", null ],
-      [ "デバイスとプラットフォーム", "section-packages.html#autotoc_md31", null ],
-      [ "ピンとバス", "section-packages.html#autotoc_md32", null ],
-      [ "センサーとストレージ", "section-packages.html#autotoc_md33", null ],
-      [ "ネットワークと無線", "section-packages.html#autotoc_md34", null ]
+      [ "グラフィックスとサウンド", "section-packages.html#autotoc_md54", null ],
+      [ "ゲームロジック", "section-packages.html#autotoc_md55", null ],
+      [ "デバイスとプラットフォーム", "section-packages.html#autotoc_md56", null ],
+      [ "ピンとバス", "section-packages.html#autotoc_md57", null ],
+      [ "センサーとストレージ", "section-packages.html#autotoc_md58", null ],
+      [ "ネットワークと無線", "section-packages.html#autotoc_md59", null ],
+      [ "その他", "section-packages.html#autotoc_md60", null ]
     ] ],
     [ "リファレンス", "section-reference.html", "section-reference" ],
     [ "Deki の開発", "section-working-on-deki.html", "section-working-on-deki" ]
@@ -51,7 +52,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "engine-core.html",
-"guide-ui-widgets.html#guide-ui-widgets-changing-how-it-looks"
+"guide-sprite-system.html#guide-sprite-system-guid-generation"
 ];
 
 const SYNCONMSG = 'クリックで同期表示が無効になります';

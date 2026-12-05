@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['改点东西_0',['改点东西',['../guide-getting-started.html#guide-getting-started-change-something',1,'']]]
+  ['接下来_0',['接下来',['../guide-getting-started.html#guide-getting-started-where-to-go-next',1,'']]]
 ];

@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['복구_0',['복구',['../guide-project-layout.html#guide-project-layout-recovery',1,'']]],
-  ['복원_1',['출처: 편집, 업데이트, 복원',['../guide-platforms.html#guide-platforms-origin-edit-update-restore',1,'']]]
+  ['보기_0',['바꿔 보기',['../guide-getting-started.html#guide-getting-started-change-something',1,'']]],
+  ['보이는_20것_1',['각 화면에 보이는 것',['../guide-screens.html#autotoc_md49',1,'']]]
 ];

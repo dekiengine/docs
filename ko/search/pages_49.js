@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['바꾸기_0',['씬 바꾸기',['../guide-memory.html#autotoc_md10',1,'']]],
-  ['바꿔_20보기_1',['바꿔 보기',['../guide-getting-started.html#guide-getting-started-change-something',1,'']]],
-  ['바뀔_20때_2',['&lt;span class=&quot;tt&quot;&gt;Deki::Vector&amp;lt;T&amp;gt;&lt;/span&gt; - 런타임에 개수가 바뀔 때',['../guide-memory.html#autotoc_md13',1,'']]]
+  ['미리보기_0',['미리보기',['../guide-screens.html#autotoc_md52',1,'']]],
+  ['미리보기_20모드_20에디터_20전용_1',['미리보기 모드 (에디터 전용)',['../guide-font-system.html#guide-font-system-preview-mode-editor-only',1,'']]]
 ];

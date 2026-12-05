@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['このデバイスを使う_0',['このデバイスを使う',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-このデバイスを使う',1,'このデバイスを使う'],['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-このデバイスを使う',1,'このデバイスを使う'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-このデバイスを使う',1,'このデバイスを使う'],['../guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-このデバイスを使う',1,'このデバイスを使う'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-このデバイスを使う',1,'このデバイスを使う']]],
-  ['これを使う_1',['&lt;span class=&quot;tt&quot;&gt;Deki::Buffer&amp;lt;T&amp;gt;&lt;/span&gt; - これを使う',['../guide-memory.html#autotoc_md1',1,'']]]
+  ['が同期される仕組み_0',['font.guid が同期される仕組み',['../guide-font-system.html#guide-font-system-how-fontguid-stays-in-sync',1,'']]],
+  ['が生成される場所_1',['決定的な GUID が生成される場所',['../guide-asset-system.html#autotoc_md8',1,'']]],
+  ['が_20runtime_20と同じ階層にある理由_2',['shadow/ が runtime/ と同じ階層にある理由',['../guide-project-layout.html#guide-project-layout-why-shadow-is-a-sibling-of-runtime',1,'']]]
 ];

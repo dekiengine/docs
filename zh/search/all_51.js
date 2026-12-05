@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['查明内存去了哪里_0',['查明内存去了哪里',['../guide-memory.html#autotoc_md9',1,'']]]
+  ['普通精灵（没有帧）_0',['普通精灵（没有帧）',['../guide-sprite-system.html#guide-sprite-system-for-plain-sprites-no-frames',1,'']]]
 ];

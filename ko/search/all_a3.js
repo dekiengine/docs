@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['흐름_0',['흐름',['../guide-asset-system.html#guide-asset-system-asset-loading-flow',1,'에셋 로딩 흐름'],['../guide-sprite-system.html#guide-sprite-system-frame-resolution-flow',1,'프레임 결정 흐름']]]
+  ['화면에_20고정하기_0',['화면에 고정하기',['../guide-screens.html#autotoc_md50',1,'']]],
+  ['화면에_20보이는_20것_1',['각 화면에 보이는 것',['../guide-screens.html#autotoc_md49',1,'']]],
+  ['화면_2',['화면',['../guide-screens.html',1,'section-guides']]]
 ];

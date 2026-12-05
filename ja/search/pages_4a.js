@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['各画面に映る範囲_0',['各画面に映る範囲',['../guide-screens.html#autotoc_md23',1,'']]]
+  ['単位_0',['単位',['../guide-units.html',1,'section-guides']]],
+  ['単位_20設定_1',['単位 設定',['../engine-core.html#engine-units-settings',1,'単位 設定'],['../settings.html#settings-units-settings',1,'単位 設定']]],
+  ['単体のスプライト_20フレームなし_20の場合_2',['単体のスプライト (フレームなし) の場合',['../guide-sprite-system.html#guide-sprite-system-for-plain-sprites-no-frames',1,'']]]
 ];

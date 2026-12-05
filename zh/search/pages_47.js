@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['指南_0',['指南',['../section-guides.html',1,'index']]]
+  ['快速入门_0',['快速入门',['../guide-getting-started.html',1,'section-start-here']]]
 ];

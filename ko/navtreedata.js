@@ -29,19 +29,20 @@ var NAVTREE =
     [ "가이드", "section-guides.html", "section-guides" ],
     [ "디바이스", "section-devices.html", "section-devices" ],
     [ "빠르게 만들기", "guide-performance.html", [
-      [ "디바이스에서 시작하기", "guide-performance.html#autotoc_md17", null ],
-      [ "자동으로 정해지는 것", "guide-performance.html#autotoc_md18", null ],
-      [ "디바이스에서 설정하는 것", "guide-performance.html#autotoc_md19", null ],
-      [ "알아 두면 좋은 프로젝트 설정", "guide-performance.html#autotoc_md20", null ],
-      [ "숫자 읽기", "guide-performance.html#autotoc_md21", null ]
+      [ "디바이스에서 시작하기", "guide-performance.html#autotoc_md32", null ],
+      [ "자동으로 정해지는 것", "guide-performance.html#autotoc_md33", null ],
+      [ "디바이스에서 설정하는 것", "guide-performance.html#autotoc_md34", null ],
+      [ "알아 두면 좋은 프로젝트 설정", "guide-performance.html#autotoc_md35", null ],
+      [ "숫자 읽기", "guide-performance.html#autotoc_md36", null ]
     ] ],
     [ "패키지", "section-packages.html", [
-      [ "그래픽과 사운드", "section-packages.html#autotoc_md29", null ],
-      [ "게임 로직", "section-packages.html#autotoc_md30", null ],
-      [ "디바이스와 플랫폼", "section-packages.html#autotoc_md31", null ],
-      [ "핀과 버스", "section-packages.html#autotoc_md32", null ],
-      [ "센서와 저장소", "section-packages.html#autotoc_md33", null ],
-      [ "네트워크와 무선", "section-packages.html#autotoc_md34", null ]
+      [ "그래픽과 사운드", "section-packages.html#autotoc_md55", null ],
+      [ "게임 로직", "section-packages.html#autotoc_md56", null ],
+      [ "디바이스와 플랫폼", "section-packages.html#autotoc_md57", null ],
+      [ "핀과 버스", "section-packages.html#autotoc_md58", null ],
+      [ "센서와 저장소", "section-packages.html#autotoc_md59", null ],
+      [ "네트워크와 무선", "section-packages.html#autotoc_md60", null ],
+      [ "기타", "section-packages.html#autotoc_md61", null ]
     ] ],
     [ "참조", "section-reference.html", "section-reference" ],
     [ "Deki 개발", "section-working-on-deki.html", "section-working-on-deki" ]
@@ -51,7 +52,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "engine-core.html",
-"guide-ui-widgets.html#guide-ui-widgets-changing-how-it-looks"
+"guide-sprite-system.html#guide-sprite-system-guid-generation"
 ];
 
 const SYNCONMSG = '패널 동기화를 비활성화하기 위해 클릭하십시오';

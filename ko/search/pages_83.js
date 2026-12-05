@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['직접_20고릅니다_0',['영역 - 매번 직접 고릅니다',['../guide-memory.html#autotoc_md3',1,'']]],
-  ['직접_20추가할_20수_20있습니다_1',['영역은 이름이므로 패키지가 직접 추가할 수 있습니다',['../guide-memory.html#autotoc_md4',1,'']]]
+  ['지연_20로딩_0',['지연 로딩',['../guide-asset-system.html#autotoc_md1',1,'']]],
+  ['지정_1',['에디터에서의 지정',['../guide-sprite-system.html#guide-sprite-system-assignment-in-editor',1,'']]]
 ];

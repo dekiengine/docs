@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['取り除く_0',['取り除く',['../guide-memory.html#autotoc_md12',1,'']]]
+  ['保存されるもの_0',['保存されるもの',['../guide-units.html#guide-units-what-is-stored',1,'']]]
 ];

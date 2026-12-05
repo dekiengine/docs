@@ -1,4 +1,7 @@
 var searchData=
 [
-  ['ピンとバス_0',['ピンとバス',['../section-packages.html#autotoc_md32',1,'']]]
+  ['パスのインポート_0',['2 パスのインポート',['../guide-sprite-system.html#guide-sprite-system-two-pass-import',1,'']]],
+  ['パッケージでデバイスを提供する_1',['パッケージでデバイスを提供する',['../guide-platforms.html#autotoc_md41',1,'']]],
+  ['パッケージ自身の名前_2',['パッケージ自身の名前',['../guide-localization.html#guide-localization-a-packages-own-names',1,'']]],
+  ['パッケージ_3',['パッケージ',['../section-packages.html',1,'index']]]
 ];

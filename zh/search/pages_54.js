@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['检查_0',['lint 检查',['../guide-memory.html#autotoc_md16',1,'']]]
+  ['标签自动生成_0',['&lt;span class=&quot;tt&quot;&gt;AllocContext&lt;/span&gt; - 标签自动生成',['../guide-memory.html#autotoc_md26',1,'']]]
 ];

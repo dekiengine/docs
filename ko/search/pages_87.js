@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['추가하기_0',['프로퍼티에 단위 추가하기',['../guide-units.html#guide-units-adding-a-unit-to-a-property',1,'']]],
-  ['추가할_20수_20있습니다_1',['영역은 이름이므로 패키지가 직접 추가할 수 있습니다',['../guide-memory.html#autotoc_md4',1,'']]]
+  ['청크_20타입_201_0',['Sprite 청크 (타입 1)',['../guide-sprite-system.html#guide-sprite-system-sprite-chunk-type-1',1,'']]],
+  ['청크_20타입_202_1',['FrameList 청크 (타입 2)',['../guide-sprite-system.html#guide-sprite-system-framelist-chunk-type-2',1,'']]],
+  ['청크_20타입_204_2',['SourceSize 청크 (타입 4)',['../guide-sprite-system.html#guide-sprite-system-sourcesize-chunk-type-4',1,'']]]
 ];

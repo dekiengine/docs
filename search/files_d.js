@@ -11,8 +11,9 @@ var searchData=
   ['power_2eh_8',['Power.h',['../_power_8h.html',1,'']]],
   ['processlaunch_2eh_9',['ProcessLaunch.h',['../_process_launch_8h.html',1,'']]],
   ['profiler_2eh_10',['Profiler.h',['../_profiler_8h.html',1,'']]],
-  ['projectpaths_2eh_11',['ProjectPaths.h',['../_project_paths_8h.html',1,'']]],
-  ['projectsettings_2eh_12',['ProjectSettings.h',['../_project_settings_8h.html',1,'']]],
-  ['property_2eh_13',['Property.h',['../_property_8h.html',1,'']]],
-  ['propertyref_2eh_14',['PropertyRef.h',['../_property_ref_8h.html',1,'']]]
+  ['profilersources_2eh_11',['ProfilerSources.h',['../_profiler_sources_8h.html',1,'']]],
+  ['projectpaths_2eh_12',['ProjectPaths.h',['../_project_paths_8h.html',1,'']]],
+  ['projectsettings_2eh_13',['ProjectSettings.h',['../_project_settings_8h.html',1,'']]],
+  ['property_2eh_14',['Property.h',['../_property_8h.html',1,'']]],
+  ['propertyref_2eh_15',['PropertyRef.h',['../_property_ref_8h.html',1,'']]]
 ];

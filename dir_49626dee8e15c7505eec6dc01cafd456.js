@@ -6,6 +6,7 @@ var dir_49626dee8e15c7505eec6dc01cafd456 =
     [ "providers", "dir_f778bda05f3efb133bd9953e50b086b6.html", "dir_f778bda05f3efb133bd9953e50b086b6" ],
     [ "reflection", "dir_e93c20ad6813bbf4d6ca5bf23c256df9.html", "dir_e93c20ad6813bbf4d6ca5bf23c256df9" ],
     [ "settings", "dir_77f0ffe90eb3e18985aa725f9621e45e.html", "dir_77f0ffe90eb3e18985aa725f9621e45e" ],
+    [ "BootSplash.h", "_boot_splash_8h.html", "_boot_splash_8h" ],
     [ "Color.h", "_color_8h.html", "_color_8h" ],
     [ "Component.h", "_component_8h.html", "_component_8h" ],
     [ "ComponentInterfaceAdapters.h", "_component_interface_adapters_8h.html", "_component_interface_adapters_8h" ],

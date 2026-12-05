@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['템플릿_0',['AssetRef&amp;lt;T&amp;gt; 템플릿',['../guide-asset-system.html#guide-asset-system-assetreft-template',1,'']]]
+  ['텍스트_20표시하기_0',['코드에서 텍스트 표시하기',['../guide-localization.html#guide-localization-showing-text-in-code',1,'']]]
 ];

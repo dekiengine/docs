@@ -17,5 +17,6 @@ var class_deki_editor_1_1_guid_cache =
     [ "OnFileMoved", "class_deki_editor_1_1_guid_cache.html#a6ad67f653563babc33e75577b3489079", null ],
     [ "Rebuild", "class_deki_editor_1_1_guid_cache.html#a300bde7729e96213dd6d1745bb65fdb7", null ],
     [ "Save", "class_deki_editor_1_1_guid_cache.html#af87568c43c5b68774d310b26bacb2d77", null ],
+    [ "SetExtraRoots", "class_deki_editor_1_1_guid_cache.html#a8fe037cad144e6cc87aa2be2b3159551", null ],
     [ "Sync", "class_deki_editor_1_1_guid_cache.html#a8aaf453b209f18f8ead45572d84c672f", null ]
 ];

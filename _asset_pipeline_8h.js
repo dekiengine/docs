@@ -9,12 +9,13 @@ var _asset_pipeline_8h =
     [ "DekiEditor::AssetDependencyReporter", "namespace_deki_editor.html#ae082f09529208fe90840be48c6282da7", null ],
     [ "DekiEditor::AssetExportEncoder", "namespace_deki_editor.html#a9acda1ed4f943d71cfe2cced8dfda57c", null ],
     [ "DekiEditor::AssetSourceFilesReporter", "namespace_deki_editor.html#a57737e2579d6c245cd106ad0aa3bb753", null ],
-    [ "DekiEditor::SceneExportCheck", "namespace_deki_editor.html#a5ec6111ff9ba782f54e70e4c30f284a4", null ],
+    [ "DekiEditor::SceneExportCheck", "namespace_deki_editor.html#a9f0386b9c1739923756951547f50e166", null ],
     [ "DekiEditor::AssetCacheResult", "namespace_deki_editor.html#a4209b652941c08ae4d42581f7462c61d", [
       [ "DekiEditor::AssetCacheResult::NotCached", "namespace_deki_editor.html#a4209b652941c08ae4d42581f7462c61da2d0f8340a2e4ba7158dd9f269b65b482", null ],
       [ "DekiEditor::AssetCacheResult::Cached", "namespace_deki_editor.html#a4209b652941c08ae4d42581f7462c61da064bede9a565190bdde35f978e1b7193", null ],
       [ "DekiEditor::AssetCacheResult::PreCached", "namespace_deki_editor.html#a4209b652941c08ae4d42581f7462c61da01da853ba5264e81bd8a7ffac06f5f7b", null ]
     ] ],
     [ "DekiEditor::kDekiCacheVersion", "namespace_deki_editor.html#ac3bbd60d46cd0aa01f90977ef559b767", null ],
-    [ "DekiEditor::kSceneCompileVersion", "namespace_deki_editor.html#ad7ca258649fed5356a4129cf3b12d2f7", null ]
+    [ "DekiEditor::kSceneCompileVersion", "namespace_deki_editor.html#ad7ca258649fed5356a4129cf3b12d2f7", null ],
+    [ "DekiEditor::kShaderCompileVersion", "namespace_deki_editor.html#a3766a6086cf5994b543e18338b949148", null ]
 ];

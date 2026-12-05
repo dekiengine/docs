@@ -29,19 +29,20 @@ var NAVTREE =
     [ "指南", "section-guides.html", "section-guides" ],
     [ "设备", "section-devices.html", "section-devices" ],
     [ "提升速度", "guide-performance.html", [
-      [ "从设备开始", "guide-performance.html#autotoc_md17", null ],
-      [ "自动选择的内容", "guide-performance.html#autotoc_md18", null ],
-      [ "设备需要设置的内容", "guide-performance.html#autotoc_md19", null ],
-      [ "值得了解的项目设置", "guide-performance.html#autotoc_md20", null ],
-      [ "看懂数字", "guide-performance.html#autotoc_md21", null ]
+      [ "从设备开始", "guide-performance.html#autotoc_md32", null ],
+      [ "自动选择的内容", "guide-performance.html#autotoc_md33", null ],
+      [ "设备需要设置的内容", "guide-performance.html#autotoc_md34", null ],
+      [ "值得了解的项目设置", "guide-performance.html#autotoc_md35", null ],
+      [ "看懂数字", "guide-performance.html#autotoc_md36", null ]
     ] ],
     [ "包", "section-packages.html", [
-      [ "图形与声音", "section-packages.html#autotoc_md29", null ],
-      [ "游戏逻辑", "section-packages.html#autotoc_md30", null ],
-      [ "设备与平台", "section-packages.html#autotoc_md31", null ],
-      [ "引脚与总线", "section-packages.html#autotoc_md32", null ],
-      [ "传感器与存储", "section-packages.html#autotoc_md33", null ],
-      [ "网络与无线电", "section-packages.html#autotoc_md34", null ]
+      [ "图形与声音", "section-packages.html#autotoc_md54", null ],
+      [ "游戏逻辑", "section-packages.html#autotoc_md55", null ],
+      [ "设备与平台", "section-packages.html#autotoc_md56", null ],
+      [ "引脚与总线", "section-packages.html#autotoc_md57", null ],
+      [ "传感器与存储", "section-packages.html#autotoc_md58", null ],
+      [ "网络与无线电", "section-packages.html#autotoc_md59", null ],
+      [ "其他", "section-packages.html#autotoc_md60", null ]
     ] ],
     [ "参考", "section-reference.html", "section-reference" ],
     [ "参与 Deki 开发", "section-working-on-deki.html", "section-working-on-deki" ]
@@ -51,7 +52,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "engine-core.html",
-"guide-ui-widgets.html#guide-ui-widgets-changing-how-it-looks"
+"guide-sprite-system.html#guide-sprite-system-guid-generation"
 ];
 
 const SYNCONMSG = '点击 关闭 面板同步';

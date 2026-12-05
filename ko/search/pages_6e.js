@@ -1,4 +1,7 @@
 var searchData=
 [
-  ['오는가_0',['플랫폼은 어디에서 오는가',['../guide-platforms.html#guide-platforms-where-platforms-come-from',1,'']]]
+  ['영역은_20이름이므로_20패키지가_20직접_20추가할_20수_20있습니다_0',['영역은 이름이므로 패키지가 직접 추가할 수 있습니다',['../guide-memory.html#autotoc_md19',1,'']]],
+  ['영역을_20제공하는_20것은_20디바이스의_20일입니다_1',['영역을 제공하는 것은 디바이스의 일입니다',['../guide-memory.html#autotoc_md20',1,'']]],
+  ['영역_20매번_20직접_20고릅니다_2',['영역 - 매번 직접 고릅니다',['../guide-memory.html#autotoc_md18',1,'']]],
+  ['영역_20이름은_20케이퍼빌리티_20이름입니다_3',['영역 이름은 케이퍼빌리티 이름입니다',['../guide-memory.html#autotoc_md21',1,'']]]
 ];

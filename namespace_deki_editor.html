@@ -61,26 +61,12 @@ window.addEventListener('load', function () {
 </head>
 <body>
 <div class="deki-bar">
-  <a class="deki-brand" href="https://dekiengine.com/">
-    <!-- The site's cat, hugo-dekiengine/layouts/partials/deki-cat.html, kept still by deki.css.
-         Its clip path is gone: only the entrance animation needs it. -->
-    <svg class="brand-mark deki-cat" aria-hidden="true" focusable="false" viewBox="0 0 16 9" width="32" height="18" shape-rendering="crispEdges"><style>.deki-cat .cat-paws{opacity:1}
-@keyframes deki-cat-paws-in{0%{opacity:0}30.77%{opacity:1}100%{opacity:1}}
-.deki-cat .cat-paws{animation:deki-cat-paws-in 1.3s step-end 0s both}
-.deki-cat .cat-peek{transform:none}
-@keyframes deki-cat-peek-in{0%{transform:translateY(8px)}46.15%{transform:translateY(7px)}53.85%{transform:translateY(6px)}61.54%{transform:translateY(5px)}69.23%{transform:translateY(4px)}76.92%{transform:translateY(3px)}84.62%{transform:translateY(2px)}92.31%{transform:translateY(1px)}100%{transform:none}}
-.deki-cat .cat-peek{animation:deki-cat-peek-in 1.3s step-end 0s both}
-.deki-cat .cat-shut{opacity:0}
-@keyframes deki-cat-shut-idle{0%{opacity:0}8.53%{opacity:1}8.81%{opacity:0}41.96%{opacity:1}42.24%{opacity:0}42.58%{opacity:1}42.87%{opacity:0}77.26%{opacity:1}79.82%{opacity:0}100%{opacity:0}}
-.deki-cat .cat-shut{animation:deki-cat-shut-idle 35.18s step-end 1.3s infinite}
-.deki-cat .cat-face{transform:none}
-@keyframes deki-cat-face-idle{0%{transform:none}18.76%{transform:translate(-1px,0px)}22.74%{transform:none}51.39%{transform:translate(1px,0px)}55.37%{transform:none}65.32%{transform:translate(0px,-1px)}68.73%{transform:none}88.35%{transform:translate(-1px,0px)}90.62%{transform:translate(1px,0px)}92.89%{transform:none}100%{transform:none}}
-.deki-cat .cat-face{animation:deki-cat-face-idle 35.18s step-end 1.3s infinite}
-.deki-cat .cat-ear{transform:none}
-@keyframes deki-cat-ear-idle{0%{transform:none}31.27%{transform:translateY(1px)}31.5%{transform:none}31.78%{transform:translateY(1px)}32.01%{transform:none}100%{transform:none}}
-.deki-cat .cat-ear{animation:deki-cat-ear-idle 35.18s step-end 1.3s infinite}
-@media (prefers-reduced-motion:reduce){.deki-cat *{animation:none!important}}</style><g><g><g class="cat-peek"><g class="cat-ear"><rect x="12" y="0" width="1" height="1" fill="#3bc3ff"/><rect x="11" y="1" width="2" height="1" fill="#3bc3ff"/></g><rect x="3" y="0" width="1" height="1" fill="#3bc3ff"/><rect x="3" y="1" width="2" height="1" fill="#3bc3ff"/><rect x="3" y="2" width="10" height="1" fill="#3bc3ff"/><rect x="2" y="3" width="12" height="1" fill="#3bc3ff"/><rect x="2" y="4" width="12" height="1" fill="#3bc3ff"/><rect x="2" y="5" width="12" height="1" fill="#3bc3ff"/><rect x="2" y="6" width="12" height="1" fill="#3bc3ff"/><rect x="2" y="7" width="12" height="1" fill="#3bc3ff"/><g class="cat-face"><rect x="4" y="4" width="1" height="1" fill="#0a0b0d"/><rect x="5" y="4" width="1" height="1" fill="#e8e6e1"/><rect x="10" y="4" width="1" height="1" fill="#0a0b0d"/><rect x="11" y="4" width="1" height="1" fill="#e8e6e1"/><rect x="4" y="5" width="2" height="1" fill="#0a0b0d"/><rect x="10" y="5" width="2" height="1" fill="#0a0b0d"/><rect x="7" y="6" width="2" height="1" fill="#ff8fb8"/><g class="cat-shut"><rect x="4" y="4" width="2" height="1" fill="#3bc3ff"/><rect x="10" y="4" width="2" height="1" fill="#3bc3ff"/></g></g></g></g><g class="cat-paws"><rect x="3" y="7" width="2" height="1" fill="#9de1ff"/><rect x="11" y="7" width="2" height="1" fill="#9de1ff"/></g><rect x="0" y="8" width="16" height="1" fill="#0c82bf"/></g></svg>
-    <span class="deki-brand-name">DEKI<span class="deki-slash">/</span>ENGINE</span>
+  <a class="deki-brand" href="https://dekiengine.com/" aria-label="Deki">
+    <!-- The Deki icon and wordmark, as on the site (hugo-dekiengine/layouts/partials/deki-logo.html),
+         from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
+         every link here loads a whole page. -->
+    <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
+    <svg class="deki-wordmark" aria-hidden="true" focusable="false" viewBox="-4 -4 298.0 78.9"><g transform="translate(0.00 58.08) skewX(-10)"><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(8.80 8.80)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.92 7.92)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.04 7.04)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(6.16 6.16)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(5.28 5.28)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(4.40 4.40)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(3.52 3.52)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(2.64 2.64)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(1.76 1.76)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(0.88 0.88)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" fill="#E8E6E1"/></g></svg>
   </a>
   <span class="deki-bar-tag">docs</span>
   <div class="deki-tabs">
@@ -112,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.40.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -262,7 +248,7 @@ Classes</h2></td></tr>
 <tr class="memitem:BuilderRegistry" id="r_BuilderRegistry"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_deki_editor_1_1_builder_registry.html">BuilderRegistry</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The available firmware builders: the backends packages and plugins contribute, plus builder DLL plugins loaded from ~/.deki-editor/builders/.  <a href="class_deki_editor_1_1_builder_registry.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BuildOptions" id="r_BuildOptions"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_deki_editor_1_1_build_options.html">BuildOptions</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Options a build backend takes: logging, and whether to build for the simulator.  <a href="struct_deki_editor_1_1_build_options.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Options a build backend takes: logging, development, and whether to build for the simulator.  <a href="struct_deki_editor_1_1_build_options.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BuildProgress" id="r_BuildProgress"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_deki_editor_1_1_build_progress.html">BuildProgress</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">State, status text and progress of a running build.  <a href="struct_deki_editor_1_1_build_progress.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BuildStripSettings" id="r_BuildStripSettings"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_deki_editor_1_1_build_strip_settings.html">BuildStripSettings</a></td></tr>
@@ -370,6 +356,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A platform a package offers a project, found in its platforms folder.  <a href="struct_deki_editor_1_1_platform_template.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PostInstallDef" id="r_PostInstallDef"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_deki_editor_1_1_post_install_def.html">PostInstallDef</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The setup command to run after installing a toolchain component, per host OS.  <a href="struct_deki_editor_1_1_post_install_def.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ProfilerSource" id="r_ProfilerSource"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_deki_editor_1_1_profiler_source.html">ProfilerSource</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Something that times work off the CPU.  <a href="class_deki_editor_1_1_profiler_source.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ProfilerSpan" id="r_ProfilerSpan"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_deki_editor_1_1_profiler_span.html">ProfilerSpan</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One piece of work, from startUs to endUs on ProfilerClockUs's clock.  <a href="struct_deki_editor_1_1_profiler_span.html#details">More...</a><br /></td></tr>
 <tr class="memitem:SceneView" id="r_SceneView"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_deki_editor_1_1_scene_view.html">SceneView</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The scene view's current render context, for gizmo code to read:  <a href="class_deki_editor_1_1_scene_view.html#details">More...</a><br /></td></tr>
 <tr class="memitem:SceneViewContext" id="r_SceneViewContext"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_deki_editor_1_1_scene_view_context.html">SceneViewContext</a></td></tr>
@@ -427,8 +417,8 @@ Typedefs</h2></td></tr>
 <tr class="memitem:a7793ebb7f1651054d85b46d4072ebcc9" id="r_a7793ebb7f1651054d85b46d4072ebcc9"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a7793ebb7f1651054d85b46d4072ebcc9">BuildProgressCallback</a> = std::function&lt;void(const <a class="el" href="struct_deki_editor_1_1_build_progress.html">BuildProgress</a>&amp;)&gt;</td></tr>
 <tr class="memitem:af8aa323fd48862ba7ab9aa36155abac7" id="r_af8aa323fd48862ba7ab9aa36155abac7"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#af8aa323fd48862ba7ab9aa36155abac7">DownloadProgressCallback</a> = std::function&lt;void(const <a class="el" href="struct_deki_editor_1_1_download_progress.html">DownloadProgress</a>&amp;)&gt;</td></tr>
 <tr class="memitem:a6b6b790d85c8ae57579a7bbd35b18b50" id="r_a6b6b790d85c8ae57579a7bbd35b18b50"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a6b6b790d85c8ae57579a7bbd35b18b50">HttpStatusCallback</a> = std::function&lt;void(const std::string&amp;)&gt;</td></tr>
-<tr class="memitem:a5ec6111ff9ba782f54e70e4c30f284a4" id="r_a5ec6111ff9ba782f54e70e4c30f284a4"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a5ec6111ff9ba782f54e70e4c30f284a4">SceneExportCheck</a></td></tr>
-<tr class="memdesc:a5ec6111ff9ba782f54e70e4c30f284a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">A look at a scene a build ships, for what its target does without that the build still allows, such as a light's shadows on a board without OpenGL.  <br /></td></tr>
+<tr class="memitem:a9f0386b9c1739923756951547f50e166" id="r_a9f0386b9c1739923756951547f50e166"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a9f0386b9c1739923756951547f50e166">SceneExportCheck</a></td></tr>
+<tr class="memdesc:a9f0386b9c1739923756951547f50e166"><td class="mdescLeft">&#160;</td><td class="mdescRight">A look at a scene a build ships, for what its target does without that the build still allows, such as a light's shadows on a board without OpenGL.  <br /></td></tr>
 <tr class="memitem:a2322b9ebd0b9ae159d225a2b4294465e" id="r_a2322b9ebd0b9ae159d225a2b4294465e"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a2322b9ebd0b9ae159d225a2b4294465e">VersionCheckCallback</a> = std::function&lt;void(const <a class="el" href="struct_deki_editor_1_1_toolchain_version_info.html">ToolchainVersionInfo</a>&amp;)&gt;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -517,6 +507,7 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="#aaf7c4d4a830420db63a30d992d937642a979ef112f87481c1c53464419070c00b">DefaultOn</a>
 , <a class="el" href="#aaf7c4d4a830420db63a30d992d937642a67fbb19beaab450abf96596704779bd6">ForcedOff</a>
 , <a class="el" href="#aaf7c4d4a830420db63a30d992d937642a55ddb4b5fa42c16a5b9c92842a5b1954">Stripped</a>
+, <a class="el" href="#aaf7c4d4a830420db63a30d992d937642a18d5f5cbffa042ad30eebd979673539a">DefaultOff</a>
 <br />
  }</td></tr>
 <tr class="memitem:a9d02e7e04c7461a8205f12070c3bce8f" id="r_a9d02e7e04c7461a8205f12070c3bce8f"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a9d02e7e04c7461a8205f12070c3bce8f">MetadataChunkType</a> : uint32_t { <a class="el" href="#a9d02e7e04c7461a8205f12070c3bce8fa51f2b7b14433aa22c67d1f4fc18943cd">Sprite</a> = 1
@@ -564,6 +555,8 @@ Enumerations</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:ad26c0046658ede6a823f430281b1e5b0" id="r_ad26c0046658ede6a823f430281b1e5b0"><td class="memItemLeft"><a class="el" href="class_deki_1_1_component.html">Deki::Component</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ad26c0046658ede6a823f430281b1e5b0">AddComponentByName</a> (<a class="el" href="class_deki_1_1_object.html">Deki::Object</a> *object, const std::string &amp;typeName)</td></tr>
 <tr class="memdesc:ad26c0046658ede6a823f430281b1e5b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a component by its qualified class name and attaches it to <span class="tt">object</span>.  <br /></td></tr>
+<tr class="memitem:a1857fae6bab317ca4584d67e7d2d7769" id="r_a1857fae6bab317ca4584d67e7d2d7769"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1857fae6bab317ca4584d67e7d2d7769">AddProfilerSource</a> (<a class="el" href="class_deki_editor_1_1_profiler_source.html">ProfilerSource</a> *source)</td></tr>
+<tr class="memdesc:a1857fae6bab317ca4584d67e7d2d7769"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a source, telling it at once whether the Profiler records.  <br /></td></tr>
 <tr class="memitem:ace10af030fccd8526965e7bdcd8058bc" id="r_ace10af030fccd8526965e7bdcd8058bc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ace10af030fccd8526965e7bdcd8058bc">AddSimulationSteps</a> (nlohmann::json &amp;scene, const nlohmann::json &amp;steps, std::string &amp;error)</td></tr>
 <tr class="memdesc:ace10af030fccd8526965e7bdcd8058bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a simulated build's boot scene: the board's, plus the simulator's steps.  <br /></td></tr>
 <tr class="memitem:a3d43decea579881a3d86911197b6b9fe" id="r_a3d43decea579881a3d86911197b6b9fe"><td class="memItemLeft"><a class="el" href="#ac588badb739acc637ed497ed903d588c">AdoptPlatformResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3d43decea579881a3d86911197b6b9fe">AdoptPlatformTemplate</a> (const std::string &amp;projectPath, const std::string &amp;platformId, std::string &amp;detail)</td></tr>
@@ -593,6 +586,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a29212f4a0a7761398e7a8d79189329d4" id="r_a29212f4a0a7761398e7a8d79189329d4"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a29212f4a0a7761398e7a8d79189329d4">BundledToolchainDir</a> ()</td></tr>
 <tr class="memdesc:a29212f4a0a7761398e7a8d79189329d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Absolute path to &lt;executable dir&gt;/toolchain (toolchain/mingw64 on Windows), whether or not it exists.  <br /></td></tr>
 <tr class="memitem:ab92d2167c1fa26910c17006bbdaac50b" id="r_ab92d2167c1fa26910c17006bbdaac50b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab92d2167c1fa26910c17006bbdaac50b">ClearRegisteredWindows</a> ()</td></tr>
+<tr class="memitem:ab568ac977363b68d62a4be4f5c84a9c1" id="r_ab568ac977363b68d62a4be4f5c84a9c1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab568ac977363b68d62a4be4f5c84a9c1">CollectProfilerSpans</a> (std::vector&lt; <a class="el" href="struct_deki_editor_1_1_profiler_span.html">ProfilerSpan</a> &gt; &amp;out)</td></tr>
+<tr class="memdesc:ab568ac977363b68d62a4be4f5c84a9c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">For the Profiler: every source's spans finished since the last call.  <br /></td></tr>
 <tr class="memitem:addc894a4baec9bac7ab3066c42655940" id="r_addc894a4baec9bac7ab3066c42655940"><td class="memItemLeft">std::map&lt; int64_t, std::vector&lt; std::string &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#addc894a4baec9bac7ab3066c42655940">CollectTargetRequirements</a> (const nlohmann::json &amp;scene)</td></tr>
 <tr class="memdesc:addc894a4baec9bac7ab3066c42655940"><td class="mdescLeft">&#160;</td><td class="mdescRight">The "requires" of every object in <span class="tt">scene</span>, keyed by object id.  <br /></td></tr>
 <tr class="memitem:aaea4c74da80c7a2e14313e23a245b074" id="r_aaea4c74da80c7a2e14313e23a245b074"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="#aaea4c74da80c7a2e14313e23a245b074">ColorFormatName</a> (<a class="el" href="namespace_deki.html#adf997e436efe620d60266910d8f63061">Deki::ColorFormat</a> f)</td></tr>
@@ -722,6 +717,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:af18534023fdadcb9ccefba86f67dc8af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows: puts <a class="el" href="#a2a9ff5b6807e82ffeb9cb0b77e730b34" title="Windows: the folder of the GNU toolchain projects are built with - the bundled toolchain&#39;s bin/,...">ToolchainBinDir()</a> at the front of this process's PATH unless it is on PATH already.  <br /></td></tr>
 <tr class="memitem:a6013ce82ec2c232030428377072f6e1a" id="r_a6013ce82ec2c232030428377072f6e1a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6013ce82ec2c232030428377072f6e1a">PreserveTargetRequirements</a> (const std::string &amp;scenePath, const nlohmann::json &amp;before)</td></tr>
 <tr class="memdesc:a6013ce82ec2c232030428377072f6e1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every object's "requires" from <span class="tt">before</span> (the file as it was) into the file the editor has just rewritten, matching objects by id.  <br /></td></tr>
+<tr class="memitem:a075c2a1c7ee509c82f2a20c5e97343a1" id="r_a075c2a1c7ee509c82f2a20c5e97343a1"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a075c2a1c7ee509c82f2a20c5e97343a1">ProfilerClockUs</a> ()</td></tr>
+<tr class="memdesc:a075c2a1c7ee509c82f2a20c5e97343a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Microseconds on a steady clock (std::chrono::steady_clock): the clock of the Profiler's frames and events.  <br /></td></tr>
 <tr class="memitem:a40d4b4b5da61114ffa48ef27d45eb32a" id="r_a40d4b4b5da61114ffa48ef27d45eb32a"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a40d4b4b5da61114ffa48ef27d45eb32a">ProjectCCompiler</a> ()</td></tr>
 <tr class="memitem:a329dc7d76f5fc8c6696ae7fca8a49b19" id="r_a329dc7d76f5fc8c6696ae7fca8a49b19"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a329dc7d76f5fc8c6696ae7fca8a49b19">ProjectCxxCompiler</a> ()</td></tr>
 <tr class="memdesc:a329dc7d76f5fc8c6696ae7fca8a49b19"><td class="mdescLeft">&#160;</td><td class="mdescRight">The C++ and C compilers to build projects with: the bundled toolchain's, otherwise the compiler this editor was built with.  <br /></td></tr>
@@ -751,6 +748,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a43a62cb3add0f4975c7a6a3606cd13d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers in <a class="el" href="class_deki_editor_1_1_platform_registry.html" title="The available platforms, all loaded from JSON: the project&#39;s own, those its packages offer,...">PlatformRegistry</a> every template the project has not adopted, so a package's platforms can be seen and chosen before they are copied in.  <br /></td></tr>
 <tr class="memitem:a4f669d6ce874fd1388c3c55064a89383" id="r_a4f669d6ce874fd1388c3c55064a89383"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4f669d6ce874fd1388c3c55064a89383">ReloadProjectPlatforms</a> (const std::string &amp;projectPath)</td></tr>
 <tr class="memdesc:a4f669d6ce874fd1388c3c55064a89383"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rebuilds <a class="el" href="class_deki_editor_1_1_platform_registry.html" title="The available platforms, all loaded from JSON: the project&#39;s own, those its packages offer,...">PlatformRegistry</a> for the project from scratch: board packs, then what its installed packages offer, then its own.  <br /></td></tr>
+<tr class="memitem:ac8642b349baf9b3f99c41aac346c5ffb" id="r_ac8642b349baf9b3f99c41aac346c5ffb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac8642b349baf9b3f99c41aac346c5ffb">RemoveProfilerSource</a> (<a class="el" href="class_deki_editor_1_1_profiler_source.html">ProfilerSource</a> *source)</td></tr>
+<tr class="memdesc:ac8642b349baf9b3f99c41aac346c5ffb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a source; call it before the source is destroyed.  <br /></td></tr>
 <tr class="memitem:a34b9f7042a410c7dcaeacb7e8786f0e3" id="r_a34b9f7042a410c7dcaeacb7e8786f0e3"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a34b9f7042a410c7dcaeacb7e8786f0e3">RemoveTree</a> (const std::filesystem::path &amp;path, std::error_code &amp;ec)</td></tr>
 <tr class="memdesc:a34b9f7042a410c7dcaeacb7e8786f0e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes <span class="tt">path</span> and everything under it, like std::filesystem::remove_all, including read-only files: git keeps its pack files read-only, and remove_all cannot delete those on Windows.  <br /></td></tr>
 <tr class="memitem:aa4095871c9f31ea38d94212d39296c00" id="r_aa4095871c9f31ea38d94212d39296c00"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa4095871c9f31ea38d94212d39296c00">ReplaceFileWith</a> (const std::filesystem::path &amp;tmp, const std::filesystem::path &amp;target, std::string &amp;err, bool durable=true)</td></tr>
@@ -831,6 +830,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a407bc26bf1b88adb6a167d291827e161"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens <span class="tt">port</span>, sends <span class="tt">request</span> and collects what comes back until <span class="tt">isDone(received)</span> or <span class="tt">timeoutMs</span> passes.  <br /></td></tr>
 <tr class="memitem:ad630f65c2850ff715ff3e97df6f20694" id="r_ad630f65c2850ff715ff3e97df6f20694"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad630f65c2850ff715ff3e97df6f20694">SetBuildActivitySink</a> (<a class="el" href="class_deki_editor_1_1_i_build_activity_sink.html">IBuildActivitySink</a> *sink)</td></tr>
 <tr class="memdesc:ad630f65c2850ff715ff3e97df6f20694"><td class="mdescLeft">&#160;</td><td class="mdescRight">Installs the sink, or nullptr to report nowhere.  <br /></td></tr>
+<tr class="memitem:ada116cde47c46df77b8e0328d2e5ec9c" id="r_ada116cde47c46df77b8e0328d2e5ec9c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ada116cde47c46df77b8e0328d2e5ec9c">SetProfilerSourcesRecording</a> (bool recording)</td></tr>
+<tr class="memdesc:ada116cde47c46df77b8e0328d2e5ec9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">For the Profiler: tells every source whether it records.  <br /></td></tr>
 <tr class="memitem:ae6df0b78bc00577d2e8b4611bd87edaf" id="r_ae6df0b78bc00577d2e8b4611bd87edaf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae6df0b78bc00577d2e8b4611bd87edaf">SetTextureFilteringCapabilities</a> (std::set&lt; std::string &gt; capabilities)</td></tr>
 <tr class="memdesc:ae6df0b78bc00577d2e8b4611bd87edaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">The capabilities with which the project's packages draw textures filtered (<a class="el" href="namespace_deki_editor_1_1_c_make_gen.html#a7ef8fce965635b9b45869dae4fc7b572" title="Every capability some package filters textures with (its filtersTexturesWith).">CMakeGen::TextureFilteringCapabilities</a> of its packages).  <br /></td></tr>
 <tr class="memitem:a4223c0f07da52769789798c2fef0991c" id="r_a4223c0f07da52769789798c2fef0991c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4223c0f07da52769789798c2fef0991c">SetupEditorTheme</a> (float dpiScale)</td></tr>
@@ -881,6 +882,7 @@ Variables</h2></td></tr>
 <tr class="memitem:a04327e6689a81df404a2964624fab8ef" id="r_a04327e6689a81df404a2964624fab8ef"><td class="memItemLeft">constexpr const char *&#160;</td><td class="memItemRight"><a class="el" href="#a04327e6689a81df404a2964624fab8ef">kAutomaticFormat</a> = &quot;Automatic&quot;</td></tr>
 <tr class="memitem:ac3bbd60d46cd0aa01f90977ef559b767" id="r_ac3bbd60d46cd0aa01f90977ef559b767"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#ac3bbd60d46cd0aa01f90977ef559b767">kDekiCacheVersion</a> = 9</td></tr>
 <tr class="memitem:ad7ca258649fed5356a4129cf3b12d2f7" id="r_ad7ca258649fed5356a4129cf3b12d2f7"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#ad7ca258649fed5356a4129cf3b12d2f7">kSceneCompileVersion</a> = 2</td></tr>
+<tr class="memitem:a3766a6086cf5994b543e18338b949148" id="r_a3766a6086cf5994b543e18338b949148"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a3766a6086cf5994b543e18338b949148">kShaderCompileVersion</a> = 16</td></tr>
 <tr class="memitem:a712444c61ed76c24c95c64d5f85828c8" id="r_a712444c61ed76c24c95c64d5f85828c8"><td class="memItemLeft">constexpr const char *&#160;</td><td class="memItemRight"><a class="el" href="#a712444c61ed76c24c95c64d5f85828c8">kSimulationCardDir</a> = &quot;sd_card&quot;</td></tr>
 <tr class="memdesc:a712444c61ed76c24c95c64d5f85828c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the simulated board's SD card holds, under kSimulationSceneDir: the assets, exported as the SD Card Deploy panel exports them, for a target that keeps them on the card; empty for one that keeps them inside.  <br /></td></tr>
 <tr class="memitem:a059115ff8f9ef9ef2026e15027de859b" id="r_a059115ff8f9ef9ef2026e15027de859b"><td class="memItemLeft">constexpr const char *&#160;</td><td class="memItemRight"><a class="el" href="#a059115ff8f9ef9ef2026e15027de859b">kSimulationSceneDir</a> = &quot;simulation&quot;</td></tr>
@@ -923,7 +925,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line"> </div>
 <div class="line">std::function&lt;std::vector&lt;std::string&gt;(<span class="keyword">const</span> std::string&amp; absolutePath, <a class="code hl_class" href="class_deki_editor_1_1_asset_pipeline.html">AssetPipeline</a>* pipeline)&gt;</div>
-<div class="ttc" id="aclass_deki_editor_1_1_asset_pipeline_html"><div class="ttname"><a href="class_deki_editor_1_1_asset_pipeline.html">DekiEditor::AssetPipeline</a></div><div class="ttdoc">The asset import pipeline, like Unity&#39;s: finds assets, gives them GUIDs and compiles them into the ca...</div><div class="ttdef"><b>Definition</b> AssetPipeline.h:153</div></div>
+<div class="ttc" id="aclass_deki_editor_1_1_asset_pipeline_html"><div class="ttname"><a href="class_deki_editor_1_1_asset_pipeline.html">DekiEditor::AssetPipeline</a></div><div class="ttdoc">The asset import pipeline, like Unity&#39;s: finds assets, gives them GUIDs and compiles them into the ca...</div><div class="ttdef"><b>Definition</b> AssetPipeline.h:157</div></div>
 </div><!-- fragment -->
 <p>Lists, by GUID, the assets an asset uses that a scene does not name: a tilemap's tilesets, a tileset's image. </p>
 <p>A build ships them with it; without them the asset loads on a device and draws nothing.</p>
@@ -1022,20 +1024,20 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a5ec6111ff9ba782f54e70e4c30f284a4" name="a5ec6111ff9ba782f54e70e4c30f284a4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5ec6111ff9ba782f54e70e4c30f284a4">&#9670;&#160;</a></span>SceneExportCheck</h2>
+<a id="a9f0386b9c1739923756951547f50e166" name="a9f0386b9c1739923756951547f50e166"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f0386b9c1739923756951547f50e166">&#9670;&#160;</a></span>SceneExportCheck</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="#a5ec6111ff9ba782f54e70e4c30f284a4">DekiEditor::SceneExportCheck</a></td>
+          <td class="memname">using <a class="el" href="#a9f0386b9c1739923756951547f50e166">DekiEditor::SceneExportCheck</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">std::function&lt;void(<span class="keyword">const</span> <a class="code hl_class" href="class_deki_1_1_scene.html">Deki::Scene</a>&amp; scene, <span class="keyword">const</span> std::string&amp; scenePath,</div>
-<div class="line">                                           <span class="keyword">const</span> std::set&lt;std::string&gt;&amp; capabilities,</div>
-<div class="line">                                           std::vector&lt;std::string&gt;&amp; warnings)&gt;</div>
+<b>Initial value:</b><div class="fragment"><div class="line"> </div>
+<div class="line">std::function&lt;void(<span class="keyword">const</span> <a class="code hl_class" href="class_deki_1_1_scene.html">Deki::Scene</a>&amp; scene, <span class="keyword">const</span> std::string&amp; scenePath,</div>
+<div class="line">                   <span class="keyword">const</span> std::set&lt;std::string&gt;&amp; capabilities, std::vector&lt;std::string&gt;&amp; warnings)&gt;</div>
 <div class="ttc" id="aclass_deki_1_1_scene_html"><div class="ttname"><a href="class_deki_1_1_scene.html">Deki::Scene</a></div><div class="ttdoc">A scene: objects with components, and Deki&#39;s basic unit of content.</div><div class="ttdef"><b>Definition</b> Scene.h:33</div></div>
 </div><!-- fragment -->
 <p>A look at a scene a build ships, for what its target does without that the build still allows, such as a light's shadows on a board without OpenGL. </p>
@@ -1359,6 +1361,7 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="aaf7c4d4a830420db63a30d992d937642a979ef112f87481c1c53464419070c00b" name="aaf7c4d4a830420db63a30d992d937642a979ef112f87481c1c53464419070c00b"></a>DefaultOn&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aaf7c4d4a830420db63a30d992d937642a67fbb19beaab450abf96596704779bd6" name="aaf7c4d4a830420db63a30d992d937642a67fbb19beaab450abf96596704779bd6"></a>ForcedOff&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aaf7c4d4a830420db63a30d992d937642a55ddb4b5fa42c16a5b9c92842a5b1954" name="aaf7c4d4a830420db63a30d992d937642a55ddb4b5fa42c16a5b9c92842a5b1954"></a>Stripped&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aaf7c4d4a830420db63a30d992d937642a18d5f5cbffa042ad30eebd979673539a" name="aaf7c4d4a830420db63a30d992d937642a18d5f5cbffa042ad30eebd979673539a"></a>DefaultOff&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -1583,6 +1586,25 @@ Variables</h2></td></tr>
 <p>Creates a component by its qualified class name and attaches it to <span class="tt">object</span>. </p>
 <p>Returns the new component, or nullptr when the class is not registered.</p>
 <p>For package editor code that builds objects for the user, such as a custom editor adding the children a component needs. It is the path the editor's own commands and panels use. Scripts use <span class="tt">obj-&gt;AddComponent&lt;T&gt;()</span> instead. </p>
+
+</div>
+</div>
+<a id="a1857fae6bab317ca4584d67e7d2d7769" name="a1857fae6bab317ca4584d67e7d2d7769"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1857fae6bab317ca4584d67e7d2d7769">&#9670;&#160;</a></span>AddProfilerSource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DekiEditor::AddProfilerSource </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_deki_editor_1_1_profiler_source.html">ProfilerSource</a> *</td>          <td class="paramname"><span class="paramname"><em>source</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adds a source, telling it at once whether the Profiler records. </p>
 
 </div>
 </div>
@@ -1974,6 +1996,25 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab568ac977363b68d62a4be4f5c84a9c1" name="ab568ac977363b68d62a4be4f5c84a9c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab568ac977363b68d62a4be4f5c84a9c1">&#9670;&#160;</a></span>CollectProfilerSpans()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DekiEditor::CollectProfilerSpans </td>
+          <td>(</td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="struct_deki_editor_1_1_profiler_span.html">ProfilerSpan</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>For the Profiler: every source's spans finished since the last call. </p>
 
 </div>
 </div>
@@ -3783,6 +3824,25 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a075c2a1c7ee509c82f2a20c5e97343a1" name="a075c2a1c7ee509c82f2a20c5e97343a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a075c2a1c7ee509c82f2a20c5e97343a1">&#9670;&#160;</a></span>ProfilerClockUs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t DekiEditor::ProfilerClockUs </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Microseconds on a steady clock (std::chrono::steady_clock): the clock of the Profiler's frames and events. </p>
+
+</div>
+</div>
 <a id="a40d4b4b5da61114ffa48ef27d45eb32a" name="a40d4b4b5da61114ffa48ef27d45eb32a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a40d4b4b5da61114ffa48ef27d45eb32a">&#9670;&#160;</a></span>ProjectCCompiler()</h2>
 
@@ -4133,6 +4193,25 @@ Variables</h2></td></tr>
 
 <p>Rebuilds <a class="el" href="class_deki_editor_1_1_platform_registry.html" title="The available platforms, all loaded from JSON: the project&#39;s own, those its packages offer,...">PlatformRegistry</a> for the project from scratch: board packs, then what its installed packages offer, then its own. </p>
 <p>For when the installed packages change under an open project, so a package's boards appear when it is installed and go when it is removed. </p>
+
+</div>
+</div>
+<a id="ac8642b349baf9b3f99c41aac346c5ffb" name="ac8642b349baf9b3f99c41aac346c5ffb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8642b349baf9b3f99c41aac346c5ffb">&#9670;&#160;</a></span>RemoveProfilerSource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DekiEditor::RemoveProfilerSource </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_deki_editor_1_1_profiler_source.html">ProfilerSource</a> *</td>          <td class="paramname"><span class="paramname"><em>source</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes a source; call it before the source is destroyed. </p>
 
 </div>
 </div>
@@ -5540,6 +5619,25 @@ children" are different questions here, and pairing on the wrong one is an easy 
 
 </div>
 </div>
+<a id="ada116cde47c46df77b8e0328d2e5ec9c" name="ada116cde47c46df77b8e0328d2e5ec9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada116cde47c46df77b8e0328d2e5ec9c">&#9670;&#160;</a></span>SetProfilerSourcesRecording()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DekiEditor::SetProfilerSourcesRecording </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>recording</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>For the Profiler: tells every source whether it records. </p>
+
+</div>
+</div>
 <a id="ae6df0b78bc00577d2e8b4611bd87edaf" name="ae6df0b78bc00577d2e8b4611bd87edaf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae6df0b78bc00577d2e8b4611bd87edaf">&#9670;&#160;</a></span>SetTextureFilteringCapabilities()</h2>
 
@@ -6311,6 +6409,28 @@ children" are different questions here, and pairing on the wrong one is an easy 
       <table class="memname">
         <tr>
           <td class="memname">int DekiEditor::kSceneCompileVersion = 2</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3766a6086cf5994b543e18338b949148" name="a3766a6086cf5994b543e18338b949148"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3766a6086cf5994b543e18338b949148">&#9670;&#160;</a></span>kShaderCompileVersion</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int DekiEditor::kShaderCompileVersion = 16</td>
         </tr>
       </table>
   </td>

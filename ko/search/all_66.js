@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['어디에서_20오는가_0',['플랫폼은 어디에서 오는가',['../guide-platforms.html#guide-platforms-where-platforms-come-from',1,'']]],
-  ['어디에_20쓰였는지_20알아내기_1',['메모리가 어디에 쓰였는지 알아내기',['../guide-memory.html#autotoc_md9',1,'']]]
+  ['알아내기_0',['메모리가 어디에 쓰였는지 알아내기',['../guide-memory.html#autotoc_md24',1,'']]],
+  ['알아_20두면_20좋은_20프로젝트_20설정_1',['알아 두면 좋은 프로젝트 설정',['../guide-performance.html#autotoc_md35',1,'']]]
 ];

@@ -1,49 +1,49 @@
 var section_working_on_deki =
 [
     [ "메모리", "guide-memory.html", [
-      [ "규칙", "guide-memory.html#autotoc_md0", null ],
-      [ "<span class=\"tt\">Deki::Buffer&lt;T&gt;</span> - 이것을 사용하십시오", "guide-memory.html#autotoc_md1", [
-        [ "아레나를 쓰지 않는 이유", "guide-memory.html#autotoc_md2", null ]
+      [ "규칙", "guide-memory.html#autotoc_md15", null ],
+      [ "<span class=\"tt\">Deki::Buffer&lt;T&gt;</span> - 이것을 사용하십시오", "guide-memory.html#autotoc_md16", [
+        [ "아레나를 쓰지 않는 이유", "guide-memory.html#autotoc_md17", null ]
       ] ],
-      [ "영역 - 매번 직접 고릅니다", "guide-memory.html#autotoc_md3", [
-        [ "영역은 이름이므로 패키지가 직접 추가할 수 있습니다", "guide-memory.html#autotoc_md4", null ],
-        [ "영역을 제공하는 것은 디바이스의 일입니다", "guide-memory.html#autotoc_md5", null ],
-        [ "영역 이름은 케이퍼빌리티 이름입니다", "guide-memory.html#autotoc_md6", null ],
-        [ "배치는 한 번에 결정됩니다. 대체는 없습니다.", "guide-memory.html#autotoc_md7", null ]
+      [ "영역 - 매번 직접 고릅니다", "guide-memory.html#autotoc_md18", [
+        [ "영역은 이름이므로 패키지가 직접 추가할 수 있습니다", "guide-memory.html#autotoc_md19", null ],
+        [ "영역을 제공하는 것은 디바이스의 일입니다", "guide-memory.html#autotoc_md20", null ],
+        [ "영역 이름은 케이퍼빌리티 이름입니다", "guide-memory.html#autotoc_md21", null ],
+        [ "배치는 한 번에 결정됩니다. 대체는 없습니다.", "guide-memory.html#autotoc_md22", null ]
       ] ],
-      [ "나머지 API", "guide-memory.html#autotoc_md8", [
-        [ "메모리가 어디에 쓰였는지 알아내기", "guide-memory.html#autotoc_md9", null ],
-        [ "씬 바꾸기", "guide-memory.html#autotoc_md10", null ]
+      [ "나머지 API", "guide-memory.html#autotoc_md23", [
+        [ "메모리가 어디에 쓰였는지 알아내기", "guide-memory.html#autotoc_md24", null ],
+        [ "씬 바꾸기", "guide-memory.html#autotoc_md25", null ]
       ] ],
-      [ "<span class=\"tt\">AllocContext</span> - 레이블은 저절로 작성됩니다", "guide-memory.html#autotoc_md11", [
-        [ "제거하기", "guide-memory.html#autotoc_md12", null ]
+      [ "<span class=\"tt\">AllocContext</span> - 레이블은 저절로 작성됩니다", "guide-memory.html#autotoc_md26", [
+        [ "제거하기", "guide-memory.html#autotoc_md27", null ]
       ] ],
-      [ "<span class=\"tt\">Deki::Vector&lt;T&gt;</span> - 런타임에 개수가 바뀔 때", "guide-memory.html#autotoc_md13", [
-        [ "<span class=\"tt\">std::vector</span>, <span class=\"tt\">std::string</span>, 일반 <span class=\"tt\">new</span>", "guide-memory.html#autotoc_md14", null ]
+      [ "<span class=\"tt\">Deki::Vector&lt;T&gt;</span> - 런타임에 개수가 바뀔 때", "guide-memory.html#autotoc_md28", [
+        [ "<span class=\"tt\">std::vector</span>, <span class=\"tt\">std::string</span>, 일반 <span class=\"tt\">new</span>", "guide-memory.html#autotoc_md29", null ]
       ] ],
-      [ "플랫폼 계층: <span class=\"tt\">IMemoryProvider</span>", "guide-memory.html#autotoc_md15", null ],
-      [ "린트", "guide-memory.html#autotoc_md16", null ]
+      [ "플랫폼 계층: <span class=\"tt\">IMemoryProvider</span>", "guide-memory.html#autotoc_md30", null ],
+      [ "린트", "guide-memory.html#autotoc_md31", null ]
     ] ],
     [ "에셋 시스템", "guide-asset-system.html", [
-      [ "AssetRef&lt;T&gt; 템플릿", "guide-asset-system.html#guide-asset-system-assetreft-template", [
-        [ "지연 로딩", "guide-asset-system.html#guide-asset-system-lazy-loading", null ]
+      [ "AssetRef&lt;T&gt; 템플릿", "guide-asset-system.html#autotoc_md0", [
+        [ "지연 로딩", "guide-asset-system.html#autotoc_md1", null ]
       ] ],
-      [ "이중 필드 패턴 (guid와 source)", "guide-asset-system.html#guide-asset-system-dual-field-pattern-guid-vs-source", [
-        [ "규칙: <span class=\"tt\">guid</span>는 항상 \"디스크에서 로드할 파일\"", "guide-asset-system.html#guide-asset-system-rule-guid-always--the-file-to-load-from-disk", null ],
-        [ "스프라이트와 폰트가 다른 이유", "guide-asset-system.html#guide-asset-system-why-sprites-and-fonts-differ", null ],
-        [ "생성 코드 패턴", "guide-asset-system.html#guide-asset-system-generated-code-pattern", null ]
+      [ "이중 필드 패턴 (guid와 source)", "guide-asset-system.html#autotoc_md2", [
+        [ "규칙: <span class=\"tt\">guid</span>는 항상 \"디스크에서 로드할 파일\"", "guide-asset-system.html#autotoc_md3", null ],
+        [ "스프라이트와 폰트가 다른 이유", "guide-asset-system.html#autotoc_md4", null ],
+        [ "생성 코드 패턴", "guide-asset-system.html#autotoc_md5", null ]
       ] ],
-      [ "결정적 GUID 생성", "guide-asset-system.html#guide-asset-system-deterministic-guid-generation", [
-        [ "시드 형식 (절대 변경하지 마십시오)", "guide-asset-system.html#guide-asset-system-seed-formats-never-change-these", null ],
-        [ "결정적 GUID를 생성하는 곳", "guide-asset-system.html#guide-asset-system-where-deterministic-guids-are-generated", null ]
+      [ "결정적 GUID 생성", "guide-asset-system.html#autotoc_md6", [
+        [ "시드 형식 (절대 변경하지 마십시오)", "guide-asset-system.html#autotoc_md7", null ],
+        [ "결정적 GUID를 생성하는 곳", "guide-asset-system.html#autotoc_md8", null ]
       ] ],
-      [ "에셋 조회 테이블 (asset_table.bin)", "guide-asset-system.html#guide-asset-system-asset-lookup-table-asset_tablebin", [
-        [ "해시 함수 (FNV-1a 32비트)", "guide-asset-system.html#guide-asset-system-hash-function-fnv-1a-32-bit", null ],
-        [ "테이블의 키 종류", "guide-asset-system.html#guide-asset-system-key-types-in-the-table", null ],
-        [ "테이블의 두 가지 버전", "guide-asset-system.html#guide-asset-system-two-versions-of-the-table", null ]
+      [ "에셋 조회 테이블 (asset_table.bin)", "guide-asset-system.html#autotoc_md9", [
+        [ "해시 함수 (FNV-1a 32비트)", "guide-asset-system.html#autotoc_md10", null ],
+        [ "테이블의 키 종류", "guide-asset-system.html#autotoc_md11", null ],
+        [ "테이블의 두 가지 버전", "guide-asset-system.html#autotoc_md12", null ]
       ] ],
-      [ "에셋 로딩 흐름", "guide-asset-system.html#guide-asset-system-asset-loading-flow", null ],
-      [ "주요 파일", "guide-asset-system.html#guide-asset-system-key-files", null ]
+      [ "에셋 로딩 흐름", "guide-asset-system.html#autotoc_md13", null ],
+      [ "주요 파일", "guide-asset-system.html#autotoc_md14", null ]
     ] ],
     [ "스프라이트 시스템", "guide-sprite-system.html", [
       [ "개요", "guide-sprite-system.html#guide-sprite-system-overview", null ],

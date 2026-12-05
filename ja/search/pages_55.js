@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['次に読むもの_0',['次に読むもの',['../guide-getting-started.html#guide-getting-started-where-to-go-next',1,'']]]
+  ['概要_0',['概要',['../guide-font-system.html#guide-font-system-overview',1,'概要'],['../guide-sprite-system.html#guide-sprite-system-overview',1,'概要']]]
 ];

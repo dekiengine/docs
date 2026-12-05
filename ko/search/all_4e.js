@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['번에_20결정됩니다_20대체는_20없습니다_0',['배치는 한 번에 결정됩니다. 대체는 없습니다.',['../guide-memory.html#autotoc_md7',1,'']]],
-  ['번역하기_1',['테이블 번역하기',['../guide-localization.html#guide-localization-translating-a-table',1,'']]]
+  ['버스_0',['핀과 버스',['../section-packages.html#autotoc_md58',1,'']]],
+  ['버전_1',['버전',['../guide-project-layout.html#guide-project-layout-structure-version',1,'구조 버전'],['../guide-asset-system.html#autotoc_md12',1,'테이블의 두 가지 버전']]]
 ];

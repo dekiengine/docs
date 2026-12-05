@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['업데이트_20복원_0',['출처: 편집, 업데이트, 복원',['../guide-platforms.html#guide-platforms-origin-edit-update-restore',1,'']]]
+  ['언어_0',['언어',['../guide-localization.html',1,'section-guides']]]
 ];

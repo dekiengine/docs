@@ -32,12 +32,14 @@ var searchData=
   ['_7eitimeprovider_29',['~ITimeProvider',['../class_deki_1_1_i_time_provider.html#abd783416f1579dabfa9777a1779ffa54',1,'Deki::ITimeProvider']]],
   ['_7eobject_30',['~Object',['../class_deki_1_1_object.html#a9414786b744e049be01bb503994b1172',1,'Deki::Object']]],
   ['_7eplatformsetupcomponent_31',['~PlatformSetupComponent',['../class_deki_1_1_platform_setup_component.html#a6a462f5ac38306e9c6e6aba8cb29397e',1,'Deki::PlatformSetupComponent']]],
-  ['_7escene_32',['~Scene',['../class_deki_1_1_scene.html#a9ec70d7ad698cded416a6761da1c96f9',1,'Deki::Scene']]],
-  ['_7escenesystem_33',['~SceneSystem',['../class_deki_1_1_scene_system.html#a6fbe523e7a55c6d03bf624c60a74966b',1,'Deki::SceneSystem']]],
-  ['_7escopedpackage_34',['~ScopedPackage',['../class_deki_editor_1_1_localization_1_1_scoped_package.html#ad957e02b6a09f6ed1623d8b90da0fe9a',1,'DekiEditor::Localization::ScopedPackage']]],
-  ['_7escreenanchor_35',['~ScreenAnchor',['../class_deki_1_1_screen_anchor.html#ac2a74cc01f5a00f415d0f121d3cf4c15',1,'Deki::ScreenAnchor']]],
-  ['_7esetupcomponent_36',['~SetupComponent',['../class_deki_1_1_setup_component.html#ac1c3ea4ebc1fe1f6f129347f38231660',1,'Deki::SetupComponent']]],
-  ['_7etexture2d_37',['~Texture2D',['../class_deki_1_1_texture2_d.html#a562c35115a63e2ac0842b3f34cb1f28c',1,'Deki::Texture2D']]],
-  ['_7etoolchaincomponentmanager_38',['~ToolchainComponentManager',['../class_deki_editor_1_1_toolchain_component_manager.html#a1165dfa64193b3f41e60a4f58be21c5b',1,'DekiEditor::ToolchainComponentManager']]],
-  ['_7evector_39',['~Vector',['../class_deki_1_1_vector.html#ae63ed49891434f8c5c3da3b85b2a05c7',1,'Deki::Vector']]]
+  ['_7eprofilersource_32',['~ProfilerSource',['../class_deki_editor_1_1_profiler_source.html#ae70b61c6f84bdd412ad34aa4ff19187c',1,'DekiEditor::ProfilerSource']]],
+  ['_7escene_33',['~Scene',['../class_deki_1_1_scene.html#a9ec70d7ad698cded416a6761da1c96f9',1,'Deki::Scene']]],
+  ['_7escenesystem_34',['~SceneSystem',['../class_deki_1_1_scene_system.html#a6fbe523e7a55c6d03bf624c60a74966b',1,'Deki::SceneSystem']]],
+  ['_7escope_35',['~Scope',['../class_deki_1_1_profiling_1_1_scope.html#a321340491e2e4785b775617e8616fabc',1,'Deki::Profiling::Scope']]],
+  ['_7escopedpackage_36',['~ScopedPackage',['../class_deki_editor_1_1_localization_1_1_scoped_package.html#ad957e02b6a09f6ed1623d8b90da0fe9a',1,'DekiEditor::Localization::ScopedPackage']]],
+  ['_7escreenanchor_37',['~ScreenAnchor',['../class_deki_1_1_screen_anchor.html#ac2a74cc01f5a00f415d0f121d3cf4c15',1,'Deki::ScreenAnchor']]],
+  ['_7esetupcomponent_38',['~SetupComponent',['../class_deki_1_1_setup_component.html#ac1c3ea4ebc1fe1f6f129347f38231660',1,'Deki::SetupComponent']]],
+  ['_7etexture2d_39',['~Texture2D',['../class_deki_1_1_texture2_d.html#a562c35115a63e2ac0842b3f34cb1f28c',1,'Deki::Texture2D']]],
+  ['_7etoolchaincomponentmanager_40',['~ToolchainComponentManager',['../class_deki_editor_1_1_toolchain_component_manager.html#a1165dfa64193b3f41e60a4f58be21c5b',1,'DekiEditor::ToolchainComponentManager']]],
+  ['_7evector_41',['~Vector',['../class_deki_1_1_vector.html#ae63ed49891434f8c5c3da3b85b2a05c7',1,'Deki::Vector']]]
 ];

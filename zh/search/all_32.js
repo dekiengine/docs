@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['和普通的_20new_0',['&lt;span class=&quot;tt&quot;&gt;std::vector&lt;/span&gt;、&lt;span class=&quot;tt&quot;&gt;std::string&lt;/span&gt; 和普通的 &lt;span class=&quot;tt&quot;&gt;new&lt;/span&gt;',['../guide-memory.html#autotoc_md14',1,'']]]
+  ['双字段模式（guid_20与_20source）_0',['双字段模式（guid 与 source）',['../guide-asset-system.html#autotoc_md2',1,'']]]
 ];

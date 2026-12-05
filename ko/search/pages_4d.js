@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['버스_0',['핀과 버스',['../section-packages.html#autotoc_md32',1,'']]],
-  ['버전_1',['버전',['../guide-project-layout.html#guide-project-layout-structure-version',1,'구조 버전'],['../guide-asset-system.html#guide-asset-system-two-versions-of-the-table',1,'테이블의 두 가지 버전']]]
+  ['배치는_20한_20번에_20결정됩니다_20대체는_20없습니다_0',['배치는 한 번에 결정됩니다. 대체는 없습니다.',['../guide-memory.html#autotoc_md22',1,'']]]
 ];

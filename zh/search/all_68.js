@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['网络与无线电_0',['网络与无线电',['../section-packages.html#autotoc_md34',1,'']]]
+  ['结构版本_0',['结构版本',['../guide-project-layout.html#guide-project-layout-structure-version',1,'']]],
+  ['结构_1',['结构',['../guide-project-layout.html#guide-project-layout-layout',1,'']]]
 ];

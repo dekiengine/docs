@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['放到设备上_0',['放到设备上',['../guide-getting-started.html#guide-getting-started-put-it-on-a-device',1,'']]],
-  ['放置只解析一次。没有回退。_1',['放置只解析一次。没有回退。',['../guide-memory.html#autotoc_md7',1,'']]]
+  ['提供区域是设备的职责_0',['提供区域是设备的职责',['../guide-memory.html#autotoc_md20',1,'']]],
+  ['提升速度_1',['提升速度',['../guide-performance.html',1,'index']]]
 ];

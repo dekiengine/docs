@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['編集、アップデート、復元_0',['提供元: 編集、アップデート、復元',['../guide-platforms.html#guide-platforms-origin-edit-update-restore',1,'']]]
+  ['移植性_0',['移植性',['../guide-project-layout.html#guide-project-layout-portability',1,'']]]
 ];

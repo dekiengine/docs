@@ -59,13 +59,13 @@ var section_guides =
       [ "Different settings per device", "guide-assets.html#guide-assets-different-settings-per-device", null ]
     ] ],
     [ "屏幕", "guide-screens.html", [
-      [ "相机", "guide-screens.html#autotoc_md22", null ],
-      [ "每种屏幕看到什么", "guide-screens.html#autotoc_md23", null ],
-      [ "固定到屏幕", "guide-screens.html#autotoc_md24", null ],
-      [ "用法示例", "guide-screens.html#autotoc_md25", null ],
-      [ "预览", "guide-screens.html#autotoc_md26", null ],
-      [ "颜色格式", "guide-screens.html#autotoc_md27", null ],
-      [ "在设备上", "guide-screens.html#autotoc_md28", null ]
+      [ "相机", "guide-screens.html#autotoc_md47", null ],
+      [ "每种屏幕看到什么", "guide-screens.html#autotoc_md48", null ],
+      [ "固定到屏幕", "guide-screens.html#autotoc_md49", null ],
+      [ "用法示例", "guide-screens.html#autotoc_md50", null ],
+      [ "预览", "guide-screens.html#autotoc_md51", null ],
+      [ "颜色格式", "guide-screens.html#autotoc_md52", null ],
+      [ "在设备上", "guide-screens.html#autotoc_md53", null ]
     ] ],
     [ "单位", "guide-units.html", [
       [ "规则", "guide-units.html#guide-units-the-rule", null ],

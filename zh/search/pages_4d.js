@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['文件格式（_20dfont）_0',['BitmapFont 文件格式（.dfont）',['../guide-font-system.html#guide-font-system-bitmapfont-file-format-dfont',1,'']]],
-  ['文件格式（2dtx）_1',['.tex 文件格式（2DTX）',['../guide-sprite-system.html#guide-sprite-system-tex-file-format-2dtx',1,'']]]
+  ['放到设备上_0',['放到设备上',['../guide-getting-started.html#guide-getting-started-put-it-on-a-device',1,'']]],
+  ['放置只解析一次。没有回退。_1',['放置只解析一次。没有回退。',['../guide-memory.html#autotoc_md22',1,'']]]
 ];

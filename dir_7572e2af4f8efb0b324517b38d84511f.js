@@ -45,6 +45,7 @@ var dir_7572e2af4f8efb0b324517b38d84511f =
     [ "PackageInstallerPlugin.h", "_package_installer_plugin_8h.html", "_package_installer_plugin_8h" ],
     [ "Paths.h", "_paths_8h.html", "_paths_8h" ],
     [ "ProcessLaunch.h", "_process_launch_8h.html", "_process_launch_8h" ],
+    [ "ProfilerSources.h", "_profiler_sources_8h.html", "_profiler_sources_8h" ],
     [ "SafeNames.h", "_safe_names_8h.html", "_safe_names_8h" ],
     [ "SceneTargetFilter.h", "_scene_target_filter_8h.html", "_scene_target_filter_8h" ],
     [ "SceneView.h", "_scene_view_8h.html", "_scene_view_8h" ],

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['标签自动生成_0',['&lt;span class=&quot;tt&quot;&gt;AllocContext&lt;/span&gt; - 标签自动生成',['../guide-memory.html#autotoc_md11',1,'']]]
+  ['来源：编辑、更新、恢复_0',['来源：编辑、更新、恢复',['../guide-platforms.html#autotoc_md44',1,'']]]
 ];

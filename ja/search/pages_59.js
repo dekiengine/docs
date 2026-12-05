@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['生成されるコードのパターン_0',['生成されるコードのパターン',['../guide-asset-system.html#guide-asset-system-generated-code-pattern',1,'']]],
-  ['生成される_20resolveobjectrefs_1',['生成される ResolveObjectRefs',['../guide-sprite-system.html#guide-sprite-system-generated-resolveobjectrefs',1,'']]]
+  ['比較_3a_20フォントとスプライト_0',['比較: フォントとスプライト',['../guide-sprite-system.html#guide-sprite-system-comparison-fonts-vs-sprites',1,'']]]
 ];

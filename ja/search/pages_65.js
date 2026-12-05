@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['遅延読み込み_0',['遅延読み込み',['../guide-asset-system.html#guide-asset-system-lazy-loading',1,'']]]
+  ['言語_0',['言語',['../guide-localization.html',1,'section-guides']]]
 ];

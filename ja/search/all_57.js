@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['比較_3a_20フォントとスプライト_0',['比較: フォントとスプライト',['../guide-sprite-system.html#guide-sprite-system-comparison-fonts-vs-sprites',1,'']]]
+  ['次に読むもの_0',['次に読むもの',['../guide-getting-started.html#guide-getting-started-where-to-go-next',1,'']]]
 ];

@@ -1,4 +1,8 @@
 var searchData=
 [
-  ['如何保持同步_0',['font.guid 如何保持同步',['../guide-font-system.html#guide-font-system-how-fontguid-stays-in-sync',1,'']]]
+  ['在代码中显示文本_0',['在代码中显示文本',['../guide-localization.html#guide-localization-showing-text-in-code',1,'']]],
+  ['在代码中_1',['在代码中',['../guide-platforms.html#autotoc_md46',1,'']]],
+  ['在包中附带设备_2',['在包中附带设备',['../guide-platforms.html#autotoc_md41',1,'']]],
+  ['在编辑器中指定_3',['在编辑器中指定',['../guide-sprite-system.html#guide-sprite-system-assignment-in-editor',1,'']]],
+  ['在设备上_4',['在设备上',['../guide-screens.html#autotoc_md53',1,'']]]
 ];

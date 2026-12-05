@@ -1,5 +1,10 @@
 var namespace_deki =
 [
+    [ "BootSplash", "namespace_deki_1_1_boot_splash.html", [
+      [ "MakeScene", "namespace_deki_1_1_boot_splash.html#a8fb1bf369e53ae09d341fb16e79d2e7b", null ],
+      [ "GetMaker", "namespace_deki_1_1_boot_splash.html#a2578f27f15227962f8b5d3f6cb915eef", null ],
+      [ "SetMaker", "namespace_deki_1_1_boot_splash.html#a500fd44950d46a977daa365d785ca334", null ]
+    ] ],
     [ "ComponentInterfaceAdapters", "namespace_deki_1_1_component_interface_adapters.html", [
       [ "Find", "namespace_deki_1_1_component_interface_adapters.html#aff827d6f5054f5619657940288d08827", null ],
       [ "Query", "namespace_deki_1_1_component_interface_adapters.html#ae5923b30d6906703d9835d61ec94ef8a", null ],
@@ -18,6 +23,7 @@ var namespace_deki =
       [ "kRadToDeg", "namespace_deki_1_1_math.html#afd43af21462594ff66ece182437f0c18", null ],
       [ "kTwoPi", "namespace_deki_1_1_math.html#a68cf017f699f443f4e697b292d81be24", null ]
     ] ],
+    [ "Profiling", "namespace_deki_1_1_profiling.html", "namespace_deki_1_1_profiling" ],
     [ "ProjectSettings", "namespace_deki_1_1_project_settings.html", "namespace_deki_1_1_project_settings" ],
     [ "SceneFormat", "namespace_deki_1_1_scene_format.html", "namespace_deki_1_1_scene_format" ],
     [ "Storage", "namespace_deki_1_1_storage.html", [

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['놓이는_20곳_0',['에셋이 놓이는 곳',['../guide-platforms.html#guide-platforms-where-the-assets-go',1,'']]]
+  ['네트워크와_20무선_0',['네트워크와 무선',['../section-packages.html#autotoc_md60',1,'']]]
 ];

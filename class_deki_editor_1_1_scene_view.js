@@ -1,5 +1,12 @@
 var class_deki_editor_1_1_scene_view =
 [
+    [ "PreviewLook", "class_deki_editor_1_1_scene_view.html#a66d618fb6b11e3cfe8fc4564d8ea2d9f", [
+      [ "Colour", "class_deki_editor_1_1_scene_view.html#a66d618fb6b11e3cfe8fc4564d8ea2d9fadfe6076e1d429c24edcbb2686bb39567", null ],
+      [ "EinkMono", "class_deki_editor_1_1_scene_view.html#a66d618fb6b11e3cfe8fc4564d8ea2d9fafc5c530fec2c6a18f13352ea05e5bc2e", null ],
+      [ "EinkGrey4", "class_deki_editor_1_1_scene_view.html#a66d618fb6b11e3cfe8fc4564d8ea2d9fa78257ee251047920cf53e91de3c660e0", null ],
+      [ "EinkGrey16", "class_deki_editor_1_1_scene_view.html#a66d618fb6b11e3cfe8fc4564d8ea2d9fa1fa57cd7a7d7b08e6c9a5b16fad7814a", null ],
+      [ "EinkRed", "class_deki_editor_1_1_scene_view.html#a66d618fb6b11e3cfe8fc4564d8ea2d9fa39e5079b560d44cbb8f1bdb4d1abdde8", null ]
+    ] ],
     [ "BeginObject", "class_deki_editor_1_1_scene_view.html#aa4c7f99d90f0c92859d4aef190c661a3", null ],
     [ "ClaimMouse", "class_deki_editor_1_1_scene_view.html#a2e0936c82710cb1332a19d6d7d80bed2", null ],
     [ "ClearMouseClaim", "class_deki_editor_1_1_scene_view.html#a6a8c3665a765038150da3edd09e12a5d", null ],
@@ -16,6 +23,7 @@ var class_deki_editor_1_1_scene_view =
     [ "GetPixelsPerMeter", "class_deki_editor_1_1_scene_view.html#aa00a06fc894f3474e5d477dc4409ea7b", null ],
     [ "GetPreviewFormat", "class_deki_editor_1_1_scene_view.html#a988b5a623dc8574c89cf6b906f766d45", null ],
     [ "GetPreviewHeight", "class_deki_editor_1_1_scene_view.html#a2aea131a16c344d2b1689767993d29b1", null ],
+    [ "GetPreviewLook", "class_deki_editor_1_1_scene_view.html#a1cc1065fd2642a9923239577698e60b9", null ],
     [ "GetPreviewWidth", "class_deki_editor_1_1_scene_view.html#a949f0710e413a3efe0f822c041c62ddd", null ],
     [ "GetRotation", "class_deki_editor_1_1_scene_view.html#acce4315efbc929906346fdcfe7d40ba0", null ],
     [ "GetScaleX", "class_deki_editor_1_1_scene_view.html#a13312573e59ff77fb374edac8f2e762a", null ],
@@ -26,11 +34,18 @@ var class_deki_editor_1_1_scene_view =
     [ "GetWorldX", "class_deki_editor_1_1_scene_view.html#aafb52054992ee000252a5737abf42cc9", null ],
     [ "GetWorldY", "class_deki_editor_1_1_scene_view.html#a52e04f8380336bb612e144436d6d369e", null ],
     [ "GetZoom", "class_deki_editor_1_1_scene_view.html#a7f78bb790469961d439aaef70b351084", null ],
+    [ "Is3D", "class_deki_editor_1_1_scene_view.html#ad05f880f3e0e84410e065074c9e50cfa", null ],
     [ "IsCurrentObjectSelected", "class_deki_editor_1_1_scene_view.html#a61ad684fb0b14d043c31726ad47e242e", null ],
     [ "IsMouseClaimed", "class_deki_editor_1_1_scene_view.html#a4f6604f69b37e5a87f7523f7b50c8f76", null ],
     [ "IsPointerOnCanvas", "class_deki_editor_1_1_scene_view.html#a8e328c13074ccf98654c707739595997", null ],
+    [ "Leave3D", "class_deki_editor_1_1_scene_view.html#acd064856d3a496498ccd50825d20c635", null ],
+    [ "MouseRay", "class_deki_editor_1_1_scene_view.html#a70895add4760637b198270fc3d03cea2", null ],
     [ "Rgba", "class_deki_editor_1_1_scene_view.html#a8207abd3a5bd48ef1469819440293d6a", null ],
+    [ "Set3D", "class_deki_editor_1_1_scene_view.html#a5e5785ac6a2a5e3a6a587c6e433e044c", null ],
+    [ "SetDrawList", "class_deki_editor_1_1_scene_view.html#a5a4df450d322b978cd2e6ea1957d3666", null ],
     [ "SetPointerOnCanvas", "class_deki_editor_1_1_scene_view.html#a3ee26df5906c744785f4bafd125c8fa6", null ],
     [ "SetPreviewFormat", "class_deki_editor_1_1_scene_view.html#a819917e8eb43b219cacec94a15b59b83", null ],
-    [ "SetPreviewSize", "class_deki_editor_1_1_scene_view.html#a44e4e106410408bee704c34c449b54c7", null ]
+    [ "SetPreviewLook", "class_deki_editor_1_1_scene_view.html#a1732325908d6bc747fb79d6685cb3546", null ],
+    [ "SetPreviewSize", "class_deki_editor_1_1_scene_view.html#a44e4e106410408bee704c34c449b54c7", null ],
+    [ "WorldToScreen", "class_deki_editor_1_1_scene_view.html#ae051a25f14baf51743473459c88d78ca", null ]
 ];

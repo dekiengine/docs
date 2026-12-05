@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['开发_0',['参与 Deki 开发',['../section-working-on-deki.html',1,'index']]]
+  ['并列_0',['为什么 shadow/ 与 runtime/ 并列',['../guide-project-layout.html#guide-project-layout-why-shadow-is-a-sibling-of-runtime',1,'']]]
 ];

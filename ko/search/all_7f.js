@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['종류_0',['테이블의 키 종류',['../guide-asset-system.html#guide-asset-system-key-types-in-the-table',1,'']]]
+  ['조회_20테이블_20asset_5ftable_20bin_0',['에셋 조회 테이블 (asset_table.bin)',['../guide-asset-system.html#autotoc_md9',1,'']]]
 ];

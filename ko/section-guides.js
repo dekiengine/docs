@@ -59,13 +59,13 @@ var section_guides =
       [ "Different settings per device", "guide-assets.html#guide-assets-different-settings-per-device", null ]
     ] ],
     [ "화면", "guide-screens.html", [
-      [ "카메라", "guide-screens.html#autotoc_md22", null ],
-      [ "각 화면에 보이는 것", "guide-screens.html#autotoc_md23", null ],
-      [ "화면에 고정하기", "guide-screens.html#autotoc_md24", null ],
-      [ "레시피", "guide-screens.html#autotoc_md25", null ],
-      [ "미리보기", "guide-screens.html#autotoc_md26", null ],
-      [ "색상 포맷", "guide-screens.html#autotoc_md27", null ],
-      [ "장치에서", "guide-screens.html#autotoc_md28", null ]
+      [ "카메라", "guide-screens.html#autotoc_md48", null ],
+      [ "각 화면에 보이는 것", "guide-screens.html#autotoc_md49", null ],
+      [ "화면에 고정하기", "guide-screens.html#autotoc_md50", null ],
+      [ "레시피", "guide-screens.html#autotoc_md51", null ],
+      [ "미리보기", "guide-screens.html#autotoc_md52", null ],
+      [ "색상 포맷", "guide-screens.html#autotoc_md53", null ],
+      [ "장치에서", "guide-screens.html#autotoc_md54", null ]
     ] ],
     [ "단위", "guide-units.html", [
       [ "규칙", "guide-units.html#guide-units-the-rule", null ],

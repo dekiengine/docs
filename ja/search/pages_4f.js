@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['採用_3a_20プロジェクトはコピーを受け取る_0',['採用: プロジェクトはコピーを受け取る',['../guide-platforms.html#guide-platforms-adopting-the-project-gets-a-copy',1,'']]]
+  ['実行時に個数が変わる場合_0',['&lt;span class=&quot;tt&quot;&gt;Deki::Vector&amp;lt;T&amp;gt;&lt;/span&gt; - 実行時に個数が変わる場合',['../guide-memory.html#autotoc_md28',1,'']]]
 ];

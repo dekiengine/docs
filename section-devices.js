@@ -8,6 +8,28 @@ var section_devices =
       [ "Buttons", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-buttons", null ],
       [ "Good to know", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-good-to-know", null ]
     ] ],
+    [ "ClockworkPi PicoCalc (Pico)", "guide-device-picocalc-pico.html", [
+      [ "Specifications", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-specifications", null ],
+      [ "Use this device", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-use-this-device", null ],
+      [ "What you need", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-what-you-need", null ],
+      [ "The first time", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-the-first-time", null ],
+      [ "What is set up for you", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-what-is-set-up-for-you", null ],
+      [ "Keys", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-keys", null ],
+      [ "Backlights and battery", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-backlights-and-battery", null ],
+      [ "Good to know", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-good-to-know", null ],
+      [ "From ClockworkPi", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-from-clockworkpi", null ],
+      [ "Pins", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-pins", null ]
+    ] ],
+    [ "Elecrow CrowPanel Advanced 9\" (ESP32-P4)", "guide-device-elecrow-crowpanel-advanced-9-p4.html", [
+      [ "Specifications", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-specifications", null ],
+      [ "Use this device", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-use-this-device", null ],
+      [ "What you need", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-what-you-need", null ],
+      [ "The first time", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-the-first-time", null ],
+      [ "What is set up for you", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-what-is-set-up-for-you", null ],
+      [ "Good to know", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-good-to-know", null ],
+      [ "From Elecrow", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-from-elecrow", null ],
+      [ "Pins", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-pins", null ]
+    ] ],
     [ "LilyGO T-Deck", "guide-device-lilygo-t-deck.html", [
       [ "Specifications", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-specifications", null ],
       [ "Use this device", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-use-this-device", null ],
@@ -58,6 +80,9 @@ var section_devices =
       ] ],
       [ "Adopting: the project gets a copy", "guide-platforms.html#guide-platforms-adopting-the-project-gets-a-copy", null ],
       [ "Origin: edit, update, restore", "guide-platforms.html#guide-platforms-origin-edit-update-restore", null ],
+      [ "A device's own settings", "guide-platforms.html#guide-platforms-a-devices-own-settings", [
+        [ "Its own values in a scene", "guide-platforms.html#guide-platforms-its-own-values-in-a-scene", null ]
+      ] ],
       [ "From the command line", "guide-platforms.html#guide-platforms-from-the-command-line", null ],
       [ "In the code", "guide-platforms.html#guide-platforms-in-the-code", null ]
     ] ]

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['创建项目_0',['创建项目',['../guide-getting-started.html#guide-getting-started-create-a-project',1,'']]]
+  ['内存_0',['内存',['../guide-memory.html',1,'section-working-on-deki']]]
 ];

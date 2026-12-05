@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['카메라_0',['카메라',['../guide-screens.html#autotoc_md22',1,'']]]
+  ['출처_3a_20편집_20업데이트_20복원_0',['출처: 편집, 업데이트, 복원',['../guide-platforms.html#autotoc_md45',1,'']]]
 ];

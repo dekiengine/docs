@@ -1,6 +1,9 @@
 var annotated_dup =
 [
     [ "Deki", "namespace_deki.html", [
+      [ "Profiling", "namespace_deki_1_1_profiling.html", [
+        [ "Scope", "class_deki_1_1_profiling_1_1_scope.html", "class_deki_1_1_profiling_1_1_scope" ]
+      ] ],
       [ "ProjectSettings", "namespace_deki_1_1_project_settings.html", [
         [ "DisplaySettings", "struct_deki_1_1_project_settings_1_1_display_settings.html", "struct_deki_1_1_project_settings_1_1_display_settings" ],
         [ "FileHeader", "struct_deki_1_1_project_settings_1_1_file_header.html", "struct_deki_1_1_project_settings_1_1_file_header" ],
@@ -168,6 +171,8 @@ var annotated_dup =
       [ "PlatformSyncResult", "struct_deki_editor_1_1_platform_sync_result.html", "struct_deki_editor_1_1_platform_sync_result" ],
       [ "PlatformTemplate", "struct_deki_editor_1_1_platform_template.html", "struct_deki_editor_1_1_platform_template" ],
       [ "PostInstallDef", "struct_deki_editor_1_1_post_install_def.html", "struct_deki_editor_1_1_post_install_def" ],
+      [ "ProfilerSource", "class_deki_editor_1_1_profiler_source.html", "class_deki_editor_1_1_profiler_source" ],
+      [ "ProfilerSpan", "struct_deki_editor_1_1_profiler_span.html", "struct_deki_editor_1_1_profiler_span" ],
       [ "SceneView", "class_deki_editor_1_1_scene_view.html", "class_deki_editor_1_1_scene_view" ],
       [ "SceneViewContext", "struct_deki_editor_1_1_scene_view_context.html", "struct_deki_editor_1_1_scene_view_context" ],
       [ "ShaderCompiler", "class_deki_editor_1_1_shader_compiler.html", "class_deki_editor_1_1_shader_compiler" ],
