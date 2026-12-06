@@ -99,7 +99,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.0</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
    </div>
    <div id="projectbrief">ビジュアルエディターを備えた、2D と 3D のモジュール式 C++ エンジン</div>
   </td>
@@ -290,7 +290,38 @@ Before you start</h1>
 <div class="line">Notes:</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="guide-hardware-checklist-past-releases"></a>
 Past releases</h1>
-<div class="fragment"><div class="line">Release:     0.30.0  (T-Deck Plus)</div>
+<div class="fragment"><div class="line">Release:     0.50.1 candidate  (T-Deck Plus)</div>
+<div class="line">Date:        2026-12-06</div>
+<div class="line">Scene        fps   updateMs  renderMs  presentMs  freeInternal  freeExternal</div>
+<div class="line">meadow       60.2  0.86      6.40      8.16       38694         7219380</div>
+<div class="line">effects      60.2  0.85      8.37      6.32       59547         7262236</div>
+<div class="line">widgets      60.8  1.90      1.90      0.00       8855          7236684</div>
+<div class="line">menu         60.8  1.00      1.00      0.00       49395         7592496</div>
+<div class="line">Notes: deki-demo at 0.50.0 updated with the 0.50.1 editor, so it has</div>
+<div class="line">deki-audio (and deki-i2s), which 0.50.0&#39;s update left out. Built and flashed</div>
+<div class="line">from the editor; scenes opened over USB with DEKI:SCENE, stats averaged over</div>
+<div class="line">four reads. The released 0.50.0 demo (no deki-audio) measures the same within</div>
+<div class="line">0.4 KB of internal RAM. Against 0.30.0 (no 0.40 numbers were recorded):</div>
+<div class="line">times within 1 ms; internal RAM up on every scene. Widgets shows 8855 above</div>
+<div class="line">because the script opened it within a second of boot (opening the USB port</div>
+<div class="line">resets the board): its objects took internal RAM before the first frame</div>
+<div class="line">made the display&#39;s 15 KB of DMA bands, which then left 1.1 KB. Opened from</div>
+<div class="line">the menu it keeps 24111 (16 KB of DMA-capable RAM plus 7.7 KB of RTC RAM).</div>
+<div class="line">A game whose first scene is that full hit the same; fixed for 0.50.1</div>
+<div class="line">(deki-display makes its bands before a scene loads, with deki-rendering</div>
+<div class="line">saying frames are whole): opened 0.5 s after boot widgets now keeps 24175,</div>
+<div class="line">updateMs 2.71 as its last objects live in PSRAM, other scenes unchanged</div>
+<div class="line">within 0.8 KB and their times within 0.05 ms. Meadow has 9% less</div>
+<div class="line">external free (the 5% rule fails there): the tiled map&#39;s scrolling copy</div>
+<div class="line">(574 KB, 0.40) and deki-display&#39;s two frames for sending from the other core</div>
+<div class="line">(300 KB, 0.50). Both were already in 0.50.0. Menu and meadow</div>
+<div class="line">switched ten times: free memory unchanged. Screenshots of every scene draw</div>
+<div class="line">correctly; the LoRa status box is two and a half lines tall for three lines</div>
+<div class="line">of text, top and bottom cut (the demo&#39;s layout, since October). GPS sees 19</div>
+<div class="line">satellites indoors without stalling the frame. By hand: touch, keyboard and</div>
+<div class="line">trackball pass. LoRa (no second device), SD-card assets and the speaker (no</div>
+<div class="line">scene plays a sound) not checked.</div>
+</div><!-- fragment --><div class="fragment"><div class="line">Release:     0.30.0  (T-Deck Plus)</div>
 <div class="line">Date:        2026-11-07</div>
 <div class="line">Scene        fps   updateMs  renderMs  presentMs  freeInternal  freeExternal</div>
 <div class="line">meadow       60.2  1.00      5.67      8.91       18415         7952300</div>
