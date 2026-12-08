@@ -123,17 +123,17 @@ var NAVTREEINDEX =
 "class_deki_editor_1_1_editor_window.html#a103ea348bc83b2922495196612bd6d88",
 "class_deki_editor_1_1_i_target_builder.html#aa289223a38312dfe32840fe37cdb9382",
 "class_deki_editor_1_1_toolchain_component_manager.html#af2f1c81d9b028cf870d0a831b0739167",
-"guide-platforms.html#guide-platforms-files-the-game-writes",
-"namespace_deki.html#af0f5e2fdb1bd009edf4a00679b7a4f91",
-"namespace_deki_editor.html#a79876406984e4587dfe00432b559d4e5",
-"namespace_deki_editor_1_1_motion.html#ade880485d6c4e57817b113dfb6074223",
-"struct_deki_1_1_component_type_info.html#ad5185bb00c4eedfee70cc1ab1677ee4b",
-"struct_deki_1_1_project_settings_1_1_file_header.html#a74d50f7762080433bcf4d5cd4ba5010d",
-"struct_deki_1_1_vector3.html#a7aaaba68bfc94021da252bedfcf2f032",
-"struct_deki_editor_1_1_c_make_gen_1_1_executable_library.html#afa8df62034d72cd1a4506412b0150da6",
-"struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html#a091154f6a45fb56e1c028fc512412d46",
-"struct_deki_editor_1_1_node_canvas_node.html#a318edccb2b6fed769f9a71d0964e7a7d",
-"struct_deki_editor_1_1_sprite_settings.html#a2d985c5d66119f3dceec9e348246efa0"
+"guide-platforms.html#guide-platforms-a-devices-own-settings",
+"namespace_deki.html#adf997e436efe620d60266910d8f63061a955fe32e696996cd45966e01eb582251",
+"namespace_deki_editor.html#a7470486bbd42ff6bc0824c40a216e9d6",
+"namespace_deki_editor_1_1_motion.html#aa987505861a186adb4e70d3714160dae",
+"struct_deki_1_1_component_type_info.html#aa708b6c168860316cf58d030de179a04",
+"struct_deki_1_1_project_settings_1_1_file_header.html#a01286b4c04f29d33a0bef722aacd7f43",
+"struct_deki_1_1_vector3.html#a71cb1b01810166d3119f3e2d838f9309",
+"struct_deki_editor_1_1_c_make_gen_1_1_executable_library.html#a910a2fcea8e9830548361e9aebf38ad2",
+"struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html#a039717bc13bffc60deb9b03686ae1cdd",
+"struct_deki_editor_1_1_node_canvas_node.html",
+"struct_deki_editor_1_1_sprite_settings.html#a009a09869480ec7f2d5d2d3032a35713"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

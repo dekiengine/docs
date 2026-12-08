@@ -13,6 +13,5 @@ var searchData=
   ['plus_10',['LilyGO T-Deck Plus',['../guide-device-lilygo-t-deck-plus.html',1,'section-devices']]],
   ['practice_11',['What changes in practice',['../guide-coming-from-lvgl.html#guide-coming-from-lvgl-what-changes-in-practice',1,'']]],
   ['printing_20to_20the_20console_12',['Printing to the Console',['../guide-components.html#guide-components-printing-to-the-console',1,'']]],
-  ['promise_20to_20current_20users_13',['The promise to current users',['../guide-releasing.html#guide-releasing-the-promise-to-current-users',1,'']]],
-  ['putting_20a_20game_20on_20it_14',['Putting a game on it',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-putting-a-game-on-it',1,'Putting a game on it'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-putting-a-game-on-it',1,'Putting a game on it']]]
+  ['promise_20to_20current_20users_13',['The promise to current users',['../guide-releasing.html#guide-releasing-the-promise-to-current-users',1,'']]]
 ];

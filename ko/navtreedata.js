@@ -52,7 +52,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "engine-core.html",
-"guide-sprite-system.html#guide-sprite-system-guid-generation"
+"guide-sprite-system.html#guide-sprite-system-frame-resolution-flow"
 ];
 
 const SYNCONMSG = '패널 동기화를 비활성화하기 위해 클릭하십시오';

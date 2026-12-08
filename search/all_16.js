@@ -7,7 +7,7 @@ var searchData=
   ['namehash_4',['nameHash',['../struct_deki_1_1_field_ref.html#a90b68d79b9408003cac3296e2b4795a2',1,'Deki::FieldRef']]],
   ['names_5',['names',['../guide-localization.html#guide-localization-a-packages-own-names',1,'A package&apos;s own names'],['../guide-coming-from-lvgl.html#guide-coming-from-lvgl-the-same-ideas-other-names',1,'The same ideas, other names']]],
   ['nametip_6',['nameTip',['../struct_deki_editor_1_1_target_card_info.html#ab3d10c74ecbfc5d0eb54419ac95bf089',1,'DekiEditor::TargetCardInfo']]],
-  ['need_7',['need',['../guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-what-you-need',1,'What you need'],['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-what-you-need',1,'What you need'],['../guide-your-own-device.html#guide-your-own-device-what-you-need',1,'What you need']]],
+  ['need_7',['What you need',['../guide-your-own-device.html#guide-your-own-device-what-you-need',1,'']]],
   ['need_20other_20packages_8',['Features that need other packages',['../guide-platforms.html#guide-platforms-features-that-need-other-packages',1,'']]],
   ['needsassetloading_9',['NeedsAssetLoading',['../class_deki_1_1_component.html#abb3d1ec13d98de64016dc2198c094f37',1,'Deki::Component']]],
   ['needsreimport_10',['NeedsReimport',['../class_deki_editor_1_1_i_asset_importer.html#a8decdb202c99a29fdcec6c06e92bfaeb',1,'DekiEditor::IAssetImporter']]],

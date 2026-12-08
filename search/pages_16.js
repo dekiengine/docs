@@ -4,7 +4,7 @@ var searchData=
   ['name_20is_20the_20capability_20name_1',['The region name is the capability name',['../guide-memory.html#guide-memory-the-region-name-is-the-capability-name',1,'']]],
   ['name_20so_20packages_20can_20add_20their_20own_2',['A region is a name, so packages can add their own',['../guide-memory.html#guide-memory-a-region-is-a-name-so-packages-can-add-their-own',1,'']]],
   ['names_3',['names',['../guide-localization.html#guide-localization-a-packages-own-names',1,'A package&apos;s own names'],['../guide-coming-from-lvgl.html#guide-coming-from-lvgl-the-same-ideas-other-names',1,'The same ideas, other names']]],
-  ['need_4',['need',['../guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-what-you-need',1,'What you need'],['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-what-you-need',1,'What you need'],['../guide-your-own-device.html#guide-your-own-device-what-you-need',1,'What you need']]],
+  ['need_4',['What you need',['../guide-your-own-device.html#guide-your-own-device-what-you-need',1,'']]],
   ['need_20other_20packages_5',['Features that need other packages',['../guide-platforms.html#guide-platforms-features-that-need-other-packages',1,'']]],
   ['networks_20and_20radio_6',['Networks and radio',['../section-packages.html#autotoc_md5',1,'']]],
   ['never_20change_20these_7',['Seed Formats (NEVER CHANGE THESE)',['../guide-asset-system.html#guide-asset-system-seed-formats-never-change-these',1,'']]],

@@ -438,6 +438,7 @@ var namespace_deki_editor =
     [ "SectionAlignedCursorX", "namespace_deki_editor.html#af432290d675a398dcd855d97a6c4eee9", null ],
     [ "SelectBuilder", "namespace_deki_editor.html#a8401dfa502ae14dd9a98c45f66392b1d", null ],
     [ "SerialExchange", "namespace_deki_editor.html#a407bc26bf1b88adb6a167d291827e161", null ],
+    [ "SerialExchange", "namespace_deki_editor.html#afa99e4af70fd4457587014eb272d57b5", null ],
     [ "SetBuildActivitySink", "namespace_deki_editor.html#ad630f65c2850ff715ff3e97df6f20694", null ],
     [ "SetProfilerSourcesRecording", "namespace_deki_editor.html#ada116cde47c46df77b8e0328d2e5ec9c", null ],
     [ "SetTextureFilteringCapabilities", "namespace_deki_editor.html#ae6df0b78bc00577d2e8b4611bd87edaf", null ],

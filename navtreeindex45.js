@@ -1,5 +1,9 @@
 var NAVTREEINDEX45 =
 {
+"struct_deki_editor_1_1_c_make_gen_1_1_executable_library.html#a910a2fcea8e9830548361e9aebf38ad2":[8,0,1,0,1,2],
+"struct_deki_editor_1_1_c_make_gen_1_1_executable_library.html#ac291ed7ddaab9131861cc9230164a30c":[7,0,2,0,1,0],
+"struct_deki_editor_1_1_c_make_gen_1_1_executable_library.html#ac291ed7ddaab9131861cc9230164a30c":[8,0,1,0,1,0],
+"struct_deki_editor_1_1_c_make_gen_1_1_executable_library.html#afa8df62034d72cd1a4506412b0150da6":[7,0,2,0,1,3],
 "struct_deki_editor_1_1_c_make_gen_1_1_executable_library.html#afa8df62034d72cd1a4506412b0150da6":[8,0,1,0,1,3],
 "struct_deki_editor_1_1_c_make_gen_1_1_feature_entry.html":[7,0,2,0,2],
 "struct_deki_editor_1_1_c_make_gen_1_1_feature_entry.html":[8,0,1,0,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX45 =
 "struct_deki_editor_1_1_editor_u_i_1_1_vec_callbacks.html#ad879e0eff23499757282e75a4d61762f":[8,0,1,49,5,4],
 "struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html":[7,0,2,55,6],
 "struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html":[8,0,1,49,6],
-"struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html#a039717bc13bffc60deb9b03686ae1cdd":[7,0,2,55,6,2],
-"struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html#a039717bc13bffc60deb9b03686ae1cdd":[8,0,1,49,6,2],
-"struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html#a04d2ebbe815469ff2936396f0a0f2873":[7,0,2,55,6,19],
-"struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html#a04d2ebbe815469ff2936396f0a0f2873":[8,0,1,49,6,19],
-"struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html#a091154f6a45fb56e1c028fc512412d46":[7,0,2,55,6,22]
+"struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html#a039717bc13bffc60deb9b03686ae1cdd":[7,0,2,55,6,2]
 };

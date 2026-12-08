@@ -62,7 +62,7 @@ window.addEventListener('load', function () {
 <body>
 <div class="deki-bar">
   <a class="deki-brand" href="https://dekiengine.com/" aria-label="Deki">
-    <!-- The Deki icon and wordmark, as on the site (hugo-dekiengine/layouts/partials/deki-logo.html),
+    <!-- The Deki icon and wordmark, as on the site (deki-web/layouts/partials/deki-logo.html),
          from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
          every link here loads a whole page. -->
     <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
@@ -828,6 +828,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a8401dfa502ae14dd9a98c45f66392b1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The builder claiming <span class="tt">framework</span>, or nullptr.  <br /></td></tr>
 <tr class="memitem:a407bc26bf1b88adb6a167d291827e161" id="r_a407bc26bf1b88adb6a167d291827e161"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a407bc26bf1b88adb6a167d291827e161">SerialExchange</a> (const std::string &amp;port, const std::string &amp;request, const std::function&lt; bool(const std::string &amp;)&gt; &amp;isDone, int timeoutMs, std::string &amp;received, std::string &amp;error)</td></tr>
 <tr class="memdesc:a407bc26bf1b88adb6a167d291827e161"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens <span class="tt">port</span>, sends <span class="tt">request</span> and collects what comes back until <span class="tt">isDone(received)</span> or <span class="tt">timeoutMs</span> passes.  <br /></td></tr>
+<tr class="memitem:afa99e4af70fd4457587014eb272d57b5" id="r_afa99e4af70fd4457587014eb272d57b5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afa99e4af70fd4457587014eb272d57b5">SerialExchange</a> (const std::string &amp;port, const std::string &amp;request, const std::function&lt; bool(const std::string &amp;)&gt; &amp;isDone, int timeoutMs, std::string &amp;received, std::string &amp;error, const std::function&lt; unsigned(const std::string &amp;)&gt; &amp;rateFor)</td></tr>
+<tr class="memdesc:afa99e4af70fd4457587014eb272d57b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">SerialExchange for an answer that changes the port's speed partway, as a board does to send megabytes over a UART: after each read <span class="tt">rateFor</span> is given what came so far, and a rate above 0 moves this end to it there and then, with nothing read lost.  <br /></td></tr>
 <tr class="memitem:ad630f65c2850ff715ff3e97df6f20694" id="r_ad630f65c2850ff715ff3e97df6f20694"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad630f65c2850ff715ff3e97df6f20694">SetBuildActivitySink</a> (<a class="el" href="class_deki_editor_1_1_i_build_activity_sink.html">IBuildActivitySink</a> *sink)</td></tr>
 <tr class="memdesc:ad630f65c2850ff715ff3e97df6f20694"><td class="mdescLeft">&#160;</td><td class="mdescRight">Installs the sink, or nullptr to report nowhere.  <br /></td></tr>
 <tr class="memitem:ada116cde47c46df77b8e0328d2e5ec9c" id="r_ada116cde47c46df77b8e0328d2e5ec9c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ada116cde47c46df77b8e0328d2e5ec9c">SetProfilerSourcesRecording</a> (bool recording)</td></tr>
@@ -5556,7 +5558,7 @@ children" are different questions here, and pairing on the wrong one is an easy 
 </div>
 </div>
 <a id="a407bc26bf1b88adb6a167d291827e161" name="a407bc26bf1b88adb6a167d291827e161"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a407bc26bf1b88adb6a167d291827e161">&#9670;&#160;</a></span>SerialExchange()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a407bc26bf1b88adb6a167d291827e161">&#9670;&#160;</a></span>SerialExchange() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -5596,6 +5598,55 @@ children" are different questions here, and pairing on the wrong one is an easy 
 
 <p>Opens <span class="tt">port</span>, sends <span class="tt">request</span> and collects what comes back until <span class="tt">isDone(received)</span> or <span class="tt">timeoutMs</span> passes. </p>
 <p>The port is opened without raising DTR or RTS, which would reset an ESP32. False only when the port could not be opened or written; what arrived is in <span class="tt">received</span> either way. Blocks: call it off the main thread. </p>
+
+</div>
+</div>
+<a id="afa99e4af70fd4457587014eb272d57b5" name="afa99e4af70fd4457587014eb272d57b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa99e4af70fd4457587014eb272d57b5">&#9670;&#160;</a></span>SerialExchange() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DekiEditor::SerialExchange </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>port</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>request</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; bool(const std::string &amp;)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>isDone</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>timeoutMs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>received</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>error</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; unsigned(const std::string &amp;)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>rateFor</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>SerialExchange for an answer that changes the port's speed partway, as a board does to send megabytes over a UART: after each read <span class="tt">rateFor</span> is given what came so far, and a rate above 0 moves this end to it there and then, with nothing read lost. </p>
+<p>0 leaves it. The port starts at 115200. </p>
 
 </div>
 </div>

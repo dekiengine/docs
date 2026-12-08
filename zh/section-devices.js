@@ -3,61 +3,64 @@ var section_devices =
     [ "Anbernic RG40XX H", "guide-device-anbernic-rg40xx-h.html", [
       [ "规格", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-规格", null ],
       [ "使用这块设备", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-使用这块设备", null ],
-      [ "What is set up for you", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-what-is-set-up-for-you", null ],
-      [ "Putting a game on it", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-putting-a-game-on-it", null ],
-      [ "Buttons", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-buttons", null ],
-      [ "Good to know", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-good-to-know", null ]
+      [ "Status", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-status", null ],
+      [ "First build", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-first-build", null ],
+      [ "Install", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-install", null ],
+      [ "Controls", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-controls", null ],
+      [ "Tips", "guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-tips", null ]
     ] ],
     [ "ClockworkPi PicoCalc (Pico)", "guide-device-picocalc-pico.html", [
       [ "规格", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-规格", null ],
       [ "使用这块设备", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-使用这块设备", null ],
-      [ "What you need", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-what-you-need", null ],
-      [ "The first time", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-the-first-time", null ],
-      [ "What is set up for you", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-what-is-set-up-for-you", null ],
-      [ "Keys", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-keys", null ],
+      [ "Status", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-status", null ],
+      [ "First build", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-first-build", null ],
+      [ "Install", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-install", null ],
+      [ "Controls", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-controls", null ],
       [ "Backlights and battery", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-backlights-and-battery", null ],
-      [ "Good to know", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-good-to-know", null ],
+      [ "Tips", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-tips", null ],
       [ "From ClockworkPi", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-from-clockworkpi", null ],
       [ "Pins", "guide-device-picocalc-pico.html#guide-device-picocalc-pico-pins", null ]
     ] ],
     [ "Elecrow CrowPanel Advanced 9\" (ESP32-P4)", "guide-device-elecrow-crowpanel-advanced-9-p4.html", [
       [ "规格", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-规格", null ],
       [ "使用这块设备", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-使用这块设备", null ],
-      [ "What you need", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-what-you-need", null ],
-      [ "The first time", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-the-first-time", null ],
-      [ "What is set up for you", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-what-is-set-up-for-you", null ],
-      [ "Good to know", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-good-to-know", null ],
+      [ "Status", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-status", null ],
+      [ "First build", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-first-build", null ],
+      [ "Tips", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-tips", null ],
       [ "From Elecrow", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-from-elecrow", null ],
       [ "Pins", "guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-pins", null ]
     ] ],
     [ "LilyGO T-Deck", "guide-device-lilygo-t-deck.html", [
       [ "规格", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-规格", null ],
       [ "使用这块设备", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-使用这块设备", null ],
-      [ "What is set up for you", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-what-is-set-up-for-you", null ],
-      [ "Good to know", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-good-to-know", null ],
+      [ "Status", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-status", null ],
+      [ "Controls", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-controls", null ],
+      [ "Tips", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-tips", null ],
       [ "Pins", "guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-pins", null ]
     ] ],
     [ "LilyGO T-Deck Plus", "guide-device-lilygo-t-deck-plus.html", [
       [ "规格", "guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-规格", null ],
       [ "使用这块设备", "guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-使用这块设备", null ],
-      [ "What is set up for you", "guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-what-is-set-up-for-you", null ],
-      [ "Good to know", "guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-good-to-know", null ],
+      [ "Status", "guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-status", null ],
+      [ "Controls", "guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-controls", null ],
+      [ "Tips", "guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-tips", null ],
       [ "Pins", "guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-pins", null ]
     ] ],
     [ "LilyGO T-Display S3 AMOLED", "guide-device-lilygo-t-display-s3-amoled.html", [
       [ "规格", "guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-规格", null ],
       [ "使用这块设备", "guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-使用这块设备", null ],
-      [ "What is set up for you", "guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-what-is-set-up-for-you", null ],
-      [ "Good to know", "guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-good-to-know", null ],
+      [ "Status", "guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-status", null ],
+      [ "Tips", "guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-tips", null ],
       [ "Pins", "guide-device-lilygo-t-display-s3-amoled.html#guide-device-lilygo-t-display-s3-amoled-pins", null ]
     ] ],
     [ "Miyoo Mini", "guide-device-miyoo-mini.html", [
       [ "规格", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-规格", null ],
       [ "使用这块设备", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-使用这块设备", null ],
-      [ "What is set up for you", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-what-is-set-up-for-you", null ],
-      [ "Putting a game on it", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-putting-a-game-on-it", null ],
-      [ "Buttons", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-buttons", null ],
-      [ "Good to know", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-good-to-know", null ]
+      [ "Status", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-status", null ],
+      [ "First build", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-first-build", null ],
+      [ "Install", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-install", null ],
+      [ "Controls", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-controls", null ],
+      [ "Tips", "guide-device-miyoo-mini.html#guide-device-miyoo-mini-tips", null ]
     ] ],
     [ "Use your own device", "guide-your-own-device.html", [
       [ "What you need", "guide-your-own-device.html#guide-your-own-device-what-you-need", null ],

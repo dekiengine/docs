@@ -1,5 +1,8 @@
 var NAVTREEINDEX38 =
 {
+"guide-platforms.html#guide-platforms-a-devices-own-settings":[2,8,7],
+"guide-platforms.html#guide-platforms-adopting-the-project-gets-a-copy":[2,8,5],
+"guide-platforms.html#guide-platforms-features-that-need-other-packages":[2,8,4,0],
 "guide-platforms.html#guide-platforms-files-the-game-writes":[2,8,1,0],
 "guide-platforms.html#guide-platforms-from-the-command-line":[2,8,8],
 "guide-platforms.html#guide-platforms-in-the-code":[2,8,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX38 =
 "namespace_deki.html#adf997e436efe620d60266910d8f63061":[7,0,0,82],
 "namespace_deki.html#adf997e436efe620d60266910d8f63061a30ff380a3be74628024063a99fba10f0":[7,0,0,82,1],
 "namespace_deki.html#adf997e436efe620d60266910d8f63061a3b73e4d15701467ed72f157ffaff680a":[7,0,0,82,0],
-"namespace_deki.html#adf997e436efe620d60266910d8f63061a689ff49e67fec7456408b89a7eb71def":[7,0,0,82,3],
-"namespace_deki.html#adf997e436efe620d60266910d8f63061a955fe32e696996cd45966e01eb582251":[7,0,0,82,2],
-"namespace_deki.html#adfed7ba4e49294c4ae09279eeec541c7":[7,0,0,113],
-"namespace_deki.html#aeb586fbc686a92a8a66e18b75e20ab13":[7,0,0,154]
+"namespace_deki.html#adf997e436efe620d60266910d8f63061a689ff49e67fec7456408b89a7eb71def":[7,0,0,82,3]
 };

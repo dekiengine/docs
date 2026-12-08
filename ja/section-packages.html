@@ -63,7 +63,7 @@ window.addEventListener('load', function () {
 <body>
 <div class="deki-bar">
   <a class="deki-brand" href="https://dekiengine.com/ja/" aria-label="Deki">
-    <!-- The Deki icon and wordmark, as on the site (hugo-dekiengine/layouts/partials/deki-logo.html),
+    <!-- The Deki icon and wordmark, as on the site (deki-web/layouts/partials/deki-logo.html),
          from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
          every link here loads a whole page. -->
     <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
@@ -206,13 +206,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('section-packag
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-tiledmapeditor-integration/ja/">deki-tiledmapeditor-integration</a>  </td><td class="markdownTableBodyNone">Tiled Map Editor との連携。.tmj ファイルをプロジェクトに置くと、エディターがストリーミング可能なバイナリのタイルマップにベイクします。  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-audio/ja/">deki-audio</a>  </td><td class="markdownTableBodyNone">オーディオ再生用の周辺機器。I²S で接続する MAX98357 D 級アンプ。  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-audio/ja/">deki-audio</a>  </td><td class="markdownTableBodyNone">効果音と音楽。.wav、.ogg、.mp3 を読み込み、いくつも同時に鳴らし、パソコン、携帯機、スピーカー付きのボードで聞けます。  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-sky/ja/">deki-sky</a>  </td><td class="markdownTableBodyNone">Sky and Time of Day: sun, moon, stars, clouds, fog and weather, and a Stylized look  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-sky/ja/">deki-sky</a>  </td><td class="markdownTableBodyNone">空気が日光を散らす仕組みから計算した空と、太陽を動かし、それに合わせてシーンを照らす Time of Day です。太陽、月、星、雲、霧、天気、そして Stylized のルックがあります。  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-terrain/ja/">deki-terrain</a>  </td><td class="markdownTableBodyNone">Ground made in the editor: heightmaps, brushes, a generator, layers of photos and holes into caves, baked so a game only loads it  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-terrain/ja/">deki-terrain</a>  </td><td class="markdownTableBodyNone">エディターで作る地面です。高さはジェネレーターかハイトマップから作り、洞窟へ続く穴を開け、最大 8 つのレイヤーをペイントできます。エディターがベイクするので、ゲームは読み込むだけです。  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-trees/ja/">deki-trees</a>  </td><td class="markdownTableBodyNone">Trees grown from a few numbers, with no model files, drawn by deki-3d  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-trees/ja/">deki-trees</a>  </td><td class="markdownTableBodyNone">シーンの読み込み時にいくつかの数値から育つ木で、モデルファイルは要りません。オーク、アスペン、ヌマミズキ、モミ、または自分で決めた木を育てられます。  </td></tr>
 </table>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md55"></a>
 ゲームロジック</h1>
@@ -240,11 +240,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('section-packag
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-anbernic-boards/ja/">deki-anbernic-boards</a>  </td><td class="markdownTableBodyNone">Anbernic RG40XX H をビルドターゲットとして提供します。ビルドパネルで選ぶと、Build で携帯機の純正ファームウェア用のアプリを作り、Install で SD カードに入れるか Wi-Fi で送ります。アプリは Apps の一覧に表示されます。  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-clockworkpi-boards/ja/">deki-clockworkpi-boards</a>  </td><td class="markdownTableBodyNone">Build targets for ClockworkPi devices: the PicoCalc with a Raspberry Pi Pico  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-clockworkpi-boards/ja/">deki-clockworkpi-boards</a>  </td><td class="markdownTableBodyNone">Raspberry Pi Pico を載せた ClockworkPi PicoCalc をビルドターゲットとして提供します。Build でゲームとそのデータを 1 つの DekiGame.bin にまとめ、SD カードの firmware フォルダーにコピーして、PicoCalc の起動メニューで選びます。  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-esp32-integration/ja/">deki-esp32-integration</a>  </td><td class="markdownTableBodyNone">ESP32 用のプラットフォーム HAL：ESP-IDF の SDMMC による SD カード、FATFS ファイルシステム、シリアルコマンド、メモリとファイルシステムのセットアップ。  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-raspberrypi-integration/ja/">deki-raspberrypi-integration</a>  </td><td class="markdownTableBodyNone">Build targets for Raspberry Pi boards: the Pico SDK for RP2040 and RP2350 (Pico, Pico 2 and boards built on them)  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-raspberrypi-integration/ja/">deki-raspberrypi-integration</a>  </td><td class="markdownTableBodyNone">Raspberry Pi のボードをビルドターゲットとして提供します。RP2040 と RP2350 向けの Pico SDK です。Build でゲームとそのデータを 1 つの .uf2 にまとめ、Flash で USB 経由でボードに書き込みます。  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-desktop-integration/ja/">deki-desktop-integration</a>  </td><td class="markdownTableBodyNone">Desktop と Web のターゲット。ゲームを Windows、Linux、macOS 用のプログラムとして、または Emscripten でブラウザーで遊べる Web ページとしてビルドします。  </td></tr>
 <tr class="markdownTableRowOdd">
@@ -306,13 +306,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('section-packag
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">パッケージ  </th><th class="markdownTableHeadNone">概要  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-grass/ja/">deki-grass</a>  </td><td class="markdownTableBodyNone">Solid mesh grass round the camera on the Terrain, bent by the wind, cheap on a handheld's GPU  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-grass/ja/">deki-grass</a>  </td><td class="markdownTableBodyNone">カメラの周りの Terrain に生える、実体のあるメッシュの草です。風になびき、携帯機の GPU でも軽く描けます。  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-impostors/ja/">deki-impostors</a>  </td><td class="markdownTableBodyNone">Far objects drawn as one lit card baked from their mesh, with an Impostor Baker window  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-impostors/ja/">deki-impostors</a>  </td><td class="markdownTableBodyNone">遠くのオブジェクトを、メッシュからベイクしたライティングされる 1 枚のカードで描きます。Impostor Baker ウィンドウ付きです。  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-mali/ja/">deki-mali</a>  </td><td class="markdownTableBodyNone">Arm Mali GPU tools: what each shader costs on a Mali GPU, from Arm's Mali Offline Compiler, and the GPU's own counters on the board  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-mali/ja/">deki-mali</a>  </td><td class="markdownTableBodyNone">Arm Mali GPU で動くゲームのためのツールです。各シェーダーのコストを Arm の Mali Offline Compiler で、各フレームに GPU がしたことをボード上の GPU 自身のカウンターで示します。  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-placement/ja/">deki-placement</a>  </td><td class="markdownTableBodyNone">Models laid over the Terrain with a brush, drawn in batches with levels of detail, far models and impostors  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-placement/ja/">deki-placement</a>  </td><td class="markdownTableBodyNone">モデルをブラシで Terrain の上に並べます。詳細度（LOD）付きでまとめて描き、遠くのモデルはインポスターにし、足元は地面になじませます。  </td></tr>
 </table>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->

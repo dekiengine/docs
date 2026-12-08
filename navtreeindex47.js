@@ -1,5 +1,9 @@
 var NAVTREEINDEX47 =
 {
+"struct_deki_editor_1_1_node_canvas_node.html":[8,0,1,66],
+"struct_deki_editor_1_1_node_canvas_node.html#a209688216349b08b1ff7b6daa368b1ca":[7,0,2,72,6],
+"struct_deki_editor_1_1_node_canvas_node.html#a209688216349b08b1ff7b6daa368b1ca":[8,0,1,66,6],
+"struct_deki_editor_1_1_node_canvas_node.html#a318edccb2b6fed769f9a71d0964e7a7d":[7,0,2,72,9],
 "struct_deki_editor_1_1_node_canvas_node.html#a318edccb2b6fed769f9a71d0964e7a7d":[8,0,1,66,9],
 "struct_deki_editor_1_1_node_canvas_node.html#a5d1e662cae3147b02a4e90722519908d":[7,0,2,72,3],
 "struct_deki_editor_1_1_node_canvas_node.html#a5d1e662cae3147b02a4e90722519908d":[8,0,1,66,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX47 =
 "struct_deki_editor_1_1_sprite_frame_data.html#aa55e2c7bb104650d63af43eced961993":[8,0,1,83,2],
 "struct_deki_editor_1_1_sprite_settings.html":[7,0,2,90],
 "struct_deki_editor_1_1_sprite_settings.html":[8,0,1,84],
-"struct_deki_editor_1_1_sprite_settings.html#a009a09869480ec7f2d5d2d3032a35713":[7,0,2,90,11],
-"struct_deki_editor_1_1_sprite_settings.html#a009a09869480ec7f2d5d2d3032a35713":[8,0,1,84,11],
-"struct_deki_editor_1_1_sprite_settings.html#a2aea6cce715b6760ba25582547ddf1d3":[7,0,2,90,2],
-"struct_deki_editor_1_1_sprite_settings.html#a2aea6cce715b6760ba25582547ddf1d3":[8,0,1,84,2],
-"struct_deki_editor_1_1_sprite_settings.html#a2d985c5d66119f3dceec9e348246efa0":[7,0,2,90,9]
+"struct_deki_editor_1_1_sprite_settings.html#a009a09869480ec7f2d5d2d3032a35713":[7,0,2,90,11]
 };

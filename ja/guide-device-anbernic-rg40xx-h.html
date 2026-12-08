@@ -63,7 +63,7 @@ window.addEventListener('load', function () {
 <body>
 <div class="deki-bar">
   <a class="deki-brand" href="https://dekiengine.com/ja/" aria-label="Deki">
-    <!-- The Deki icon and wordmark, as on the site (hugo-dekiengine/layouts/partials/deki-logo.html),
+    <!-- The Deki icon and wordmark, as on the site (deki-web/layouts/partials/deki-logo.html),
          from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
          every link here loads a whole page. -->
     <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-device-a
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_build_2docs_2md-ja_2guide-device-anbernic-rg40xx-h"></a></p>
 <p>このガイドはまだ翻訳されていません。</p>
-<p>A handheld console that runs Linux, with a 640 x 480 screen, buttons and two sticks. Your game becomes an app in its Apps list. The RG40XX H was provided by Anbernic.</p>
+<p>A Linux handheld with a 640 x 480 screen, buttons and two sticks. Your game becomes an app in its Apps list. Provided by Anbernic.</p>
 <div class="image">
 <img src="device-anbernic_rg40xx_h.png" alt=""/>
 <div class="caption">
@@ -214,18 +214,24 @@ Anbernic RG40XX H</div></div>
 <li>In the <b>ビルドパネル</b>, choose <b>Anbernic RG40XX H</b>.</li>
 <li><b>ビルドしてインストール</b> を押します。</li>
 </ol>
-<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-what-is-set-up-for-you"></a>
-What is set up for you</h1>
-<p>Display, buttons and both sticks.</p>
-<p>Not set up yet: sound, battery reading, brightness, rumble and HDMI out.</p>
-<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-putting-a-game-on-it"></a>
-Putting a game on it</h1>
-<p>The Build panel lists what a build needs. <b>Install</b> there downloads the compiler; CMake, Ninja and GCC 16 for your computer you install yourself.</p>
-<p><b>On the SD card.</b> Put the handheld's card in a card reader. The list of targets shows the drive, and <b>Install</b> copies the game to <span class="tt">Roms/APPS/</span> on it, with its own picture. Eject the card before taking it out, then find the game in the Apps list.</p>
-<p><b>Over Wi-Fi.</b> With the handheld on the same Wi-Fi, Install can send the game with the card still inside. Turn on the handheld's SSH server and give the platform its address (edit the platform, <b>Install over Wi-Fi</b>); the target list then offers it beside the cards. The editor logs in with your SSH key only. The <a href="https://github.com/dekiengine/deki-anbernic-boards#install-over-wi-fi">package's README</a> has the steps for the key, once.</p>
-<p>Either way every file is checked against the build before it replaces the old game, and an app the editor did not install is left alone. If the game was open, quit it with Menu first.</p>
-<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-buttons"></a>
-Buttons</h1>
+<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-status"></a>
+Status</h1>
+<ul>
+<li><b>Works:</b> display, buttons, both sticks.</li>
+<li><b>Not yet:</b> sound, battery reading, brightness, rumble, HDMI out.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-first-build"></a>
+First build</h1>
+<p>Install CMake, Ninja and GCC 16 yourself. The Build panel's <b>Install</b> gets the compiler.</p>
+<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-install"></a>
+Install</h1>
+<ul>
+<li><b>SD card:</b> put the card in a reader and choose its drive in the targets. The game goes to <span class="tt">Roms/APPS/</span>, with its own picture. Eject the card before taking it out.</li>
+<li><b>Wi-Fi:</b> turn on the handheld's SSH server and give the platform its address under <b>Install over Wi-Fi</b>. It logs in with your SSH key only: <a href="https://github.com/dekiengine/deki-anbernic-boards#install-over-wi-fi">set up the key once</a>.</li>
+</ul>
+<p>If the game is running, quit it with Menu first. Each file is checked against the build before it replaces the old game, and apps the editor did not install are left alone.</p>
+<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-controls"></a>
+Controls</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">On the RG40XX H  </th><th class="markdownTableHeadNone">In your game  </th></tr>
@@ -248,12 +254,12 @@ Buttons</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">Menu  </td><td class="markdownTableBodyNone">Quits to the handheld's menu  </td></tr>
 </table>
-<p>Both sticks are also read as sticks, from -1 to 1 on each axis: <span class="tt">DekiInput::GetStick</span> (see <a href="https://github.com/dekiengine/deki-editor/blob/master/docs/input.md">Input</a>).</p>
-<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-good-to-know"></a>
-Good to know</h1>
+<p>Both sticks are also read as sticks, -1 to 1 on each axis: <span class="tt">DekiInput::GetStick</span> (see <a href="https://github.com/dekiengine/deki-editor/blob/master/docs/input.md">Input</a>).</p>
+<h1 class="doxsection"><a class="anchor" id="guide-device-anbernic-rg40xx-h-tips"></a>
+Tips</h1>
 <ul>
-<li>The game draws at the screen's own 640 x 480 and runs at the panel's 60 frames a second. Pixel art drawn at 2x moves a screen pixel at a time with the camera's <b>Pixel Perfect</b> on.</li>
-<li>The game's log is <span class="tt">dekigame.log</span> in its folder on the card. </li>
+<li>The game draws at 640 x 480 and 60 frames a second. With the camera's <b>Pixel Perfect</b> on, 2x pixel art moves one screen pixel at a time.</li>
+<li>The log is <span class="tt">dekigame.log</span> in the game's folder on the card. </li>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->

@@ -198,6 +198,5 @@ var searchData=
   ['pushitemwidth_195',['PushItemWidth',['../class_deki_editor_1_1_editor_u_i.html#aed21c67afd7c0421eb67c24a23a2afb7',1,'DekiEditor::EditorUI']]],
   ['pushstylecolor_196',['PushStyleColor',['../class_deki_editor_1_1_editor_u_i.html#ac475a29e1319051d54461d898e1c3c50',1,'DekiEditor::EditorUI']]],
   ['pushstylevar_197',['PushStyleVar',['../class_deki_editor_1_1_editor_u_i.html#a69bd3ee285e50ad53022e816b0aa93b0',1,'DekiEditor::EditorUI']]],
-  ['put_20it_20on_20a_20device_198',['Put it on a device',['../guide-getting-started.html#guide-getting-started-put-it-on-a-device',1,'']]],
-  ['putting_20a_20game_20on_20it_199',['Putting a game on it',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-putting-a-game-on-it',1,'Putting a game on it'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-putting-a-game-on-it',1,'Putting a game on it']]]
+  ['put_20it_20on_20a_20device_198',['Put it on a device',['../guide-getting-started.html#guide-getting-started-put-it-on-a-device',1,'']]]
 ];

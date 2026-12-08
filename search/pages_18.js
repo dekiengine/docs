@@ -45,6 +45,5 @@ var searchData=
   ['project_20settings_42',['Project settings',['../settings.html',1,'Project settings'],['../engine-core.html#engine-project-settings',1,'Project settings']]],
   ['promise_20to_20current_20users_43',['The promise to current users',['../guide-releasing.html#guide-releasing-the-promise-to-current-users',1,'']]],
   ['property_44',['Adding a unit to a property',['../guide-units.html#guide-units-adding-a-unit-to-a-property',1,'']]],
-  ['put_20it_20on_20a_20device_45',['Put it on a device',['../guide-getting-started.html#guide-getting-started-put-it-on-a-device',1,'']]],
-  ['putting_20a_20game_20on_20it_46',['Putting a game on it',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-putting-a-game-on-it',1,'Putting a game on it'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-putting-a-game-on-it',1,'Putting a game on it']]]
+  ['put_20it_20on_20a_20device_45',['Put it on a device',['../guide-getting-started.html#guide-getting-started-put-it-on-a-device',1,'']]]
 ];

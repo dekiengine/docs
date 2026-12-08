@@ -21,9 +21,10 @@ var searchData=
   ['components_18',['Other components',['../guide-components.html#guide-components-other-components',1,'']]],
   ['connect_20it_19',['Connect it',['../guide-first-game.html#guide-first-game-connect-it',1,'']]],
   ['console_20',['Printing to the Console',['../guide-components.html#guide-components-printing-to-the-console',1,'']]],
-  ['copy_20the_20closest_20device_21',['Copy the closest device',['../guide-your-own-device.html#guide-your-own-device-copy-the-closest-device',1,'']]],
-  ['credits_22',['Credits',['../guide-first-game.html#guide-first-game-credits',1,'']]],
-  ['crowpanel_20advanced_209_20esp32_20p4_23',['Elecrow CrowPanel Advanced 9&quot; (ESP32-P4)',['../guide-device-elecrow-crowpanel-advanced-9-p4.html',1,'section-devices']]],
-  ['current_20users_24',['The promise to current users',['../guide-releasing.html#guide-releasing-the-promise-to-current-users',1,'']]],
-  ['cut_20a_20sheet_20into_20frames_25',['Cut a sheet into frames',['../guide-sprites.html#guide-sprites-cut-a-sheet-into-frames',1,'']]]
+  ['controls_21',['Controls',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-controls',1,'Controls'],['../guide-device-lilygo-t-deck-plus.html#guide-device-lilygo-t-deck-plus-controls',1,'Controls'],['../guide-device-lilygo-t-deck.html#guide-device-lilygo-t-deck-controls',1,'Controls'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-controls',1,'Controls'],['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-controls',1,'Controls']]],
+  ['copy_20the_20closest_20device_22',['Copy the closest device',['../guide-your-own-device.html#guide-your-own-device-copy-the-closest-device',1,'']]],
+  ['credits_23',['Credits',['../guide-first-game.html#guide-first-game-credits',1,'']]],
+  ['crowpanel_20advanced_209_20esp32_20p4_24',['Elecrow CrowPanel Advanced 9&quot; (ESP32-P4)',['../guide-device-elecrow-crowpanel-advanced-9-p4.html',1,'section-devices']]],
+  ['current_20users_25',['The promise to current users',['../guide-releasing.html#guide-releasing-the-promise-to-current-users',1,'']]],
+  ['cut_20a_20sheet_20into_20frames_26',['Cut a sheet into frames',['../guide-sprites.html#guide-sprites-cut-a-sheet-into-frames',1,'']]]
 ];

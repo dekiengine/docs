@@ -52,7 +52,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "engine-core.html",
-"guide-sprite-system.html#guide-sprite-system-guid-generation"
+"guide-sprite-system.html#guide-sprite-system-frame-resolution-flow"
 ];
 
 const SYNCONMSG = '点击 关闭 面板同步';

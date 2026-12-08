@@ -63,7 +63,7 @@ window.addEventListener('load', function () {
 <body>
 <div class="deki-bar">
   <a class="deki-brand" href="https://dekiengine.com/ko/" aria-label="Deki">
-    <!-- The Deki icon and wordmark, as on the site (hugo-dekiengine/layouts/partials/deki-logo.html),
+    <!-- The Deki icon and wordmark, as on the site (deki-web/layouts/partials/deki-logo.html),
          from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
          every link here loads a whole page. -->
     <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-device-m
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_build_2docs_2md-ko_2guide-device-miyoo-mini"></a></p>
 <p>이 가이드는 아직 번역되지 않았습니다.</p>
-<p>A handheld console that runs Linux. Your game becomes an app in its Apps menu.</p>
+<p>A Linux handheld. Your game becomes an app in its Apps menu.</p>
 <div class="image">
 <img src="device-miyoo_mini.png" alt=""/>
 <div class="caption">
@@ -214,17 +214,21 @@ Miyoo Mini</div></div>
 <li>In the <b>빌드 패널</b>, choose <b>Miyoo Mini</b>.</li>
 <li><b>빌드 후 설치</b> 를 누릅니다.</li>
 </ol>
-<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-what-is-set-up-for-you"></a>
-What is set up for you</h1>
-<p>Display and buttons.</p>
-<p>Not set up yet: sound, battery reading, brightness and rumble.</p>
-<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-putting-a-game-on-it"></a>
-Putting a game on it</h1>
-<p>The Build panel lists what a Miyoo build needs. <b>Install</b> there downloads the compiler; CMake, Ninja and GCC 16 for your computer you install yourself.</p>
-<p>Put the Miyoo's SD card in a card reader. The list of targets shows the drive, and <b>Install</b> copies the game to <span class="tt">App/</span> on it. Eject the card before taking it out, then find the game in the Apps menu.</p>
-<p>It works with the stock firmware's menu and with <a href="https://onionui.github.io">Onion OS</a>. It has been tested on Onion; nobody has run a game on the stock firmware yet.</p>
-<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-buttons"></a>
-Buttons</h1>
+<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-status"></a>
+Status</h1>
+<ul>
+<li><b>Works:</b> display, buttons.</li>
+<li><b>Not yet:</b> sound, battery reading, brightness, rumble.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-first-build"></a>
+First build</h1>
+<p>Install CMake, Ninja and GCC 16 yourself. The Build panel's <b>Install</b> gets the compiler.</p>
+<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-install"></a>
+Install</h1>
+<p>Put the Miyoo's SD card in a reader and choose its drive in the targets. The game goes to <span class="tt">App/</span>. Eject the card before taking it out.</p>
+<p>It works with the stock menu and with <a href="https://onionui.github.io">Onion OS</a>; it has only been tested on Onion.</p>
+<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-controls"></a>
+Controls</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">On the Miyoo  </th><th class="markdownTableHeadNone">In your game  </th></tr>
@@ -247,11 +251,11 @@ Buttons</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">Menu  </td><td class="markdownTableBodyNone">Quits to the Miyoo's menu  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-good-to-know"></a>
-Good to know</h1>
+<h1 class="doxsection"><a class="anchor" id="guide-device-miyoo-mini-tips"></a>
+Tips</h1>
 <ul>
-<li>A game can use about 80 MB. Deki checks a 3D model against that when the game is built, and says which one does not fit.</li>
-<li>The game draws at 320 x 240 and is scaled 2x onto the 640 x 480 panel. </li>
+<li>A game can use about 80 MB. The build checks each 3D model against that and names any that does not fit.</li>
+<li>The game draws at 320 x 240, scaled 2x onto the 640 x 480 panel. </li>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->

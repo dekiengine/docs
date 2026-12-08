@@ -1,5 +1,9 @@
 var NAVTREEINDEX48 =
 {
+"struct_deki_editor_1_1_sprite_settings.html#a009a09869480ec7f2d5d2d3032a35713":[8,0,1,84,11],
+"struct_deki_editor_1_1_sprite_settings.html#a2aea6cce715b6760ba25582547ddf1d3":[7,0,2,90,2],
+"struct_deki_editor_1_1_sprite_settings.html#a2aea6cce715b6760ba25582547ddf1d3":[8,0,1,84,2],
+"struct_deki_editor_1_1_sprite_settings.html#a2d985c5d66119f3dceec9e348246efa0":[7,0,2,90,9],
 "struct_deki_editor_1_1_sprite_settings.html#a2d985c5d66119f3dceec9e348246efa0":[8,0,1,84,9],
 "struct_deki_editor_1_1_sprite_settings.html#a44538a9affead453b61e9028caf92364":[7,0,2,90,8],
 "struct_deki_editor_1_1_sprite_settings.html#a44538a9affead453b61e9028caf92364":[8,0,1,84,8],
