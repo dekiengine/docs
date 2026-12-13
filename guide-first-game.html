@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -221,10 +221,10 @@ The farm</h1>
 <p><span class="tt">src/Farm.h</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#pragma once</span></div>
 <div class="line"> </div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_engine_8h.html">deki/Engine.h</a>&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_asset_ref_8h.html">deki/assets/AssetRef.h</a>&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_buffer_8h.html">deki/providers/Buffer.h</a>&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_object_ref_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Engine_8h.html">deki/Engine.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="AssetRef_8h.html">deki/assets/AssetRef.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Buffer_8h.html">deki/providers/Buffer.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="ObjectRef_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor">#include &lt;cmath&gt;</span></div>
 <div class="line"> </div>
@@ -233,21 +233,21 @@ The farm</h1>
 <div class="line"><span class="preprocessor">#include &quot;Tilemap.h&quot;</span></div>
 <div class="line"><span class="preprocessor">#include &quot;TextComponent.h&quot;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Grows the turnips, counts the ones sold and says where the farmer can walk.&quot;</span>)</div>
-<div class="line">class Farm : public <a class="code hl_namespace" href="namespace_deki.html">Deki</a>::Component</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Grows the turnips, counts the ones sold and says where the farmer can walk.&quot;</span>)</div>
+<div class="line">class Farm : public <a class="code hl_namespace" href="namespaceDeki.html">Deki</a>::Component</div>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_asset_ref.html">Deki::AssetRef&lt;Deki2D::Sprite&gt;</a> farmSheet;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1AssetRef.html">Deki::AssetRef&lt;Deki2D::Sprite&gt;</a> farmSheet;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_asset_ref.html">Deki::AssetRef&lt;DekiTiledMap::Tilemap&gt;</a> map;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1AssetRef.html">Deki::AssetRef&lt;DekiTiledMap::Tilemap&gt;</a> map;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::TextComponent&gt;</a> scoreText;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::TextComponent&gt;</a> scoreText;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
 <div class="line">    <span class="keywordtype">float</span> secondsPerStage = 2.0f;</div>
 <div class="line"> </div>
 <div class="line">    <span class="keywordtype">void</span> Start() <span class="keyword">override</span>;</div>
@@ -352,27 +352,27 @@ The farm</h1>
 <div class="line">    Deki2D::SpriteBatchComponent* m_Crops = <span class="keyword">nullptr</span>;</div>
 <div class="line">    <span class="keywordtype">int</span> m_Score = 0;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_buffer.html">Deki::Buffer&lt;Thing&gt;</a> m_Things;</div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_buffer.html">Deki::Buffer&lt;float&gt;</a> m_FencePoints;  <span class="comment">// each fence post&#39;s column and row</span></div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Buffer.html">Deki::Buffer&lt;Thing&gt;</a> m_Things;</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Buffer.html">Deki::Buffer&lt;float&gt;</a> m_FencePoints;  <span class="comment">// each fence post&#39;s column and row</span></div>
 <div class="line">    <span class="comment">// For each square of the island: which of the four beside it can be</span></div>
 <div class="line">    <span class="comment">// walked to, and how many squares away the last flood started.</span></div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_buffer.html">Deki::Buffer&lt;uint8_t&gt;</a> m_Ways;</div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_buffer.html">Deki::Buffer&lt;uint16_t&gt;</a> m_Steps;</div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_buffer.html">Deki::Buffer&lt;uint16_t&gt;</a> m_Queue;</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Buffer.html">Deki::Buffer&lt;uint8_t&gt;</a> m_Ways;</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Buffer.html">Deki::Buffer&lt;uint16_t&gt;</a> m_Steps;</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Buffer.html">Deki::Buffer&lt;uint16_t&gt;</a> m_Queue;</div>
 <div class="line">    <span class="keywordtype">float</span> m_GoalX = 0.0f;</div>
 <div class="line">    <span class="keywordtype">float</span> m_GoalY = 0.0f;</div>
 <div class="line">};</div>
-<div class="ttc" id="a_asset_ref_8h_html"><div class="ttname"><a href="_asset_ref_8h.html">AssetRef.h</a></div></div>
-<div class="ttc" id="a_buffer_8h_html"><div class="ttname"><a href="_buffer_8h.html">Buffer.h</a></div></div>
-<div class="ttc" id="a_engine_8h_html"><div class="ttname"><a href="_engine_8h.html">Engine.h</a></div></div>
-<div class="ttc" id="a_object_ref_8h_html"><div class="ttname"><a href="_object_ref_8h.html">ObjectRef.h</a></div></div>
-<div class="ttc" id="a_property_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
-<div class="ttc" id="a_property_8h_html_a43f35439cb2726989f3e76e2c6f10f09"><div class="ttname"><a href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a></div><div class="ttdeci">#define DEKI_DESCRIPTION(text)</div><div class="ttdef"><b>Definition</b> Property.h:600</div></div>
-<div class="ttc" id="a_property_8h_html_a444f6843fb928d729e8a900abd7e187d"><div class="ttname"><a href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a></div><div class="ttdeci">#define DEKI_CATEGORY(text)</div><div class="ttdef"><b>Definition</b> Property.h:599</div></div>
-<div class="ttc" id="aclass_deki_1_1_buffer_html"><div class="ttname"><a href="class_deki_1_1_buffer.html">Deki::Buffer</a></div><div class="ttdoc">Owning array of T, freed when it goes out of scope.</div><div class="ttdef"><b>Definition</b> Buffer.h:46</div></div>
-<div class="ttc" id="anamespace_deki_html"><div class="ttname"><a href="namespace_deki.html">Deki</a></div><div class="ttdef"><b>Definition</b> AssetLookupTable.h:17</div></div>
-<div class="ttc" id="astruct_deki_1_1_asset_ref_html"><div class="ttname"><a href="struct_deki_1_1_asset_ref.html">Deki::AssetRef</a></div><div class="ttdoc">Typed asset reference: use it like a T*.</div><div class="ttdef"><b>Definition</b> AssetRef.h:40</div></div>
-<div class="ttc" id="astruct_deki_1_1_object_ref_html"><div class="ttname"><a href="struct_deki_1_1_object_ref.html">Deki::ObjectRef</a></div><div class="ttdoc">An object reference the user assigns in the editor.</div><div class="ttdef"><b>Definition</b> ObjectRef.h:49</div></div>
+<div class="ttc" id="aAssetRef_8h_html"><div class="ttname"><a href="AssetRef_8h.html">AssetRef.h</a></div></div>
+<div class="ttc" id="aBuffer_8h_html"><div class="ttname"><a href="Buffer_8h.html">Buffer.h</a></div></div>
+<div class="ttc" id="aEngine_8h_html"><div class="ttname"><a href="Engine_8h.html">Engine.h</a></div></div>
+<div class="ttc" id="aObjectRef_8h_html"><div class="ttname"><a href="ObjectRef_8h.html">ObjectRef.h</a></div></div>
+<div class="ttc" id="aProperty_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
+<div class="ttc" id="aProperty_8h_html_a43f35439cb2726989f3e76e2c6f10f09"><div class="ttname"><a href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a></div><div class="ttdeci">#define DEKI_DESCRIPTION(text)</div><div class="ttdef"><b>Definition</b> Property.h:600</div></div>
+<div class="ttc" id="aProperty_8h_html_a444f6843fb928d729e8a900abd7e187d"><div class="ttname"><a href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a></div><div class="ttdeci">#define DEKI_CATEGORY(text)</div><div class="ttdef"><b>Definition</b> Property.h:599</div></div>
+<div class="ttc" id="aclassDeki_1_1Buffer_html"><div class="ttname"><a href="classDeki_1_1Buffer.html">Deki::Buffer</a></div><div class="ttdoc">Owning array of T, freed when it goes out of scope.</div><div class="ttdef"><b>Definition</b> Buffer.h:46</div></div>
+<div class="ttc" id="anamespaceDeki_html"><div class="ttname"><a href="namespaceDeki.html">Deki</a></div><div class="ttdef"><b>Definition</b> AssetLookupTable.h:17</div></div>
+<div class="ttc" id="astructDeki_1_1AssetRef_html"><div class="ttname"><a href="structDeki_1_1AssetRef.html">Deki::AssetRef</a></div><div class="ttdoc">Typed asset reference: use it like a T*.</div><div class="ttdef"><b>Definition</b> AssetRef.h:40</div></div>
+<div class="ttc" id="astructDeki_1_1ObjectRef_html"><div class="ttname"><a href="structDeki_1_1ObjectRef.html">Deki::ObjectRef</a></div><div class="ttdoc">An object reference the user assigns in the editor.</div><div class="ttdef"><b>Definition</b> ObjectRef.h:49</div></div>
 </div><!-- fragment --><p><span class="tt">src/Farm.cpp</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;Farm.h&quot;</span></div>
 <div class="line"> </div>
@@ -561,8 +561,8 @@ The farm</h1>
 <div class="line">    {</div>
 <div class="line">        count += <span class="keywordtype">object</span>.gid == 0 ? 1 : 0;</div>
 <div class="line">    }</div>
-<div class="line">    <span class="keywordflow">if</span> (!m_Things.Allocate(count, <a class="code hl_variable" href="class_deki_1_1_memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>) ||</div>
-<div class="line">        !m_FencePoints.Allocate(points.size(), <a class="code hl_variable" href="class_deki_1_1_memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>))</div>
+<div class="line">    <span class="keywordflow">if</span> (!m_Things.Allocate(count, <a class="code hl_variable" href="classDeki_1_1Memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>) ||</div>
+<div class="line">        !m_FencePoints.Allocate(points.size(), <a class="code hl_variable" href="classDeki_1_1Memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>))</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span>;</div>
 <div class="line">    }</div>
@@ -606,8 +606,8 @@ The farm</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> Farm::FindWays()</div>
 <div class="line">{</div>
-<div class="line">    <span class="keywordflow">if</span> (!m_Ways.Allocate(kSquares, <a class="code hl_variable" href="class_deki_1_1_memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>) || !m_Steps.Allocate(kSquares, <a class="code hl_variable" href="class_deki_1_1_memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>) ||</div>
-<div class="line">        !m_Queue.Allocate(kSquares, <a class="code hl_variable" href="class_deki_1_1_memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>))</div>
+<div class="line">    <span class="keywordflow">if</span> (!m_Ways.Allocate(kSquares, <a class="code hl_variable" href="classDeki_1_1Memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>) || !m_Steps.Allocate(kSquares, <a class="code hl_variable" href="classDeki_1_1Memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>) ||</div>
+<div class="line">        !m_Queue.Allocate(kSquares, <a class="code hl_variable" href="classDeki_1_1Memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a>))</div>
 <div class="line">    {</div>
 <div class="line">        m_Ways.Reset();</div>
 <div class="line">        <span class="keywordflow">return</span>;</div>
@@ -648,11 +648,11 @@ The farm</h1>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// Every patch&#39;s soil in one batch, and every turnip in another, each</span></div>
 <div class="line">    <span class="comment">// piece sorted on its own, at world (0, 0).</span></div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_object.html">Deki::Object</a>* beds = GetOwner()-&gt;<a class="code hl_function" href="class_deki_1_1_object.html#a030c34651315c950b6c731909db481a3">GetOwnerScene</a>()-&gt;<a class="code hl_function" href="class_deki_1_1_scene.html#a99125f1d00a0dd04978fa9af5156e6dd">CreateDekiObject</a>(<span class="stringliteral">&quot;Beds&quot;</span>);</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Object.html">Deki::Object</a>* beds = GetOwner()-&gt;<a class="code hl_function" href="classDeki_1_1Object.html#a030c34651315c950b6c731909db481a3">GetOwnerScene</a>()-&gt;<a class="code hl_function" href="classDeki_1_1Scene.html#a99125f1d00a0dd04978fa9af5156e6dd">CreateDekiObject</a>(<span class="stringliteral">&quot;Beds&quot;</span>);</div>
 <div class="line">    beds-&gt;SetWorldPosition(0.0f, 0.0f);</div>
-<div class="line">    m_Soil = beds-&gt;<a class="code hl_function" href="class_deki_1_1_object.html#af5fc9dcf728c8990c6ee91d535c56f45">AddComponent</a>&lt;Deki2D::SpriteBatchComponent&gt;();</div>
+<div class="line">    m_Soil = beds-&gt;<a class="code hl_function" href="classDeki_1_1Object.html#af5fc9dcf728c8990c6ee91d535c56f45">AddComponent</a>&lt;Deki2D::SpriteBatchComponent&gt;();</div>
 <div class="line">    m_Soil-&gt;sprite = farm;</div>
-<div class="line">    m_Crops = beds-&gt;<a class="code hl_function" href="class_deki_1_1_object.html#a030c34651315c950b6c731909db481a3">GetOwnerScene</a>()-&gt;<a class="code hl_function" href="class_deki_1_1_scene.html#a99125f1d00a0dd04978fa9af5156e6dd">CreateDekiObject</a>(<span class="stringliteral">&quot;Crops&quot;</span>)-&gt;<a class="code hl_function" href="class_deki_1_1_object.html#af5fc9dcf728c8990c6ee91d535c56f45">AddComponent</a>&lt;Deki2D::SpriteBatchComponent&gt;();</div>
+<div class="line">    m_Crops = beds-&gt;<a class="code hl_function" href="classDeki_1_1Object.html#a030c34651315c950b6c731909db481a3">GetOwnerScene</a>()-&gt;<a class="code hl_function" href="classDeki_1_1Scene.html#a99125f1d00a0dd04978fa9af5156e6dd">CreateDekiObject</a>(<span class="stringliteral">&quot;Crops&quot;</span>)-&gt;<a class="code hl_function" href="classDeki_1_1Object.html#af5fc9dcf728c8990c6ee91d535c56f45">AddComponent</a>&lt;Deki2D::SpriteBatchComponent&gt;();</div>
 <div class="line">    m_Crops-&gt;sprite = farm;</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// Two long beds of soil, with a path to the gate between them.</span></div>
@@ -676,7 +676,7 @@ The farm</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> Farm::Update()</div>
 <div class="line">{</div>
-<div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> seconds = <a class="code hl_function" href="class_deki_1_1_time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a>() * 0.001f;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> seconds = <a class="code hl_function" href="classDeki_1_1Time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a>() * 0.001f;</div>
 <div class="line">    <span class="keywordflow">for</span> (Patch&amp; patch : m_Patches)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">if</span> (patch.stage &lt; 0 || patch.stage == 3)</div>
@@ -1181,12 +1181,12 @@ The farm</h1>
 <div class="line">    std::snprintf(line, <span class="keyword">sizeof</span>(line), <span class="stringliteral">&quot;%d&quot;</span>, m_Score);</div>
 <div class="line">    scoreText.Get()-&gt;SetText(line);</div>
 <div class="line">}</div>
-<div class="ttc" id="aclass_deki_1_1_memory_html_a44e1e0894dcca1ef22f5f59cf04c75ee"><div class="ttname"><a href="class_deki_1_1_memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a></div><div class="ttdeci">static const Region External</div><div class="ttdoc">External RAM (PSRAM) where the board has it: megabytes, but much slower because it is reached over SP...</div><div class="ttdef"><b>Definition</b> Memory.h:220</div></div>
-<div class="ttc" id="aclass_deki_1_1_object_html"><div class="ttname"><a href="class_deki_1_1_object.html">Deki::Object</a></div><div class="ttdoc">A node in the scene: a name, components, children and, in most builds, a transform.</div><div class="ttdef"><b>Definition</b> Object.h:66</div></div>
-<div class="ttc" id="aclass_deki_1_1_object_html_a030c34651315c950b6c731909db481a3"><div class="ttname"><a href="class_deki_1_1_object.html#a030c34651315c950b6c731909db481a3">Deki::Object::GetOwnerScene</a></div><div class="ttdeci">Scene * GetOwnerScene() const</div><div class="ttdef"><b>Definition</b> Object.h:179</div></div>
-<div class="ttc" id="aclass_deki_1_1_object_html_af5fc9dcf728c8990c6ee91d535c56f45"><div class="ttname"><a href="class_deki_1_1_object.html#af5fc9dcf728c8990c6ee91d535c56f45">Deki::Object::AddComponent</a></div><div class="ttdeci">T * AddComponent(Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> Object.h:335</div></div>
-<div class="ttc" id="aclass_deki_1_1_scene_html_a99125f1d00a0dd04978fa9af5156e6dd"><div class="ttname"><a href="class_deki_1_1_scene.html#a99125f1d00a0dd04978fa9af5156e6dd">Deki::Scene::CreateDekiObject</a></div><div class="ttdeci">Object * CreateDekiObject(const std::string &amp;name=&quot;DekiObject&quot;)</div></div>
-<div class="ttc" id="aclass_deki_1_1_time_html_a38abea23eef892af5f8132a6bd624ece"><div class="ttname"><a href="class_deki_1_1_time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a></div><div class="ttdeci">static float GetDeltaTimeF()</div><div class="ttdoc">Duration of the last frame in milliseconds, with sub-millisecond precision.</div></div>
+<div class="ttc" id="aclassDeki_1_1Memory_html_a44e1e0894dcca1ef22f5f59cf04c75ee"><div class="ttname"><a href="classDeki_1_1Memory.html#a44e1e0894dcca1ef22f5f59cf04c75ee">Deki::Memory::External</a></div><div class="ttdeci">static const Region External</div><div class="ttdoc">External RAM (PSRAM) where the board has it: megabytes, but much slower because it is reached over SP...</div><div class="ttdef"><b>Definition</b> Memory.h:220</div></div>
+<div class="ttc" id="aclassDeki_1_1Object_html"><div class="ttname"><a href="classDeki_1_1Object.html">Deki::Object</a></div><div class="ttdoc">A node in the scene: a name, components, children and, in most builds, a transform.</div><div class="ttdef"><b>Definition</b> Object.h:66</div></div>
+<div class="ttc" id="aclassDeki_1_1Object_html_a030c34651315c950b6c731909db481a3"><div class="ttname"><a href="classDeki_1_1Object.html#a030c34651315c950b6c731909db481a3">Deki::Object::GetOwnerScene</a></div><div class="ttdeci">Scene * GetOwnerScene() const</div><div class="ttdef"><b>Definition</b> Object.h:179</div></div>
+<div class="ttc" id="aclassDeki_1_1Object_html_af5fc9dcf728c8990c6ee91d535c56f45"><div class="ttname"><a href="classDeki_1_1Object.html#af5fc9dcf728c8990c6ee91d535c56f45">Deki::Object::AddComponent</a></div><div class="ttdeci">T * AddComponent(Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> Object.h:335</div></div>
+<div class="ttc" id="aclassDeki_1_1Scene_html_a99125f1d00a0dd04978fa9af5156e6dd"><div class="ttname"><a href="classDeki_1_1Scene.html#a99125f1d00a0dd04978fa9af5156e6dd">Deki::Scene::CreateDekiObject</a></div><div class="ttdeci">Object * CreateDekiObject(const std::string &amp;name=&quot;DekiObject&quot;)</div></div>
+<div class="ttc" id="aclassDeki_1_1Time_html_a38abea23eef892af5f8132a6bd624ece"><div class="ttname"><a href="classDeki_1_1Time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a></div><div class="ttdeci">static float GetDeltaTimeF()</div><div class="ttdoc">Duration of the last frame in milliseconds, with sub-millisecond precision.</div></div>
 </div><!-- fragment --><p>The soil and the turnips are pieces of two Sprite Batch components. <span class="tt">Add</span> places a rectangle of the sheet, so nothing needs cutting up first, and returns the piece's number. <span class="tt">SetFrameRect</span> and <span class="tt">SetVisible</span> change that piece later. Twenty patches are two objects where they would be forty, which a small device feels, and each piece still sorts on its own: the farmer walks in front of one turnip and behind the next.</p>
 <p>A column and a row name a square on the island: columns run down and to the right, rows down and to the left. <span class="tt">WorldX</span> and <span class="tt">WorldY</span> turn them into a position, and <span class="tt">ColumnAt</span> and <span class="tt">RowAt</span> do the reverse. <span class="tt">ReadMap</span> reads the <span class="tt">collision</span> layer's shapes once, with <span class="tt">FindProperty</span> for each one's <span class="tt">level</span>, and leaves the tile objects, the pictures, to the spawner. <span class="tt">GroundHeight</span> says how high the ground is at a point: 0 on the lower ground, 1 on the raised ground and in between on the steps. It keeps the farmer on the island and out of everything on her level: a <span class="tt">Wall</span> over its whole area, a rock or a tree inside its ellipse, a fence along its line. Her feet have a width, <span class="tt">kFeetHalfWidth</span> to each side across the screen, and all of it has to stand on the same ground: so no part of her is inside the cliff or a wall, and on the raised ground she stops before her feet hang over its edge. Behind the raised ground she walks right up to its back wall, where its edge covers her feet, so she looks to stand below it.</p>
 <p>A tap can be on the other side of a fence, so the farm finds the way round. <span class="tt">FindWays</span> works out once, at the start, which squares can be walked between: <span class="tt">CanWalk</span> tries the straight line from the middle of one to the middle of the next with <span class="tt">GroundHeight</span>, so whatever stops the farmer stops the way too, and the steps are the only way up. <span class="tt">Flood</span> then spreads from one square to all it can reach, a square further each round, and every square learns how many squares away it is. <span class="tt">FindWay</span> floods twice: from the farmer, to find the square nearest the tap that she can reach at all, and from that square, so that walking to any square with a smaller number leads there. Squares are joined only to the four beside them: one that meets a square at a corner is straight up, down, left or right of it on the screen, and she never walks that way. <span class="tt">NextPoint</span> hands the way out a point at a time: the goal itself when the way there is clear, otherwise the middle of a square. It starts from the best square around her and looks on along the way, a square nearer the goal each time, for as long as she could still get there with a little room to spare. So she walks in long lines and turns only where something is in the way. Every point goes through <span class="tt">AlongTheSquares</span>, which lays a line the keys could not walk as two they can, one along each way of the squares, and only counts the way clear when nothing is in the way of either. So a tapped walk, with a mouse or a finger, moves in the same whole-pixel steps and faces the same four ways as the keys.</p>
@@ -1198,9 +1198,9 @@ The farmer</h1>
 <p><span class="tt">src/Farmer.h</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#pragma once</span></div>
 <div class="line"> </div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_engine_8h.html">deki/Engine.h</a>&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_asset_ref_8h.html">deki/assets/AssetRef.h</a>&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_object_ref_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Engine_8h.html">deki/Engine.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="AssetRef_8h.html">deki/assets/AssetRef.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="ObjectRef_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor">#include &quot;CameraComponent.h&quot;</span></div>
 <div class="line"><span class="preprocessor">#include &quot;Farm.h&quot;</span></div>
@@ -1208,31 +1208,31 @@ The farmer</h1>
 <div class="line"><span class="preprocessor">#include &quot;SpriteBatchComponent.h&quot;</span></div>
 <div class="line"><span class="preprocessor">#include &quot;SpriteComponent.h&quot;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Walks with the arrow keys or to a tapped spot, runs while B is held, and carries the turnips she &quot;</span></div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Walks with the arrow keys or to a tapped spot, runs while B is held, and carries the turnips she &quot;</span></div>
 <div class="line">                 <span class="stringliteral">&quot;picks to the house.&quot;</span>)</div>
-<div class="line">class Farmer : public <a class="code hl_namespace" href="namespace_deki.html">Deki</a>::Component</div>
+<div class="line">class Farmer : public <a class="code hl_namespace" href="namespaceDeki.html">Deki</a>::Component</div>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Farm&gt;</a> farm;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Farm&gt;</a> farm;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;DekiRendering::CameraComponent&gt;</a> camera;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;DekiRendering::CameraComponent&gt;</a> camera;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;DekiInput::InputCollider&gt;</a> tapArea;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;DekiInput::InputCollider&gt;</a> tapArea;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_asset_ref.html">Deki::AssetRef&lt;Deki2D::Sprite&gt;</a> idleSheet;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1AssetRef.html">Deki::AssetRef&lt;Deki2D::Sprite&gt;</a> idleSheet;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_asset_ref.html">Deki::AssetRef&lt;Deki2D::Sprite&gt;</a> walkSheet;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1AssetRef.html">Deki::AssetRef&lt;Deki2D::Sprite&gt;</a> walkSheet;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
 <div class="line">    <span class="keywordtype">float</span> speed = 3.75f;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
 <div class="line">    <span class="keywordtype">float</span> runSpeed = 7.5f;</div>
 <div class="line"> </div>
 <div class="line">    <span class="keywordtype">void</span> Start() <span class="keyword">override</span>;</div>
@@ -1431,7 +1431,7 @@ The farmer</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> Farmer::CarryTower(<span class="keywordtype">bool</span> walking, <span class="keywordtype">float</span> seconds, <span class="keywordtype">int</span> order)</div>
 <div class="line">{</div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_object.html">Deki::Object</a>* me = GetOwner();</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Object.html">Deki::Object</a>* me = GetOwner();</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// In front of the door the tower goes into the house, a turnip at a time</span></div>
 <div class="line">    <span class="comment">// from the top.</span></div>
@@ -1494,7 +1494,7 @@ The farmer</h1>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// The farm finds the way there, round the fences and up the steps, and</span></div>
 <div class="line">    <span class="comment">// hands it out a point at a time. The first is where she stands.</span></div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_object.html">Deki::Object</a>* me = GetOwner();</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Object.html">Deki::Object</a>* me = GetOwner();</div>
 <div class="line">    m_HasTarget = field-&gt;FindWay(m_X, m_Ground, x, ground);</div>
 <div class="line">    m_TargetX = m_X;</div>
 <div class="line">    m_TargetGround = m_Ground;</div>
@@ -1511,7 +1511,7 @@ The farmer</h1>
 <div class="line">    <span class="keyword">using </span>DekiInput::Keys::Space;</div>
 <div class="line">    <span class="keyword">using </span>DekiInput::Keys::Up;</div>
 <div class="line"> </div>
-<div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> seconds = <a class="code hl_function" href="class_deki_1_1_time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a>() * 0.001f;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> seconds = <a class="code hl_function" href="classDeki_1_1Time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a>() * 0.001f;</div>
 <div class="line">    <span class="keywordtype">int</span> x = Steered(m_SteerX, (Held(Right) ? 1 : 0) - (Held(Left) ? 1 : 0), seconds);</div>
 <div class="line">    <span class="keywordtype">int</span> y = Steered(m_SteerY, (Held(Up) ? 1 : 0) - (Held(Down) ? 1 : 0), seconds);</div>
 <div class="line"> </div>
@@ -1543,7 +1543,7 @@ The farmer</h1>
 <div class="line">    {</div>
 <div class="line">        m_StickWay = -1;</div>
 <div class="line">    }</div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_object.html">Deki::Object</a>* me = GetOwner();</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Object.html">Deki::Object</a>* me = GetOwner();</div>
 <div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> ground = m_Ground;</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// This frame&#39;s move. She walks along the island&#39;s squares, as the ground</span></div>
@@ -1563,7 +1563,7 @@ The farmer</h1>
 <div class="line">    <span class="comment">// of screen pixels across a frame is made exactly that: then every step</span></div>
 <div class="line">    <span class="comment">// is the same.</span></div>
 <div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> pixel = 1.0f / 16.0f;</div>
-<div class="line">    <span class="keyword">auto</span>&amp; engine = <a class="code hl_function" href="class_deki_1_1_engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a>();</div>
+<div class="line">    <span class="keyword">auto</span>&amp; engine = <a class="code hl_function" href="classDeki_1_1Engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a>();</div>
 <div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> perMeter = camera.Get()-&gt;GetPixelsPerMeter(engine.GetScreenWidth(), engine.GetScreenHeight());</div>
 <div class="line">    <span class="keywordflow">if</span> (m_FrameSeconds &lt;= 0.0f || seconds &lt; m_FrameSeconds * kMuchShorter)</div>
 <div class="line">    {</div>
@@ -1713,7 +1713,7 @@ The farmer</h1>
 <div class="line">        }</div>
 <div class="line">    }</div>
 <div class="line"> </div>
-<div class="line">    <span class="keyword">auto</span>* sprite = me-&gt;<a class="code hl_function" href="class_deki_1_1_object.html#ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3">GetComponent</a>&lt;Deki2D::SpriteComponent&gt;();</div>
+<div class="line">    <span class="keyword">auto</span>* sprite = me-&gt;<a class="code hl_function" href="classDeki_1_1Object.html#ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3">GetComponent</a>&lt;Deki2D::SpriteComponent&gt;();</div>
 <div class="line">    <span class="keywordflow">if</span> (walking != m_WasWalking)</div>
 <div class="line">    {</div>
 <div class="line">        sprite-&gt;sprite = walking ? walkSheet.Get() : idleSheet.Get();</div>
@@ -1743,8 +1743,8 @@ The farmer</h1>
 <div class="line">    <span class="comment">// is on a whole pixel of the screen, so the camera is too.</span></div>
 <div class="line">    camera.GetObject()-&gt;SetWorldPosition(me-&gt;GetWorldX(), me-&gt;GetWorldY());</div>
 <div class="line">}</div>
-<div class="ttc" id="aclass_deki_1_1_engine_html_a40915f4a293d3b18e9d4fc98b88f206b"><div class="ttname"><a href="class_deki_1_1_engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a></div><div class="ttdeci">static Engine &amp; GetInstance()</div></div>
-<div class="ttc" id="aclass_deki_1_1_object_html_ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3"><div class="ttname"><a href="class_deki_1_1_object.html#ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3">Deki::Object::GetComponent</a></div><div class="ttdeci">T * GetComponent()</div><div class="ttdoc">The first component of type T or of a class directly derived from T.</div><div class="ttdef"><b>Definition</b> Object.h:379</div></div>
+<div class="ttc" id="aclassDeki_1_1Engine_html_a40915f4a293d3b18e9d4fc98b88f206b"><div class="ttname"><a href="classDeki_1_1Engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a></div><div class="ttdeci">static Engine &amp; GetInstance()</div></div>
+<div class="ttc" id="aclassDeki_1_1Object_html_ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3"><div class="ttname"><a href="classDeki_1_1Object.html#ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3">Deki::Object::GetComponent</a></div><div class="ttdeci">T * GetComponent()</div><div class="ttdoc">The first component of type T or of a class directly derived from T.</div><div class="ttdef"><b>Definition</b> Object.h:379</div></div>
 </div><!-- fragment --><p>Arrows and Space are the keyboard. A handheld's D-pad arrives as the arrows too, and its A button as Enter, so <span class="tt">Update</span> takes Enter as well as Space: see <a href="guide-input.html">Input</a>. She runs while B is held: the B key, or a handheld's B button, which arrives as Esc. A trackball, like the LilyGO T-Deck's, arrives as arrows pressed for a single frame at each step of the ball. <span class="tt">Steered</span> lets a press that short carry on for a moment, so rolling the ball is one walk and not a row of single steps. A key that is held stops when it is let go.</p>
 <p>A tap, a click or a touch lands on the <b>Tap Area</b>. <span class="tt">Start</span> adds a listener to its <span class="tt">onPointerDown</span>, which gets the spot in world meters, and <span class="tt">WalkTo</span> asks the farm for the way there. <span class="tt">Update</span> then walks straight to each point the farm hands out, through the gate or up the steps when that is the way, and uses the soil if the tap was on it. A tap on a fence or inside the house takes her as near as she can get.</p>
 <p>The farmer remembers how high she has climbed. Ground more than half a level higher or lower than her is refused, so the cliff stops her and only the steps take her up. Walked into the corner of something, she slips round it: when the way is clear up to half a square to one side, she glides that way, half a step forward and half to the side, instead of stopping. So a corner by a pixel does not catch her, and she slides straight along a slanted edge rather than zigzagging.</p>
@@ -1868,18 +1868,18 @@ The HUD</h1>
 <p><span class="tt">src/Help.h</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#pragma once</span></div>
 <div class="line"> </div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_engine_8h.html">deki/Engine.h</a>&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_object_ref_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Engine_8h.html">deki/Engine.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="ObjectRef_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor">#include &quot;InputCollider.h&quot;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Opens the help when its button is tapped or Tab is pressed. A tap or Tab closes it.&quot;</span>)</div>
-<div class="line">class Help : public <a class="code hl_namespace" href="namespace_deki.html">Deki</a>::Component</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Opens the help when its button is tapped or Tab is pressed. A tap or Tab closes it.&quot;</span>)</div>
+<div class="line">class Help : public <a class="code hl_namespace" href="namespaceDeki.html">Deki</a>::Component</div>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;DekiInput::InputCollider&gt;</a> popup;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;DekiInput::InputCollider&gt;</a> popup;</div>
 <div class="line"> </div>
 <div class="line">    ~Help() <span class="keyword">override</span>;</div>
 <div class="line">    <span class="keywordtype">void</span> Start() <span class="keyword">override</span>;</div>
@@ -1930,30 +1930,30 @@ The HUD</h1>
 <p><span class="tt">src/ControlsHint.h</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#pragma once</span></div>
 <div class="line"> </div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_engine_8h.html">deki/Engine.h</a>&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_object_ref_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Engine_8h.html">deki/Engine.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="ObjectRef_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor">#include &quot;SpriteComponent.h&quot;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Shows the controls for what the player last used: the keyboard, a handheld&#39;s buttons or taps.&quot;</span>)</div>
-<div class="line">class ControlsHint : public <a class="code hl_namespace" href="namespace_deki.html">Deki</a>::Component</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Shows the controls for what the player last used: the keyboard, a handheld&#39;s buttons or taps.&quot;</span>)</div>
+<div class="line">class ControlsHint : public <a class="code hl_namespace" href="namespaceDeki.html">Deki</a>::Component</div>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a> keysHint;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a> keysHint;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a> buttonsHint;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a> buttonsHint;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a> tapHint;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a> tapHint;</div>
 <div class="line"> </div>
 <div class="line">    ~ControlsHint() <span class="keyword">override</span>;</div>
 <div class="line">    <span class="keywordtype">void</span> Start() <span class="keyword">override</span>;</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">private</span>:</div>
-<div class="line">    <span class="keywordtype">void</span> Show(<a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a>&amp; hint);</div>
+<div class="line">    <span class="keywordtype">void</span> Show(<a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a>&amp; hint);</div>
 <div class="line"> </div>
 <div class="line">    <span class="keywordtype">size_t</span> m_Listener = 0;</div>
 <div class="line">};</div>
@@ -2003,9 +2003,9 @@ The HUD</h1>
 <div class="line">    DekiInput::DekiInput::UnregisterEventCallback(m_Listener);</div>
 <div class="line">}</div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">void</span> ControlsHint::Show(<a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a>&amp; hint)</div>
+<div class="line"><span class="keywordtype">void</span> ControlsHint::Show(<a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a>&amp; hint)</div>
 <div class="line">{</div>
-<div class="line">    <span class="keywordflow">for</span> (<a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a>* each : { &amp;keysHint, &amp;buttonsHint, &amp;tapHint })</div>
+<div class="line">    <span class="keywordflow">for</span> (<a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::SpriteComponent&gt;</a>* each : { &amp;keysHint, &amp;buttonsHint, &amp;tapHint })</div>
 <div class="line">    {</div>
 <div class="line">        each-&gt;GetObject()-&gt;SetActive(each == &amp;hint);</div>
 <div class="line">    }</div>

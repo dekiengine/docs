@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -189,7 +189,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('guide-getting-
 <p>From downloading the editor to your own code running on a device.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-getting-started-install-the-editor"></a>
 Install the editor</h1>
-<p>Download the archive for your computer from the <a href="https://github.com/dekiengine/deki-editor/releases/latest">latest release</a>, unpack it anywhere and run <span class="tt"><a class="el" href="namespace_deki_editor.html">DekiEditor</a></span>. The compiler is inside the archive, so there is nothing else to install.</p>
+<p>Download the archive for your computer from the <a href="https://github.com/dekiengine/deki-editor/releases/latest">latest release</a>, unpack it anywhere and run <span class="tt"><a class="el" href="namespaceDekiEditor.html">DekiEditor</a></span>. The compiler is inside the archive.</p>
+<p>The first time it opens, the editor shows <b>Set up Deki</b>: what it still needs on this computer. That is <a href="https://git-scm.com/downloads">Git</a>, which downloads the packages a project uses. On Windows, <b>Install Git</b> starts its installer; on macOS, the Command Line Tools installer, which includes Git; on Linux, copy the command it shows into a terminal. The screen notices when Git is installed and moves on to your projects, without restarting the editor.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-getting-started-create-a-project"></a>
 Create a project</h1>
 <p>Choose <b>File → New Project...</b>, give the project a name and a location, and leave the target platform on Desktop. A device comes later, and the same project runs on both.</p>
@@ -244,18 +245,18 @@ Create C++ Script in the Scripts tab</div></div>
     <p><span class="tt">src/Bob.h</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#pragma once</span></div>
 <div class="line"> </div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_engine_8h.html">deki/Engine.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Engine_8h.html">deki/Engine.h</a>&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Moves the object up and down.&quot;</span>)</div>
-<div class="line">class Bob : public <a class="code hl_namespace" href="namespace_deki.html">Deki</a>::Component</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Moves the object up and down.&quot;</span>)</div>
+<div class="line">class Bob : public <a class="code hl_namespace" href="namespaceDeki.html">Deki</a>::Component</div>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    <span class="comment">// DEKI_EXPORT shows a field in the Inspector and saves it in the scene.</span></div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
 <div class="line">    <span class="keywordtype">float</span> distance = 3.0f;</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
 <div class="line">    <span class="keywordtype">float</span> secondsPerTrip = 2.0f;</div>
 <div class="line"> </div>
 <div class="line">    <span class="keywordtype">void</span> Start() <span class="keyword">override</span>;</div>
@@ -265,11 +266,11 @@ Create C++ Script in the Scripts tab</div></div>
 <div class="line">    <span class="keywordtype">float</span> m_StartY = 0.0f;</div>
 <div class="line">    <span class="keywordtype">float</span> m_Elapsed = 0.0f;</div>
 <div class="line">};</div>
-<div class="ttc" id="a_engine_8h_html"><div class="ttname"><a href="_engine_8h.html">Engine.h</a></div></div>
-<div class="ttc" id="a_property_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
-<div class="ttc" id="a_property_8h_html_a43f35439cb2726989f3e76e2c6f10f09"><div class="ttname"><a href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a></div><div class="ttdeci">#define DEKI_DESCRIPTION(text)</div><div class="ttdef"><b>Definition</b> Property.h:600</div></div>
-<div class="ttc" id="a_property_8h_html_a444f6843fb928d729e8a900abd7e187d"><div class="ttname"><a href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a></div><div class="ttdeci">#define DEKI_CATEGORY(text)</div><div class="ttdef"><b>Definition</b> Property.h:599</div></div>
-<div class="ttc" id="anamespace_deki_html"><div class="ttname"><a href="namespace_deki.html">Deki</a></div><div class="ttdef"><b>Definition</b> AssetLookupTable.h:17</div></div>
+<div class="ttc" id="aEngine_8h_html"><div class="ttname"><a href="Engine_8h.html">Engine.h</a></div></div>
+<div class="ttc" id="aProperty_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
+<div class="ttc" id="aProperty_8h_html_a43f35439cb2726989f3e76e2c6f10f09"><div class="ttname"><a href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a></div><div class="ttdeci">#define DEKI_DESCRIPTION(text)</div><div class="ttdef"><b>Definition</b> Property.h:600</div></div>
+<div class="ttc" id="aProperty_8h_html_a444f6843fb928d729e8a900abd7e187d"><div class="ttname"><a href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a></div><div class="ttdeci">#define DEKI_CATEGORY(text)</div><div class="ttdef"><b>Definition</b> Property.h:599</div></div>
+<div class="ttc" id="anamespaceDeki_html"><div class="ttname"><a href="namespaceDeki.html">Deki</a></div><div class="ttdef"><b>Definition</b> AssetLookupTable.h:17</div></div>
 </div><!-- fragment --><p><span class="tt">src/Bob.cpp</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;Bob.h&quot;</span></div>
 <div class="line"> </div>
@@ -283,11 +284,11 @@ Create C++ Script in the Scripts tab</div></div>
 <div class="line"><span class="keywordtype">void</span> Bob::Update()</div>
 <div class="line">{</div>
 <div class="line">    <span class="comment">// The time since the last frame is in milliseconds.</span></div>
-<div class="line">    m_Elapsed += <a class="code hl_function" href="class_deki_1_1_time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a>() * 0.001f;</div>
+<div class="line">    m_Elapsed += <a class="code hl_function" href="classDeki_1_1Time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a>() * 0.001f;</div>
 <div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> y = m_StartY + std::sin(m_Elapsed * 6.2831853f / secondsPerTrip) * distance;</div>
 <div class="line">    GetOwner()-&gt;SetWorldPosition(GetOwner()-&gt;GetWorldX(), y);</div>
 <div class="line">}</div>
-<div class="ttc" id="aclass_deki_1_1_time_html_a38abea23eef892af5f8132a6bd624ece"><div class="ttname"><a href="class_deki_1_1_time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a></div><div class="ttdeci">static float GetDeltaTimeF()</div><div class="ttdoc">Duration of the last frame in milliseconds, with sub-millisecond precision.</div></div>
+<div class="ttc" id="aclassDeki_1_1Time_html_a38abea23eef892af5f8132a6bd624ece"><div class="ttname"><a href="classDeki_1_1Time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a></div><div class="ttdeci">static float GetDeltaTimeF()</div><div class="ttdoc">Duration of the last frame in milliseconds, with sub-millisecond precision.</div></div>
 </div><!-- fragment --><p>Save both files and go back to the editor. It sees the change and rebuilds your code; the progress is in the <b>Activity</b> panel, and compile errors are listed there.</p>
 <p>Select <b>Hello</b>, press <b>Add Component</b> and pick <b>Bob</b>. Its two fields are in the Inspector. Press <b>Run</b> and the text moves up and down. Change a field or the code while it runs and try again.</p>
 <div class="image">

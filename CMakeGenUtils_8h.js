@@ -1,0 +1,37 @@
+var CMakeGenUtils_8h =
+[
+    [ "DekiEditor::CMakeGen::FeatureEntry", "structDekiEditor_1_1CMakeGen_1_1FeatureEntry.html", "structDekiEditor_1_1CMakeGen_1_1FeatureEntry" ],
+    [ "DekiEditor::CMakeGen::FrameworkDependency", "structDekiEditor_1_1CMakeGen_1_1FrameworkDependency.html", "structDekiEditor_1_1CMakeGen_1_1FrameworkDependency" ],
+    [ "DekiEditor::CMakeGen::TransformWidth", "namespaceDekiEditor_1_1CMakeGen.html#ad15580c65628d86828d140de60726ca2", [
+      [ "DekiEditor::CMakeGen::TransformWidth::None", "namespaceDekiEditor_1_1CMakeGen.html#ad15580c65628d86828d140de60726ca2a6adf97f83acf6453d4a6a4b1070f3754", null ],
+      [ "DekiEditor::CMakeGen::TransformWidth::TwoD", "namespaceDekiEditor_1_1CMakeGen.html#ad15580c65628d86828d140de60726ca2a7fec533aaab2dc4c675964c8ff8a747b", null ],
+      [ "DekiEditor::CMakeGen::TransformWidth::ThreeD", "namespaceDekiEditor_1_1CMakeGen.html#ad15580c65628d86828d140de60726ca2a31a45a851a6939edcdc88b6533deec13", null ]
+    ] ],
+    [ "DekiEditor::CMakeGen::CapabilityDefineName", "namespaceDekiEditor_1_1CMakeGen.html#a7032a11861aa6413e9bb8ace45a6fe14", null ],
+    [ "DekiEditor::CMakeGen::CapabilityDefinesFor", "namespaceDekiEditor_1_1CMakeGen.html#a42d86066f77e8c208d7c2ad5ae356536", null ],
+    [ "DekiEditor::CMakeGen::CapabilityDefinesTestedBy", "namespaceDekiEditor_1_1CMakeGen.html#a0ab36ee7f1c4a36651b6279eec242896", null ],
+    [ "DekiEditor::CMakeGen::CMakeIdentifier", "namespaceDekiEditor_1_1CMakeGen.html#a060d99f9ed12b7a85ecee185181ceb04", null ],
+    [ "DekiEditor::CMakeGen::EmitActivePackageSources", "namespaceDekiEditor_1_1CMakeGen.html#a193db8ecb5c830094fd8889c943bd0ce", null ],
+    [ "DekiEditor::CMakeGen::EmitEngineCoreSourceCollection", "namespaceDekiEditor_1_1CMakeGen.html#a2ac839bde82f8b3a9f40107cedf7354c", null ],
+    [ "DekiEditor::CMakeGen::EmitGeneratedFileSources", "namespaceDekiEditor_1_1CMakeGen.html#ac28626e0aa3f4c91fd6c3abac9bee1e2", null ],
+    [ "DekiEditor::CMakeGen::EmitIncludePaths", "namespaceDekiEditor_1_1CMakeGen.html#acec07c552fdf9316b468ca144e46b7a0", null ],
+    [ "DekiEditor::CMakeGen::EmitPlatformDefines", "namespaceDekiEditor_1_1CMakeGen.html#ab7ee120d93c2eda07cc5a1102604b627", null ],
+    [ "DekiEditor::CMakeGen::EmitProjectSourceCollection", "namespaceDekiEditor_1_1CMakeGen.html#add93f4ad4a7558801cdd2970e1fc04eb", null ],
+    [ "DekiEditor::CMakeGen::EscapeCMakeString", "namespaceDekiEditor_1_1CMakeGen.html#ad925751e83ad261d0bf17478ad1dc375", null ],
+    [ "DekiEditor::CMakeGen::EscapeCppString", "namespaceDekiEditor_1_1CMakeGen.html#a6343fba5f78b06bdcf572225308fe9e4", null ],
+    [ "DekiEditor::CMakeGen::FeatureInBuild", "namespaceDekiEditor_1_1CMakeGen.html#aefbf20f54affae7cb8ee0af170a3c429", null ],
+    [ "DekiEditor::CMakeGen::GeneratePackageInitFile", "namespaceDekiEditor_1_1CMakeGen.html#a50ce38d53baba8934503a82582afb9a1", null ],
+    [ "DekiEditor::CMakeGen::MissingCapabilities", "namespaceDekiEditor_1_1CMakeGen.html#a5da71b32db273daf61f2e9392ed31481", null ],
+    [ "DekiEditor::CMakeGen::PackageSupportsPlatform", "namespaceDekiEditor_1_1CMakeGen.html#ab58f7b9a98c6ead0aca489306a4ea9f6", null ],
+    [ "DekiEditor::CMakeGen::ReadProjectTags", "namespaceDekiEditor_1_1CMakeGen.html#af57732e2f05def1f8975a510500466b0", null ],
+    [ "DekiEditor::CMakeGen::RequiredPackagesInBuild", "namespaceDekiEditor_1_1CMakeGen.html#afbb184ffa99347d91041d6b8d9b28ff4", null ],
+    [ "DekiEditor::CMakeGen::ResolveActivePackages", "namespaceDekiEditor_1_1CMakeGen.html#a14a33bb16a49f6a2ef92de2d6aa483d9", null ],
+    [ "DekiEditor::CMakeGen::ResolveProjectTransformWidth", "namespaceDekiEditor_1_1CMakeGen.html#a19911fd782e049e6ff774946c3a4b908", null ],
+    [ "DekiEditor::CMakeGen::ResolveTransformWidth", "namespaceDekiEditor_1_1CMakeGen.html#a965b84f1b49da3d3337e3c89127bb27c", null ],
+    [ "DekiEditor::CMakeGen::ScanPackageManifests", "namespaceDekiEditor_1_1CMakeGen.html#abcb718867b7fdbb26072b3faf49b9616", null ],
+    [ "DekiEditor::CMakeGen::SourcesDefiningMain", "namespaceDekiEditor_1_1CMakeGen.html#a67d43d6564b2c4dbd9b8414fe3588766", null ],
+    [ "DekiEditor::CMakeGen::TextureFilteringCapabilities", "namespaceDekiEditor_1_1CMakeGen.html#a7ef8fce965635b9b45869dae4fc7b572", null ],
+    [ "DekiEditor::CMakeGen::TransformDefines", "namespaceDekiEditor_1_1CMakeGen.html#ad9e1fa962a19dee94a6a977651e3fa8a", null ],
+    [ "DekiEditor::CMakeGen::UndeclaredCapabilities", "namespaceDekiEditor_1_1CMakeGen.html#a2f9321526cd8c3a538f164a0323f119f", null ],
+    [ "DekiEditor::CMakeGen::WriteIfChanged", "namespaceDekiEditor_1_1CMakeGen.html#a4f95399a45caf74755beaefe9255cb61", null ]
+];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['widgetbackend_0',['WidgetBackend',['../struct_deki_editor_1_1_editor_u_i_1_1_widget_backend.html',1,'DekiEditor::EditorUI']]]
+  ['widgetbackend_0',['WidgetBackend',['../structDekiEditor_1_1EditorUI_1_1WidgetBackend.html',1,'DekiEditor::EditorUI']]]
 ];

@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -224,7 +224,7 @@ What a platform is</h1>
 </table>
 <p>What a capability means is the packages' to say, not the editor's. A package whose code tests one at compile time names it in its <span class="tt">package.json</span> <span class="tt">capabilityDefines</span>, and a build for a platform that provides it defines <span class="tt">DEKI_CAPABILITY_&lt;NAME&gt;</span> (<span class="tt">opengl</span> is <span class="tt">DEKI_CAPABILITY_OPENGL</span>, named by deki-rendering, deki-3d and deki-sdl3-integration).</p>
 <p>A package that draws textures filtered names the capability it does that with in <span class="tt">filtersTexturesWith</span>, so an image's Filter setting applies on a platform that provides it and is drawn Point elsewhere.</p>
-<p>The <b>boot scene</b> holds a <span class="tt"><a class="el" href="class_deki_1_1_platform_setup_component.html" title="Runs the boot scene&#39;s SetupComponents (such as SDCardComponent) one at a time, in order,...">Deki::PlatformSetupComponent</a></span> whose <span class="tt">setupComponents</span> list names, in order, the setup steps that bring the hardware up: a power pin, the display, an I2C bus, touch. Each entry is <span class="tt">{id, typeId}</span>: the id of the child object holding the step, and the hash of the step's qualified class name (<span class="tt"><a class="el" href="namespace_deki.html#a83e2a8e59b9ade12ac092ce334e4bb50" title="FNV-1a of a C string; the hash behind every type and property id.">Deki::HashString</a></span>).</p>
+<p>The <b>boot scene</b> holds a <span class="tt"><a class="el" href="classDeki_1_1PlatformSetupComponent.html" title="Runs the boot scene&#39;s SetupComponents (such as SDCardComponent) one at a time, in order,...">Deki::PlatformSetupComponent</a></span> whose <span class="tt">setupComponents</span> list names, in order, the setup steps that bring the hardware up: a power pin, the display, an I2C bus, touch. Each entry is <span class="tt">{id, typeId}</span>: the id of the child object holding the step, and the hash of the step's qualified class name (<span class="tt"><a class="el" href="namespaceDeki.html#a83e2a8e59b9ade12ac092ce334e4bb50" title="FNV-1a of a C string; the hash behind every type and property id.">Deki::HashString</a></span>).</p>
 <p>A wrong <span class="tt">typeId</span> does not fail; the step silently never runs. <span class="tt">ShippedPlatformTemplates</span> in the editor's tests checks every boot scene the packages ship.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-platforms-where-the-assets-go"></a>
 Where the assets go</h1>
@@ -248,7 +248,7 @@ Simulating a device</h1>
 <p>Where the simulator has to run a step another way, the copy says so: an SD card wired for SPI goes on QEMU's SD host. The build log lists each change.</p>
 <p>The platform's <span class="tt">boot.scene</span>, its normal build and the firmware flashed to the device are not changed, and nothing the simulator needs is compiled into them.</p>
 <p>The simulated device has an SD card, made fresh for each build in <span class="tt">simulation/sd_card</span>: the assets, as the SD Card Deploy panel would copy them, for a target that keeps them on the card; empty for one that keeps them inside.</p>
-<p>A backend offers this with <span class="tt">ITargetBuilder::SupportsSimulation</span>, <span class="tt">GetSimulatorName</span> and <span class="tt">MakeSimulationBootScene</span> (with <span class="tt">AddSimulationSteps</span> from <span class="tt"><a class="el" href="_simulation_boot_scene_8h.html">deki-editor/build/SimulationBootScene.h</a></span>), and reads <span class="tt">BuildOptions::simulate</span> for the rest: its own build directory, the card, and what deploy does.</p>
+<p>A backend offers this with <span class="tt">ITargetBuilder::SupportsSimulation</span>, <span class="tt">GetSimulatorName</span> and <span class="tt">MakeSimulationBootScene</span> (with <span class="tt">AddSimulationSteps</span> from <span class="tt"><a class="el" href="SimulationBootScene_8h.html">deki-editor/build/SimulationBootScene.h</a></span>), and reads <span class="tt">BuildOptions::simulate</span> for the rest: its own build directory, the card, and what deploy does.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-platforms-where-platforms-come-from"></a>
 Where platforms come from</h1>
 <p>The Build panel's target list is three sources, later ones overriding earlier:</p>
@@ -361,7 +361,7 @@ From the command line</h1>
 <div class="fragment"><div class="line">DekiEditor --tool update_platform --args &#39;{&quot;platform_id&quot;:&quot;lilygo_t_deck_plus&quot;}&#39; &lt;project&gt;</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="guide-platforms-in-the-code"></a>
 In the code</h1>
-<p><span class="tt"><a class="el" href="_platform_config_8h.html">deki-editor/build/PlatformConfig.h</a></span> is the platform and the registry. <span class="tt"><a class="el" href="_platform_templates_8h.html">deki-editor/build/PlatformTemplates.h</a></span> is everything on this page about packages: finding offers, adopting, the origin record, update and restore. Both are in the editor's SDK, so a package's build backend can use them.</p>
+<p><span class="tt"><a class="el" href="PlatformConfig_8h.html">deki-editor/build/PlatformConfig.h</a></span> is the platform and the registry. <span class="tt"><a class="el" href="PlatformTemplates_8h.html">deki-editor/build/PlatformTemplates.h</a></span> is everything on this page about packages: finding offers, adopting, the origin record, update and restore. Both are in the editor's SDK, so a package's build backend can use them.</p>
 <p> 
 <nav class="deki-steps"><a class="deki-step deki-step-back" href="guide-your-own-device.html"><span>Previous</span>Use your own device</a><a class="deki-step deki-step-on" href="guide-performance.html"><span>Next</span>Speed</a></nav>
  </p>

@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -194,9 +194,9 @@ The promise to current users</h1>
 <ol type="1">
 <li><b>A project changes only when its owner updates it.</b> Projects pin package versions in <span class="tt">deki-packages.json</span>; a device's platform is the project's own copy, which takes a package's new version only on <b>Update</b>. Nothing in a release edits someone's project.</li>
 <li><b>A package releases only when it changed.</b> An unchanged package keeps its version and its <span class="tt">minEngine</span>, and keeps working with the new editor.</li>
-<li><b><span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> moves only when a release breaks packages</b> (a <span class="tt"><a class="el" href="_reflection_abi_8h.html#ab3bac8f1027e8ba7eca770c639f81c9f" title="Bump this for any binary change the sizes above cannot see, so packages built before it are refused a...">kDekiReflectionAbiVersion</a></span> bump, or a change to what packages compile against). Moving it makes every older package refuse to load, so every package must then release with it.</li>
+<li><b><span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> moves only when a release breaks packages</b> (a <span class="tt"><a class="el" href="ReflectionAbi_8h.html#ab3bac8f1027e8ba7eca770c639f81c9f" title="Bump this for any binary change the sizes above cannot see, so packages built before it are refused a...">kDekiReflectionAbiVersion</a></span> bump, or a change to what packages compile against). Moving it makes every older package refuse to load, so every package must then release with it.</li>
 <li><b>A package that needs something new says so in <span class="tt">minEngine</span>.</b> <span class="tt">requires</span> names packages but no versions, so <span class="tt">minEngine</span> is what stops an older editor from mixing a new package with old ones and failing to compile with nothing naming the cause. An editor that is too old refuses the package with "needs engine X or newer" instead.</li>
-<li><b>The editor goes out before the packages that need it</b>, and the registry after them, so that message always has a download to point at. A release that moves <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> cannot keep this fully; see 4.3.</li>
+<li><b>The editor goes out before the packages that need it</b>, and the registry after them, so that message always has a download to point at. A release that moves <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> cannot keep this fully; see 4.1 to 4.7.</li>
 </ol>
 <p>And one for whoever adds a package:</p>
 <ol type="1">
@@ -278,92 +278,57 @@ The promise to current users</h1>
 <ul class="check">
 <li class="unchecked"><b>An older project with an editable package upgrades and updates.</b> On a copy of a previous release's project with an editable package: open it, upgrade, <span class="tt">--packages-update all</span>, build. The upgrade edits an editable package's files, and the update must still go through.</li>
 </ul>
-<p>The release workflow builds a new project from each archive before it publishes, so a release whose new project does not build is never published. To try that without publishing: <span class="tt">gh workflow run Release -f tag=&lt;tag&gt; -f
-dry_run=true</span>.</p>
+<p>The release workflow builds a new project from each archive before it publishes, so a release whose new project does not build is never published. To try that without publishing, run the Release button as a dry run (4.1 to 4.7): <span class="tt">gh workflow run release.yml --ref &lt;branch&gt; -f branch=&lt;branch&gt; -f
+version=X.Y.Z -f publish=false</span>.</p>
 <p>Nothing goes on master until every box is ticked.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-releasing-4-release-in-this-order"></a>
 4. Release, in this order</h1>
-<p><span class="tt">X.Y.Z</span> is the new version. Commits follow the house style: the subject is the bare version, the body a few bullets, then the Co-Authored-By line if one applies. Tags are annotated, with the version as the message: <span class="tt">git tag -a X.Y.Z -m X.Y.Z</span>.</p>
-<h2 class="doxsection"><a class="anchor" id="guide-releasing-41-each-repos-branch-onto-master"></a>
-4.1 Each repo's branch onto master</h2>
-<p>For every repo releasing (and the demo):</p>
-<div class="fragment"><div class="line">git -C &lt;repo&gt; switch master</div>
-<div class="line">git -C &lt;repo&gt; merge --ff-only &lt;branch&gt;</div>
-</div><!-- fragment --><p>The branch already has master in it (step 2), so this fast-forwards. Then push the releasing packages' master, without tags: the editor's release workflow builds a new project with the packages' master before it publishes (4.3), and users see nothing until the tags and the registry (4.4, 4.5). Nothing else is pushed yet.</p>
-<h2 class="doxsection"><a class="anchor" id="guide-releasing-42-the-engine"></a>
-4.2 The engine</h2>
-<ol type="1">
-<li><b><span class="tt">deki-editor/deki-engine/CMakeLists.txt</span>:</b><ul>
-<li><span class="tt">project(deki-engine VERSION X.Y.Z ...)</span></li>
-<li><span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span>, only if rule 3 applies.</li>
-</ul>
-</li>
-<li><b><span class="tt">CHANGELOG.md</span>:</b> rename <span class="tt">## Unreleased</span> to <span class="tt">## X.Y.Z - YYYY-MM-DD</span>. With no engine changes the section says "No engine changes; released with the
-   editor's X.Y.Z."</li>
-<li>Commit <span class="tt">X.Y.Z</span>, tag <span class="tt">X.Y.Z</span>, then push master and the tag.</li>
-</ol>
-<h2 class="doxsection"><a class="anchor" id="guide-releasing-43-the-editor"></a>
-4.3 The editor</h2>
-<ol type="1">
-<li><b><span class="tt">deki-editor/CMakeLists.txt</span>:</b> <span class="tt">project(<a class="el" href="namespace_deki_editor.html">DekiEditor</a> VERSION X.Y.Z ...)</span>.</li>
-<li><b><span class="tt">CHANGELOG.md</span>:</b> rename <span class="tt">## Unreleased</span> to <span class="tt">## X.Y.Z - YYYY-MM-DD</span>. This section becomes the GitHub release notes, so it must not be empty.</li>
-<li><b>The <span class="tt">deki-engine</span> submodule pointer:</b> the engine's release commit.</li>
-<li><span class="tt">python tools/ci/check_version.py --tag X.Y.Z</span> must pass.</li>
-<li>Commit <span class="tt">X.Y.Z</span>, tag <span class="tt">X.Y.Z</span>, then push master and then the tag.</li>
-</ol>
-<p>The tag starts <span class="tt">.github/workflows/release.yml</span>. It builds the Windows, Linux and macOS archives, builds a new project with each, and publishes the GitHub release <b>Deki Editor X.Y.Z</b>.</p>
-<p><b>When <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> moved (rule 3), the new-project jobs fail until the registry is pushed.</b> <span class="tt">--new-project</span> installs the starter's packages from the public registry, which still lists the last release's, and the new editor refuses every one ("this editor needs X.Y.Z or newer"). So for such a release, do not wait here: go on with 4.4 and 4.5, then run the failed jobs again (<span class="tt">gh run rerun &lt;run id&gt; --failed</span>), and the release publishes. For those minutes the registry offers packages that need an editor nobody can download yet, so keep them short: have the package commits and the registry entries ready before tagging the editor. 0.40.0 went out this way.</p>
-<ul class="check">
-<li class="unchecked"><b>Wait for it to go green</b> before going on: <span class="tt">gh run watch</span> or the Actions tab. When rule 3 applies, it goes green only after 4.5.</li>
-</ul>
-<ul class="check">
-<li class="unchecked"><b>Check the release</b> has all three archives and their <span class="tt">.sha256</span> files.</li>
-</ul>
-<p>If it fails, fix on master and run the workflow again for the same tag (<span class="tt">workflow_dispatch</span>, input <span class="tt">tag</span>). Never move a published tag; release a patch instead.</p>
-<h2 class="doxsection"><a class="anchor" id="guide-releasing-44-the-packages"></a>
-4.4 The packages</h2>
-<p>For each releasing package:</p>
-<ol type="1">
-<li><b><span class="tt">CHANGELOG.md</span>:</b> rename <span class="tt">## Unreleased</span> to <span class="tt">## X.Y.Z</span> (packages put no date on the heading).</li>
-<li><b>If <span class="tt">minEngine</span> moves:</b> set it in <span class="tt">package.json</span>, and add under <span class="tt">### Changed</span>:</li>
-</ol>
-<blockquote class="doxtable">
-<p><span class="tt">minEngine</span> X.Y.Z: built against engine X.Y.Z. A build of this package from before does not load and is rebuilt. </p>
-</blockquote>
-<ol type="1">
-<li>Commit <span class="tt">X.Y.Z</span>, tag <span class="tt">X.Y.Z</span>, then push master and the tag.</li>
-</ol>
-<p><b>A new package</b> first needs its repository at <span class="tt">dekiengine/&lt;id&gt;</span>. Create it public with a description, add it as <span class="tt">origin</span>, and push master. Its first release is the current <span class="tt">X.Y.Z</span>.</p>
-<h2 class="doxsection"><a class="anchor" id="guide-releasing-45-the-registry"></a>
-4.5 The registry</h2>
-<p>The registry is what users see, and a push to its master publishes at once, so it comes after the editor and the packages. When rule 3 applies, it comes before the editor's release is published (4.3).</p>
-<ol type="1">
-<li><b>For each releasing package, <span class="tt">deki-registry/packages/&lt;id&gt;.json</span>:</b><ul>
-<li>append <span class="tt">X.Y.Z</span> to <span class="tt">versions</span></li>
-<li>set <span class="tt">latest</span> to it</li>
-<li>copy <span class="tt">minEngine</span> and <span class="tt">requires</span> from the package's own <span class="tt">package.json</span></li>
-</ul>
-</li>
-<li><b>For a new package:</b> a new file with <span class="tt">id</span>, <span class="tt">displayName</span>, <span class="tt">description</span>, <span class="tt">repo</span>, <span class="tt">minEngine</span>, <span class="tt">versions</span>, <span class="tt">latest</span>, <span class="tt">requires</span> and <span class="tt">docs</span>. The <span class="tt">id</span> must match the file name.</li>
-<li><p class="startli">Regenerate and publish the index:</p>
-<div class="fragment"><div class="line">python build-index.py</div>
-</div><!-- fragment --><p class="startli">Commit <span class="tt">packages/</span> and <span class="tt">index.json</span> together, then push.</p>
-</li>
-</ol>
-<h2 class="doxsection"><a class="anchor" id="guide-releasing-46-the-demo"></a>
-4.6 The demo</h2>
-<p><span class="tt">deki-demo/deki-packages.json</span> and <span class="tt">deki-packages-lock.json</span>: set each releasing package to <span class="tt">X.Y.Z</span>. Commit "Moved the demo onto X.Y.Z" and push.</p>
-<h2 class="doxsection"><a class="anchor" id="guide-releasing-47-the-docs-and-the-site"></a>
-4.7 The docs and the site</h2>
+<p><span class="tt">X.Y.Z</span> is the new version. The Release button does all of it, in this order. Its commits have the bare version as their subject, and its tags are annotated, with the version as the message (<span class="tt">git tag -a X.Y.Z -m X.Y.Z</span>).</p>
+<h2 class="doxsection"><a class="anchor" id="guide-releasing-41-to-47-the-release-button"></a>
+4.1 to 4.7: the Release button</h2>
+<p><b>Actions → Release → Run workflow</b> in deki-editor, with:</p>
 <ul>
-<li><b>Reference docs:</b> <span class="tt">python tools/docs/build_docs.py --publish</span> (needs <span class="tt">gh</span>). It pushes the main docs and each package's <span class="tt">gh-pages</span>.</li>
-<li><p class="startli"><b>deki-web:</b></p><ul>
-<li>the version in <span class="tt">layouts/partials/nav.html</span></li>
-<li><span class="tt">data/registry.json</span>, copied from the registry's <span class="tt">index.json</span></li>
+<li><b>branch:</b> the branch being released (the same name in every repo), or <span class="tt">master</span> when it is already merged;</li>
+<li><b>version:</b> <span class="tt">X.Y.Z</span>;</li>
+<li><b>publish:</b> unticked first.</li>
 </ul>
-<p class="startli">Then commit and push <span class="tt">main</span>, which deploys the site.</p>
-</li>
+<p>Unticked, it is a dry run that changes nothing. It:</p>
+<ul>
+<li>sets the version in the engine's and editor's <span class="tt">CMakeLists.txt</span> and turns each <span class="tt">## Unreleased</span> into <span class="tt">## X.Y.Z - YYYY-MM-DD</span> (<span class="tt">tools/ci/release.py stamp</span>), and checks the versions and the changelog;</li>
+<li>builds the Windows, Linux and macOS archives, and with each, on a clean machine, a new project and the Deki Demo (each package at the branch of the same name where it has one, else its default branch);</li>
+<li>builds the docs from the Linux archive;</li>
+<li>rehearses every release commit in throwaway clones: the engine, the editor, each package, the registry, the demo and the website (<span class="tt">tools/ci/release.py publish</span> and <span class="tt">catalog</span>);</li>
+<li>asks GitHub, with the release's own credentials, whether every push would be let through (the <b>Publishing access</b> job).</li>
 </ul>
+<p>It stops, saying why, when the version is not above the last release or already exists, or when a branch does not have its default branch in it (step 2). A package with changes but no <span class="tt">## Unreleased</span> in its changelog, or with a <span class="tt">minEngine</span> above the release or below <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span>, stops it too, every one named. A green dry run means publishing will work.</p>
+<p>When it is green, run it again with <b>publish</b> ticked. After the same checks it:</p>
+<ol type="1">
+<li><b>The code (4.1 to 4.4).</b> In deki-engine, deki-editor (its submodule on the engine's release commit) and every package in the registry with commits since its last tag, it puts the branch onto the default branch (<span class="tt">master</span>, or <span class="tt">main</span> for some packages; fast-forward only). It sets the version: the engine's and editor's <span class="tt">project()</span>, and in each package's <span class="tt">CHANGELOG.md</span>, <span class="tt">## Unreleased</span> becomes <span class="tt">## X.Y.Z</span> (no date for packages). It commits <span class="tt">X.Y.Z</span> and tags it in each. Everything is prepared before anything is pushed, and it stops before pushing if the editor's branch moved after it was built. A package with no commits since its last tag keeps its version (rule 2), unless the release moves <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> (rule 3): then every package releases, one without changes with a changelog line saying so.</li>
+<li><b>The editor's GitHub release:</b> <b>Deki Editor X.Y.Z</b>, the three archives and their <span class="tt">.sha256</span> files, with the changelog section as its notes. When the release moves <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span>, the registry (3) is pushed before this, so the new editor never finds only packages it refuses.</li>
+<li><b>The registry (4.5):</b> each released package's entry gets <span class="tt">X.Y.Z</span> in <span class="tt">versions</span> and as <span class="tt">latest</span>, with <span class="tt">minEngine</span> and <span class="tt">requires</span> from its <span class="tt">package.json</span>; <span class="tt">index.json</span> is made again (<span class="tt">build-index.py</span>). Users see the new versions from here.</li>
+<li><b>The demo (4.6):</b> its released packages move onto <span class="tt">X.Y.Z</span> in <span class="tt">deki-packages.json</span> and <span class="tt">deki-packages-lock.json</span>.</li>
+<li><b>The website (4.7):</b> <span class="tt">data/registry.json</span> (the registry's index), <span class="tt">data/editor_release.json</span> (the new release's downloads) and the version in <span class="tt">layouts/partials/structured-data.html</span>. The push to <span class="tt">main</span> deploys it.</li>
+<li><b>The docs (4.7):</b> built from the new registry with the Linux archive and published (<span class="tt">tools/docs/build_docs.py --publish</span>): the main site to dekiengine/docs and each package's to its <span class="tt">gh-pages</span>.</li>
+</ol>
+<p>A publish that stopped half way can be run again (<b>Re-run failed jobs</b>): what already went out is not made again.</p>
+<p><b>A new package</b> is not released by the button the first time: create its repository at <span class="tt">dekiengine/&lt;id&gt;</span> (public, with a description), push master, and add its registry entry by hand (<span class="tt">id</span>, <span class="tt">displayName</span>, <span class="tt">description</span>, <span class="tt">repo</span>, <span class="tt">minEngine</span>, <span class="tt">versions</span>, <span class="tt">latest</span>, <span class="tt">requires</span>, <span class="tt">docs</span>; the <span class="tt">id</span> must match the file name), then <span class="tt">python build-index.py</span>. From then on the button releases it with the rest.</p>
+<h3 class="doxsection"><a class="anchor" id="guide-releasing-setting-up-the-release-app-once"></a>
+Setting up the release app (once)</h3>
+<p>The pushes are made by a GitHub App of the organization, as the workflow's own token can only write to deki-editor.</p>
+<ol type="1">
+<li><b>Create it:</b> github.com/organizations/dekiengine/settings/apps/new. Any name (<em>Deki Release</em>); homepage <span class="tt"><a href="https://github.com/dekiengine">https://github.com/dekiengine</a></span>; untick <b>Webhook → Active</b>. Under <b>Repository permissions</b>, set <b>Contents</b>, <b>Workflows</b> and <b>Pages</b> to <em>Read and write</em>. <b>Only on this account</b>. Create.</li>
+<li><b>Key:</b> on the app's page, note its <b>Client ID</b>, then <b>Generate a private key</b>, which downloads a <span class="tt">.pem</span> file.</li>
+<li><b>Install it:</b> <b>Install App → dekiengine → All repositories</b>, so a new package is covered too.</li>
+<li><b>Secrets:</b> in deki-editor, <b>Settings → Secrets and variables → Actions → New repository secret</b>: <span class="tt">RELEASE_APP_CLIENT_ID</span> (the Client ID) and <span class="tt">RELEASE_APP_KEY</span> (the whole <span class="tt">.pem</span> file's text). Then delete the <span class="tt">.pem</span> file.</li>
+<li><b>Rules:</b> add the app to the bypass list (<em>Always allow</em>) of every ruleset that would stop a release: in deki-editor, <em>Default branch changes by pull request</em> and <em>Release tags by owners only</em>; in deki-web, <em>Default branch changes by pull request</em>. A rule added later that stops the release is named by the next run's Publishing access job.</li>
+</ol>
+<p>An app made before the packages were released by the button has only Contents and Workflows and is installed on deki-engine and deki-editor: give it <b>Pages</b> (<em>Read and write</em>; the organization owner then accepts the new permission under <b>Settings → GitHub Apps → Deki Release</b>), and switch its installation to <b>All repositories</b>.</p>
+<p><b>When <span class="tt">DEKI_OLDEST_SUPPORTED_PACKAGE</span> moved (rule 3), the new-project jobs may fail until the registry is pushed.</b> <span class="tt">--new-project</span> installs the starter's packages from the public registry, which still lists the last release's, and the new editor refuses every one ("this editor needs X.Y.Z or
+newer"). Then push the packages and the registry by hand with the release's token in <span class="tt">RELEASE_TOKEN</span> (<span class="tt">python tools/ci/release.py publish --version X.Y.Z --branch &lt;branch&gt; --push --plan plan.json</span>, then <span class="tt">python tools/ci/release.py catalog --version X.Y.Z --plan plan.json --parts registry --push</span>), and run the failed jobs again (<span class="tt">gh run rerun &lt;run id&gt; --failed</span>). The publish run then goes on from there. 0.40.0 went out this way, by hand.</p>
+<ul class="check">
+<li class="unchecked"><b>Check the release</b> has all three archives and their <span class="tt">.sha256</span> files, the registry lists the new versions, and the website offers the new download.</li>
+</ul>
+<p>If a published release is wrong, never move its tag: fix it and release a patch.</p>
 <h2 class="doxsection"><a class="anchor" id="guide-releasing-48-clean-up"></a>
 4.8 Clean up</h2>
 <p>Delete the released feature branches, local and remote:</p>

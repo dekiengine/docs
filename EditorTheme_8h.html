@@ -1,0 +1,358 @@
+<!-- HTML header for doxygen 1.18.0 - Deki.
+     Doxygen's own template plus the site's webfonts and the dekiengine.com
+     bar. The $-placeholders and the BEGIN/END comment markers are Doxygen's
+     template language, not commentary. See README.md in this directory. -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Deki: deki-editor/include/deki-editor/EditorTheme.h File Reference</title>
+<link rel="icon" href="https://dekiengine.com/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="https://dekiengine.com/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://dekiengine.com/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="deki.css" rel="stylesheet" type="text/css"/>
+<!--DEKI_TAB_SCRIPT-->
+<script type="text/javascript">
+/* The docs have two halves, each with its own tab and sidebar. Set before the
+   page draws, so the sidebar does not flash the other half. deki.css does the
+   rest from this attribute. */
+(function () {
+  var page = location.pathname.split('/').pop();
+  var api = /^(annotated|classes|hierarchy|inherits|functions|namespace|class_|struct_|union_|dir_)|_8h|-members/;
+  document.documentElement.setAttribute('data-deki-tab', api.test(page) ? 'api' : 'manual');
+})();
+</script>
+<!--/DEKI_TAB_SCRIPT-->
+<script type="text/javascript">
+/* Pressing a group in the sidebar opens the page and its list too. The tree is
+   built after load, hence the retries. */
+window.addEventListener('load', function () {
+  var tries = 0;
+  var timer = setInterval(function () {
+    var closed = document.querySelector('#nav-tree-contents .selected .arrowhead.closed');
+    if (closed) {
+      closed.closest('a').click();
+    }
+    if (closed || ++tries > 30) {
+      clearInterval(timer);
+    }
+  }, 100);
+});
+</script>
+</head>
+<body>
+<div class="deki-bar">
+  <a class="deki-brand" href="https://dekiengine.com/" aria-label="Deki">
+    <!-- The Deki icon and wordmark, as on the site (deki-web/layouts/partials/deki-logo.html),
+         from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
+         every link here loads a whole page. -->
+    <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
+    <svg class="deki-wordmark" aria-hidden="true" focusable="false" viewBox="-4 -4 298.0 78.9"><g transform="translate(0.00 58.08) skewX(-10)"><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(8.80 8.80)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.92 7.92)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.04 7.04)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(6.16 6.16)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(5.28 5.28)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(4.40 4.40)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(3.52 3.52)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(2.64 2.64)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(1.76 1.76)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(0.88 0.88)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" fill="#E8E6E1"/></g></svg>
+  </a>
+  <span class="deki-bar-tag">docs</span>
+  <div class="deki-tabs">
+    <a class="deki-tab deki-tab-manual" href="index.html"><span class="deki-nav-label">manual</span></a>
+    <a class="deki-tab deki-tab-api" href="annotated.html"><span class="deki-nav-label">api reference</span></a>
+  </div>
+  <div class="deki-bar-links">
+    <a href="https://dekiengine.com/engine/"><span class="deki-nav-label">engine</span></a>
+    <a href="https://dekiengine.com/packages/"><span class="deki-nav-label">packages</span></a>
+    <a href="https://dekiengine.com/blog/"><span class="deki-nav-label">blog</span></a>
+    <span class="deki-bar-sep"></span>
+    <a class="deki-chip deki-chip-icon" aria-label="GitHub" title="GitHub" href="https://github.com/orgs/dekiengine/repositories" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>github</span></a>
+    <a class="deki-chip deki-chip-icon" aria-label="Discord" title="Discord" href="https://dekiengine.com/discord" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span>discord</span></a>
+    <a class="deki-chip deki-chip-icon" aria-label="Donate" title="Donate" href="https://dekiengine.com/donate/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5 3.9 12.4a4.8 4.8 0 0 1 0-6.8 4.8 4.8 0 0 1 6.8 0l1.3 1.3 1.3-1.3a4.8 4.8 0 0 1 6.8 0 4.8 4.8 0 0 1 0 6.8Z"/></svg><span>donate</span></a>
+    <a class="deki-chip deki-chip-solid" href="https://dekiengine.com/engine/#download"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg><span>download</span></a>
+    <details class="deki-lang"><summary aria-label="Language: English"><span class="deki-nav-label">English</span></summary><div class="deki-lang-menu"><a href="index.html" data-deki-root="" hreflang="en" lang="en" aria-current="true">English</a><a href="ja/index.html" data-deki-root="ja/" hreflang="ja" lang="ja">日本語</a><a href="zh/index.html" data-deki-root="zh/" hreflang="zh" lang="zh">简体中文</a><a href="ko/index.html" data-deki-root="ko/" hreflang="ko" lang="ko">한국어</a></div></details>
+    <script>(function () {
+      var page = location.pathname.split('/').pop() || 'index.html';
+      if (!/^(index|pages|engine-core|settings|guide-[a-z0-9-]+)\.html$/.test(page)) return;
+      document.querySelectorAll('[data-deki-root]').forEach(function (a) {
+        a.href = a.getAttribute('data-deki-root') + page + location.hash;
+      });
+    })();</script>
+  </div>
+</div>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
+   </div>
+   <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('EditorTheme_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#namespaces">Namespaces</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">EditorTheme.h File Reference</div></div>
+</div><!--header-->
+<div class="contents">
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:DekiEditor_3A_3ADialogButtonSpec" id="r_DekiEditor_3A_3ADialogButtonSpec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structDekiEditor_1_1DialogButtonSpec.html">DekiEditor::DialogButtonSpec</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One button of SchematicDialogButtons: label, kind and whether it is enabled.  <a href="structDekiEditor_1_1DialogButtonSpec.html#details">More...</a><br /></td></tr>
+<tr class="memitem:DekiEditor_3A_3APickerItem" id="r_DekiEditor_3A_3APickerItem"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structDekiEditor_1_1PickerItem.html">DekiEditor::PickerItem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One entry in a SchematicPicker list.  <a href="structDekiEditor_1_1PickerItem.html#details">More...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:DekiEditor" id="r_DekiEditor"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html">DekiEditor</a></td></tr>
+<tr class="memitem:DekiEditor_3A_3AFonts" id="r_DekiEditor_3A_3AFonts"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Fonts.html">DekiEditor::Fonts</a></td></tr>
+<tr class="memitem:DekiEditor_3A_3AMetrics" id="r_DekiEditor_3A_3AMetrics"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html">DekiEditor::Metrics</a></td></tr>
+<tr class="memitem:DekiEditor_3A_3APalette" id="r_DekiEditor_3A_3APalette"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html">DekiEditor::Palette</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a084214d4f19462faf4b7564ce38272f4" id="r_a084214d4f19462faf4b7564ce38272f4"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a084214d4f19462faf4b7564ce38272f4">DekiEditor::DialogButton</a> { <a class="el" href="namespaceDekiEditor.html#a084214d4f19462faf4b7564ce38272f4a960b44c579bc2f6818d2daaf9e4c16f0">DekiEditor::Normal</a>
+, <a class="el" href="namespaceDekiEditor.html#a084214d4f19462faf4b7564ce38272f4a074de7e7c226d5c60f8af14c20725352">DekiEditor::Primary</a>
+, <a class="el" href="namespaceDekiEditor.html#a084214d4f19462faf4b7564ce38272f4a990816b607ebf99b1415760965e4d564">DekiEditor::Danger</a>
+ }</td></tr>
+<tr class="memdesc:a084214d4f19462faf4b7564ce38272f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The button row at the foot of a dialog: equal-width buttons across the dialog, text centred, the safe choice first and the action last.  <a href="namespaceDekiEditor.html#a084214d4f19462faf4b7564ce38272f4">More...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a5771ec91e26ef292ee7cb29e63a53351" id="r_a5771ec91e26ef292ee7cb29e63a53351"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a5771ec91e26ef292ee7cb29e63a53351">DekiEditor::BeginPropertyContext</a> ()</td></tr>
+<tr class="memdesc:a5771ec91e26ef292ee7cb29e63a53351"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the shared property-list layout: the body indent, row gap and field padding of every property list in the editor.  <br /></td></tr>
+<tr class="memitem:ab18427b446beedee7f52f34e55e216ab" id="r_ab18427b446beedee7f52f34e55e216ab"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ab18427b446beedee7f52f34e55e216ab">DekiEditor::BeginSchematicModal</a> (const char *title, float cssWidth)</td></tr>
+<tr class="memdesc:ab18427b446beedee7f52f34e55e216ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Schematic modal dialog: centered over the main viewport, a fixed CSS-px width (auto height), generous padding, no saved settings.  <br /></td></tr>
+<tr class="memitem:a360c255affb248618f4b714f2d5c20d3" id="r_a360c255affb248618f4b714f2d5c20d3"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Fonts.html#a360c255affb248618f4b714f2d5c20d3">DekiEditor::Fonts::CssPx</a> (ImFont *font, float cssPx)</td></tr>
+<tr class="memdesc:a360c255affb248618f4b714f2d5c20d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ImGui+FreeType size whose em-square matches a CSS font-size.  <br /></td></tr>
+<tr class="memitem:a8cbd7564da3153c50276a22fdd2bfa14" id="r_a8cbd7564da3153c50276a22fdd2bfa14"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a8cbd7564da3153c50276a22fdd2bfa14">DekiEditor::DrawAllTabTopAccents</a> ()</td></tr>
+<tr class="memdesc:a8cbd7564da3153c50276a22fdd2bfa14"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws a 1px accent line along the top of the selected tab in every dock node with a tab bar.  <br /></td></tr>
+<tr class="memitem:a2d156872821246271babb438340a789c" id="r_a2d156872821246271babb438340a789c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a2d156872821246271babb438340a789c">DekiEditor::DrawDockSeams</a> ()</td></tr>
+<tr class="memdesc:a2d156872821246271babb438340a789c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws the 1px frame of standalone floating windows (dialogs, undocked tool windows).  <br /></td></tr>
+<tr class="memitem:ad396d2bd3f0f868786d65d5e1b322521" id="r_ad396d2bd3f0f868786d65d5e1b322521"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ad396d2bd3f0f868786d65d5e1b322521">DekiEditor::DrawTreeNodeChevronLabel</a> (bool open, bool expandable, const char *label, ImU32 labelColor)</td></tr>
+<tr class="memdesc:ad396d2bd3f0f868786d65d5e1b322521"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draws a tree node's expand chevron (Tabler chevron, down=open / right=closed) and its label, in place of ImGui's filled triangle.  <br /></td></tr>
+<tr class="memitem:a67b691a361fd2116a2ec0c209e44bff9" id="r_a67b691a361fd2116a2ec0c209e44bff9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a67b691a361fd2116a2ec0c209e44bff9">DekiEditor::EmptyStateText</a> (const char *text)</td></tr>
+<tr class="memdesc:a67b691a361fd2116a2ec0c209e44bff9"><td class="mdescLeft">&#160;</td><td class="mdescRight">A panel's "nothing here" line (empty list, search with no result): dim, wrapped, inset like the rows above it rather than against the panel edge.  <br /></td></tr>
+<tr class="memitem:a36e7cc34694a10c80b1a2f5449aef341" id="r_a36e7cc34694a10c80b1a2f5449aef341"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a36e7cc34694a10c80b1a2f5449aef341">DekiEditor::EndPropertyContext</a> ()</td></tr>
+<tr class="memitem:afc8125ed4f1f45104b2125d6fdcbb48d" id="r_afc8125ed4f1f45104b2125d6fdcbb48d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#afc8125ed4f1f45104b2125d6fdcbb48d">DekiEditor::EndSchematicModal</a> ()</td></tr>
+<tr class="memitem:ad68d7cef15432cdce34b4c6019b2afc6" id="r_ad68d7cef15432cdce34b4c6019b2afc6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ad68d7cef15432cdce34b4c6019b2afc6">DekiEditor::FirstUseWindowPlacement</a> (float width, float height)</td></tr>
+<tr class="memdesc:ad68d7cef15432cdce34b4c6019b2afc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a window first appears: <span class="tt">width</span> x <span class="tt">height</span>, centred over the editor.  <br /></td></tr>
+<tr class="memitem:a5001e03f52ced7b9c2da14f1a3606eab" id="r_a5001e03f52ced7b9c2da14f1a3606eab"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a5001e03f52ced7b9c2da14f1a3606eab">DekiEditor::FullBleedSeparator</a> ()</td></tr>
+<tr class="memdesc:a5001e03f52ced7b9c2da14f1a3606eab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like ImGui::Separator(), but the hairline spans the full panel width, past the indent on the left and past the scrollbar on the right, so it touches both dock seams.  <br /></td></tr>
+<tr class="memitem:a11d9f8c59aa4345379ca20af0af7aa29" id="r_a11d9f8c59aa4345379ca20af0af7aa29"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a11d9f8c59aa4345379ca20af0af7aa29">DekiEditor::PanelToolbar</a> (bool *pinned=nullptr)</td></tr>
+<tr class="memdesc:a11d9f8c59aa4345379ca20af0af7aa29"><td class="mdescLeft">&#160;</td><td class="mdescRight">The toolbar under a panel's tab: a full-width strip with a PIN (lock-to-selection) toggle on the left, a "..." menu on the right and a hairline below.  <br /></td></tr>
+<tr class="memitem:a39346c8660df7dc1a0440c7f716ee8b5" id="r_a39346c8660df7dc1a0440c7f716ee8b5"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a39346c8660df7dc1a0440c7f716ee8b5">DekiEditor::PropertyLabelWidth</a> (float labelStartX)</td></tr>
+<tr class="memdesc:a39346c8660df7dc1a0440c7f716ee8b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Width of a property row's label column: 42% of the row, kept between 5.5em and 9em.  <br /></td></tr>
+<tr class="memitem:a14d111814dd268349108e45c269f8732" id="r_a14d111814dd268349108e45c269f8732"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a14d111814dd268349108e45c269f8732">DekiEditor::PushContextMenuItemStyle</a> ()</td></tr>
+<tr class="memitem:adcf127df2638729f87d1e2e3ba55f60e" id="r_adcf127df2638729f87d1e2e3ba55f60e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#adcf127df2638729f87d1e2e3ba55f60e">DekiEditor::PushContextMenuPopupStyle</a> ()</td></tr>
+<tr class="memdesc:adcf127df2638729f87d1e2e3ba55f60e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Styling for right-click context menus.  <br /></td></tr>
+<tr class="memitem:add4a2b780ab2cca691dbb5c61a917f26" id="r_add4a2b780ab2cca691dbb5c61a917f26"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Fonts.html#add4a2b780ab2cca691dbb5c61a917f26">DekiEditor::Fonts::RegisterTtf</a> (ImFont *font, const char *ttfPath)</td></tr>
+<tr class="memdesc:add4a2b780ab2cca691dbb5c61a917f26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records a loaded font's TTF path so CssPx can work out its CSS-to-FreeType size ratio from the font's own metrics.  <br /></td></tr>
+<tr class="memitem:a37079e91080cbb8887e395c5a7c4a7c8" id="r_a37079e91080cbb8887e395c5a7c4a7c8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a37079e91080cbb8887e395c5a7c4a7c8">DekiEditor::SchematicActionLink</a> (const char *label)</td></tr>
+<tr class="memdesc:a37079e91080cbb8887e395c5a7c4a7c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Right-aligned <span class="tt">EDIT -&gt;</span> style action link, in ALL CAPS mono accent text with a 1px underline.  <br /></td></tr>
+<tr class="memitem:a71025c40fc84ab2df50d747ee44d5024" id="r_a71025c40fc84ab2df50d747ee44d5024"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a71025c40fc84ab2df50d747ee44d5024">DekiEditor::SchematicAddButton</a> (const char *label, float width=0.0f)</td></tr>
+<tr class="memdesc:a71025c40fc84ab2df50d747ee44d5024"><td class="mdescLeft">&#160;</td><td class="mdescRight">The "add one more" button at the end of a list (Add Component, Add Transition): a centered outlined box (transparent fill, hairline border, dim label) that takes the accent only on hover.  <br /></td></tr>
+<tr class="memitem:ae82d5253aeb1cbe332cccc16813fdca7" id="r_ae82d5253aeb1cbe332cccc16813fdca7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ae82d5253aeb1cbe332cccc16813fdca7">DekiEditor::SchematicBandTitleField</a> (const char *id, char *buf, int bufSize, float x, float bandTop, float bandBottom, float width, const char *hint)</td></tr>
+<tr class="memdesc:ae82d5253aeb1cbe332cccc16813fdca7"><td class="mdescLeft">&#160;</td><td class="mdescRight">An inline rename field drawn AS a band title: no frame, background or padding, in the band's own font, size and color, centered on the band's line.  <br /></td></tr>
+<tr class="memitem:a54dafc706a5f627f1118dce0da0d7a50" id="r_a54dafc706a5f627f1118dce0da0d7a50"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a54dafc706a5f627f1118dce0da0d7a50">DekiEditor::SchematicBeginCombo</a> (const char *id, const char *preview)</td></tr>
+<tr class="memdesc:a54dafc706a5f627f1118dce0da0d7a50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open/close for custom dropdowns whose items are not a fixed string array (dynamic lists, custom preview text), with SchematicCombo's look.  <br /></td></tr>
+<tr class="memitem:a44270e00a88a76ce3d1ebabdfda432e1" id="r_a44270e00a88a76ce3d1ebabdfda432e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a44270e00a88a76ce3d1ebabdfda432e1">DekiEditor::SchematicBeginToolbarCombo</a> (const char *id, const char *preview, float height, bool leftDivider=false)</td></tr>
+<tr class="memdesc:a44270e00a88a76ce3d1ebabdfda432e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same toolbar dropdown with rows of your own (sections, separators, items that do more than pick an index): Begin draws the box and returns true while the list is open; draw ImGui::Selectable rows, then call <a class="el" href="namespaceDekiEditor.html#a46c42e2ecb1d35f3c1b31fb433538032">SchematicEndToolbarCombo()</a>, only when Begin returned true.  <br /></td></tr>
+<tr class="memitem:a8b7d6da9c75bffbf28b24aa5730c68a2" id="r_a8b7d6da9c75bffbf28b24aa5730c68a2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a8b7d6da9c75bffbf28b24aa5730c68a2">DekiEditor::SchematicCheckbox</a> (const char *label, bool *v)</td></tr>
+<tr class="memdesc:a8b7d6da9c75bffbf28b24aa5730c68a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Schematic checkbox: a 1px square border with a smaller filled square inside when checked.  <br /></td></tr>
+<tr class="memitem:a9887b4d0c84d398c596c8f05ef4fe360" id="r_a9887b4d0c84d398c596c8f05ef4fe360"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a9887b4d0c84d398c596c8f05ef4fe360">DekiEditor::SchematicCheckbox</a> (const char *label, bool *v, const ImVec4 &amp;fillColor)</td></tr>
+<tr class="memitem:a3a58d7642a1bb6dba0e6fd93b5ded0a9" id="r_a3a58d7642a1bb6dba0e6fd93b5ded0a9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a3a58d7642a1bb6dba0e6fd93b5ded0a9">DekiEditor::SchematicCollapsingHeader</a> (const char *label, ImGuiTreeNodeFlags flags=ImGuiTreeNodeFlags_DefaultOpen)</td></tr>
+<tr class="memdesc:a3a58d7642a1bb6dba0e6fd93b5ded0a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Schematic collapsing header for inspector sections, with the label in Space Grotesk (Title Case as typed).  <br /></td></tr>
+<tr class="memitem:a3b60c8e93923dcd3195d88ed71fdcbc1" id="r_a3b60c8e93923dcd3195d88ed71fdcbc1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a3b60c8e93923dcd3195d88ed71fdcbc1">DekiEditor::SchematicColorEdit3</a> (const char *id, float col[3])</td></tr>
+<tr class="memitem:a5e24266e291b579c214feb04b09947a7" id="r_a5e24266e291b579c214feb04b09947a7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a5e24266e291b579c214feb04b09947a7">DekiEditor::SchematicColorEdit4</a> (const char *id, float col[4])</td></tr>
+<tr class="memdesc:a5e24266e291b579c214feb04b09947a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Schematic color editors, with the semantics of ImGui::ColorEdit4 / ColorEdit3 (rgba / rgb as 0-1 floats).  <br /></td></tr>
+<tr class="memitem:a4f53155e113e58e5bafde23e22112152" id="r_a4f53155e113e58e5bafde23e22112152"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a4f53155e113e58e5bafde23e22112152">DekiEditor::SchematicCombo</a> (const char *id, int *currentIndex, const char *const items[], int count)</td></tr>
+<tr class="memdesc:a4f53155e113e58e5bafde23e22112152"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dropdown matching the drag fields: near-black frame, the current item left-aligned in the mono value font, a Tabler chevron on the right.  <br /></td></tr>
+<tr class="memitem:a670999a278021101e3f7df665531493c" id="r_a670999a278021101e3f7df665531493c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a670999a278021101e3f7df665531493c">DekiEditor::SchematicCombo</a> (const char *id, int *currentIndex, const char *itemsSeparatedByZeros)</td></tr>
+<tr class="memitem:a87dd9e4dab077eeb00eb185571defce9" id="r_a87dd9e4dab077eeb00eb185571defce9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a87dd9e4dab077eeb00eb185571defce9">DekiEditor::SchematicComboIsOpen</a> ()</td></tr>
+<tr class="memdesc:a87dd9e4dab077eeb00eb185571defce9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the rows being drawn now are a dropdown's (between SchematicBeginCombo and SchematicEndCombo).  <br /></td></tr>
+<tr class="memitem:aec243660d4e1c043c0e9fd6e9950bea6" id="r_aec243660d4e1c043c0e9fd6e9950bea6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#aec243660d4e1c043c0e9fd6e9950bea6">DekiEditor::SchematicComboRow</a> (const char *label, bool selected)</td></tr>
+<tr class="memdesc:aec243660d4e1c043c0e9fd6e9950bea6"><td class="mdescLeft">&#160;</td><td class="mdescRight">One row of a custom dropdown, in place of ImGui::Selectable: the label, and for the current choice the accent tick SchematicCombo's rows have.  <br /></td></tr>
+<tr class="memitem:ab1bde81f64569b5dcdc56e02e49c60a1" id="r_ab1bde81f64569b5dcdc56e02e49c60a1"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ab1bde81f64569b5dcdc56e02e49c60a1">DekiEditor::SchematicDialogButtons</a> (std::initializer_list&lt; <a class="el" href="structDekiEditor_1_1DialogButtonSpec.html">DialogButtonSpec</a> &gt; buttons)</td></tr>
+<tr class="memitem:aa002692bfaeab1bc0e18142ae8512406" id="r_aa002692bfaeab1bc0e18142ae8512406"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#aa002692bfaeab1bc0e18142ae8512406">DekiEditor::SchematicDragFloat</a> (const char *id, float *v, float vSpeed=1.0f, float vMin=0.0f, float vMax=0.0f, const char *format=&quot;%.3f&quot;)</td></tr>
+<tr class="memdesc:aa002692bfaeab1bc0e18142ae8512406"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drag widgets with LEFT-aligned value text (ImGui centers it).  <br /></td></tr>
+<tr class="memitem:aaf308eae4c220eeb2382bcae65f07dd9" id="r_aaf308eae4c220eeb2382bcae65f07dd9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#aaf308eae4c220eeb2382bcae65f07dd9">DekiEditor::SchematicDragFloat2</a> (const char *id, float v[2], float vSpeed=1.0f, float vMin=0.0f, float vMax=0.0f, const char *format=&quot;%.3f&quot;)</td></tr>
+<tr class="memdesc:aaf308eae4c220eeb2382bcae65f07dd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drag widgets with several components sharing the rest of the row.  <br /></td></tr>
+<tr class="memitem:aa259712f79fb9eeccc6acc1dfc5e0ea9" id="r_aa259712f79fb9eeccc6acc1dfc5e0ea9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#aa259712f79fb9eeccc6acc1dfc5e0ea9">DekiEditor::SchematicDragFloat3</a> (const char *id, float v[3], float vSpeed=1.0f, float vMin=0.0f, float vMax=0.0f, const char *format=&quot;%.3f&quot;)</td></tr>
+<tr class="memitem:a7be127ab4b45ba90033488fe447d104c" id="r_a7be127ab4b45ba90033488fe447d104c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a7be127ab4b45ba90033488fe447d104c">DekiEditor::SchematicDragFloatAxis</a> (const char *id, float *v, int axis, float vSpeed=1.0f, float vMin=0.0f, float vMax=0.0f, const char *format=&quot;%.3f&quot;)</td></tr>
+<tr class="memdesc:a7be127ab4b45ba90033488fe447d104c"><td class="mdescLeft">&#160;</td><td class="mdescRight">One box of those, with its axis stamp (0 = X, 1 = Y, 2 = Z), as an item of its own: for a caller that needs each box's activation, or a different format per box (a dash for values that differ across a selection).  <br /></td></tr>
+<tr class="memitem:a33981d644f6711ff192f2782d1b58576" id="r_a33981d644f6711ff192f2782d1b58576"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a33981d644f6711ff192f2782d1b58576">DekiEditor::SchematicDragInt</a> (const char *id, int *v, float vSpeed=1.0f, int vMin=0, int vMax=0, const char *format=&quot;%d&quot;)</td></tr>
+<tr class="memitem:ac91a42860c94813169f7b9a0ffdcac29" id="r_ac91a42860c94813169f7b9a0ffdcac29"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ac91a42860c94813169f7b9a0ffdcac29">DekiEditor::SchematicEndCombo</a> ()</td></tr>
+<tr class="memitem:a46c42e2ecb1d35f3c1b31fb433538032" id="r_a46c42e2ecb1d35f3c1b31fb433538032"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a46c42e2ecb1d35f3c1b31fb433538032">DekiEditor::SchematicEndToolbarCombo</a> ()</td></tr>
+<tr class="memitem:a68514c40270bceaa9eed747470d9c31d" id="r_a68514c40270bceaa9eed747470d9c31d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a68514c40270bceaa9eed747470d9c31d">DekiEditor::SchematicPicker</a> (const char *id, const char *title, const <a class="el" href="structDekiEditor_1_1PickerItem.html">PickerItem</a> *items, int itemCount, bool justOpened, float listHeight, const char *itemIcon=nullptr, const char *searchHint=nullptr, const char *emptyText=nullptr)</td></tr>
+<tr class="memdesc:a68514c40270bceaa9eed747470d9c31d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The editor's search-first picker: two-level browsing (categories, then what is inside one), ranked search across every level at once, full keyboard control, and a slide when you step between levels.  <br /></td></tr>
+<tr class="memitem:a1dc47a38da82c42864667a33a7e72cfa" id="r_a1dc47a38da82c42864667a33a7e72cfa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a1dc47a38da82c42864667a33a7e72cfa">DekiEditor::SchematicSectionBand</a> (const char *label, float *outLabelX=nullptr)</td></tr>
+<tr class="memdesc:a1dc47a38da82c42864667a33a7e72cfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same band without the fold: same height, full bleed and uppercase letter-spaced label as SchematicCollapsingHeader, with no chevron and no collapsing.  <br /></td></tr>
+<tr class="memitem:ad70c133190c6cd26c7fe585526ab5365" id="r_ad70c133190c6cd26c7fe585526ab5365"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ad70c133190c6cd26c7fe585526ab5365">DekiEditor::SchematicSectionBegin</a> (const char *label, ImGuiTreeNodeFlags flags=ImGuiTreeNodeFlags_DefaultOpen, ImGuiID *outHeaderId=nullptr)</td></tr>
+<tr class="memdesc:ad70c133190c6cd26c7fe585526ab5365"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same band as SchematicCollapsingHeader, with the body SLIDING open and shut instead of appearing and vanishing.  <br /></td></tr>
+<tr class="memitem:ab1df898edc671a7fe598c1ef0745e0dc" id="r_ab1df898edc671a7fe598c1ef0745e0dc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ab1df898edc671a7fe598c1ef0745e0dc">DekiEditor::SchematicSectionEnd</a> ()</td></tr>
+<tr class="memitem:a0e8ee589036a12b389c28587064db0de" id="r_a0e8ee589036a12b389c28587064db0de"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a0e8ee589036a12b389c28587064db0de">DekiEditor::SchematicSubHeader</a> (const char *label)</td></tr>
+<tr class="memdesc:a0e8ee589036a12b389c28587064db0de"><td class="mdescLeft">&#160;</td><td class="mdescRight">One rung below both of those: a DEKI_GROUP-style subdivision INSIDE a section.  <br /></td></tr>
+<tr class="memitem:a8abd77ed998f3bd8f929ac00b6141572" id="r_a8abd77ed998f3bd8f929ac00b6141572"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a8abd77ed998f3bd8f929ac00b6141572">DekiEditor::SchematicToolbarCombo</a> (const char *id, int *currentIndex, const char *items, float height, bool leftDivider=false)</td></tr>
+<tr class="memdesc:a8abd77ed998f3bd8f929ac00b6141572"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flat dropdown matching the panel toolbar's cells: a transparent, square, borderless box with a faint white hover, <span class="tt">height</span> px tall, the value and chevron centered.  <br /></td></tr>
+<tr class="memitem:ae3cd0825b856db0e07347e4caa88f7f1" id="r_ae3cd0825b856db0e07347e4caa88f7f1"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ae3cd0825b856db0e07347e4caa88f7f1">DekiEditor::SchematicToolbarComboWidth</a> (const char *preview)</td></tr>
+<tr class="memitem:ad94be1fe5a1f22d932f76e426937eaf7" id="r_ad94be1fe5a1f22d932f76e426937eaf7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ad94be1fe5a1f22d932f76e426937eaf7">DekiEditor::SchematicTreeBodyBegin</a> (bool open, ImGuiID nodeId)</td></tr>
+<tr class="memdesc:ad94be1fe5a1f22d932f76e426937eaf7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The children of a tree node, sliding open and shut like a section body.  <br /></td></tr>
+<tr class="memitem:aaa8c11b46c40912b9930c912696f0d23" id="r_aaa8c11b46c40912b9930c912696f0d23"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#aaa8c11b46c40912b9930c912696f0d23">DekiEditor::SchematicTreeBodyEnd</a> ()</td></tr>
+<tr class="memitem:a626aeef38978fb6f07f2404ad171546f" id="r_a626aeef38978fb6f07f2404ad171546f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a626aeef38978fb6f07f2404ad171546f">DekiEditor::SearchField</a> (const char *id, char *buf, size_t bufSize, float rightReserve=0.0f, bool bottomBorder=false, float *outSlotX=nullptr, float *outSlotY=nullptr, float *outSlotW=nullptr, float *outSlotH=nullptr, const char *hint=&quot;Search&quot;)</td></tr>
+<tr class="memdesc:a626aeef38978fb6f07f2404ad171546f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Search field in the style of the Hierarchy and Asset Browser: a dim magnifier, then a borderless transparent input, vertically centered in a full-width band of its own.  <br /></td></tr>
+<tr class="memitem:af432290d675a398dcd855d97a6c4eee9" id="r_af432290d675a398dcd855d97a6c4eee9"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#af432290d675a398dcd855d97a6c4eee9">DekiEditor::SectionAlignedCursorX</a> ()</td></tr>
+<tr class="memdesc:af432290d675a398dcd855d97a6c4eee9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a section band's labels (and the rows under it) start: a fixed indent in from the band's left edge, which sits kSectionHeaderOutdent left of the cursor (never past the panel's margin).  <br /></td></tr>
+<tr class="memitem:a4223c0f07da52769789798c2fef0991c" id="r_a4223c0f07da52769789798c2fef0991c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a4223c0f07da52769789798c2fef0991c">DekiEditor::SetupEditorTheme</a> (float dpiScale)</td></tr>
+<tr class="memdesc:a4223c0f07da52769789798c2fef0991c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies the <a class="el" href="namespaceDeki.html">Deki</a> schematic theme to ImGui.  <br /></td></tr>
+<tr class="memitem:a79876406984e4587dfe00432b559d4e5" id="r_a79876406984e4587dfe00432b559d4e5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a79876406984e4587dfe00432b559d4e5">DekiEditor::Tooltip</a> (const char *fmt,...) IM_FMTARGS(1)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ac4902fa60b03781a670ad80e3867acd5" id="r_ac4902fa60b03781a670ad80e3867acd5"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#ac4902fa60b03781a670ad80e3867acd5">DekiEditor::Palette::Accent</a> = ImVec4(0.230f, 0.764f, 1.000f, 1.0f)</td></tr>
+<tr class="memitem:a53b1b892f0fc4f1e6e7e0ca96b943e77" id="r_a53b1b892f0fc4f1e6e7e0ca96b943e77"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a53b1b892f0fc4f1e6e7e0ca96b943e77">DekiEditor::Palette::AccentDim</a> = ImVec4(0.230f, 0.764f, 1.000f, 0.40f)</td></tr>
+<tr class="memitem:a2731b98cb95d6ba77f3e3accb7fdf002" id="r_a2731b98cb95d6ba77f3e3accb7fdf002"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a2731b98cb95d6ba77f3e3accb7fdf002">DekiEditor::Palette::Agent</a> = ImVec4(0.706f, 0.549f, 1.000f, 1.0f)</td></tr>
+<tr class="memitem:aa41c6e0ec05a97bc6e5dab06d1028338" id="r_aa41c6e0ec05a97bc6e5dab06d1028338"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#aa41c6e0ec05a97bc6e5dab06d1028338">DekiEditor::Palette::Amber</a> = ImVec4(0.870f, 0.690f, 0.310f, 1.0f)</td></tr>
+<tr class="memitem:a0d9aec00255a173148748327db7b3173" id="r_a0d9aec00255a173148748327db7b3173"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a0d9aec00255a173148748327db7b3173">DekiEditor::Palette::Bg</a> = ImVec4(0.039f, 0.043f, 0.051f, 1.0f)</td></tr>
+<tr class="memitem:a8080575384bf0acf3a118e73b32a99ed" id="r_a8080575384bf0acf3a118e73b32a99ed"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a8080575384bf0acf3a118e73b32a99ed">DekiEditor::Palette::Bg2</a> = ImVec4(0.063f, 0.067f, 0.075f, 1.0f)</td></tr>
+<tr class="memitem:a49b9934470865b81ca47aa3efc5e89c9" id="r_a49b9934470865b81ca47aa3efc5e89c9"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a49b9934470865b81ca47aa3efc5e89c9">DekiEditor::Palette::Bg3</a> = ImVec4(0.051f, 0.055f, 0.063f, 1.0f)</td></tr>
+<tr class="memitem:ac340bbaa8e92d2d60a684c2aa779d6ba" id="r_ac340bbaa8e92d2d60a684c2aa779d6ba"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#ac340bbaa8e92d2d60a684c2aa779d6ba">DekiEditor::Palette::Dim</a> = ImVec4(0.478f, 0.478f, 0.463f, 1.0f)</td></tr>
+<tr class="memitem:ab0842a83cf229850ab41c1b8412173e0" id="r_ab0842a83cf229850ab41c1b8412173e0"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#ab0842a83cf229850ab41c1b8412173e0">DekiEditor::Palette::Dim2</a> = ImVec4(0.322f, 0.322f, 0.310f, 1.0f)</td></tr>
+<tr class="memitem:a220733b0e61932ddcdc5cb1c6cf2e045" id="r_a220733b0e61932ddcdc5cb1c6cf2e045"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a220733b0e61932ddcdc5cb1c6cf2e045">DekiEditor::Palette::Fg</a> = ImVec4(0.910f, 0.902f, 0.882f, 1.0f)</td></tr>
+<tr class="memitem:a2e218b6b3db1dacf81baeba85cd25c81" id="r_a2e218b6b3db1dacf81baeba85cd25c81"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a2e218b6b3db1dacf81baeba85cd25c81">DekiEditor::Palette::FolderIcon</a> = ImVec4(0.141f, 0.561f, 0.800f, 1.0f)</td></tr>
+<tr class="memitem:ae17f27d7625f2b0a890d3f0e09f0fd7d" id="r_ae17f27d7625f2b0a890d3f0e09f0fd7d"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ae17f27d7625f2b0a890d3f0e09f0fd7d">DekiEditor::g_FontDisplay</a></td></tr>
+<tr class="memitem:ab3a9b61187a791764db3ae792967845d" id="r_ab3a9b61187a791764db3ae792967845d"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#ab3a9b61187a791764db3ae792967845d">DekiEditor::g_FontDisplaySmall</a></td></tr>
+<tr class="memitem:a4fd05dfc8c58a2bda8b22d2d1b0bbd4d" id="r_a4fd05dfc8c58a2bda8b22d2d1b0bbd4d"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a4fd05dfc8c58a2bda8b22d2d1b0bbd4d">DekiEditor::g_FontLogo</a></td></tr>
+<tr class="memitem:aabe6087a728623b8cbbddc35bb911e6a" id="r_aabe6087a728623b8cbbddc35bb911e6a"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#aabe6087a728623b8cbbddc35bb911e6a">DekiEditor::g_FontMono</a></td></tr>
+<tr class="memitem:a18a002c061651d742a0c812bca288f04" id="r_a18a002c061651d742a0c812bca288f04"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a18a002c061651d742a0c812bca288f04">DekiEditor::g_FontMonoBold</a></td></tr>
+<tr class="memitem:a73d482ab4666833f735a68ba240af1fb" id="r_a73d482ab4666833f735a68ba240af1fb"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a73d482ab4666833f735a68ba240af1fb">DekiEditor::g_FontMonoSmall</a></td></tr>
+<tr class="memitem:af662ee7ea30ac237701a9afd694b5744" id="r_af662ee7ea30ac237701a9afd694b5744"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#af662ee7ea30ac237701a9afd694b5744">DekiEditor::g_FontUI</a></td></tr>
+<tr class="memitem:a526ef26d0ad8bbb468c512d3d32a4225" id="r_a526ef26d0ad8bbb468c512d3d32a4225"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a526ef26d0ad8bbb468c512d3d32a4225">DekiEditor::g_FontUIBold</a></td></tr>
+<tr class="memitem:a67f0fc7edc443eb1cbd4d12b89314324" id="r_a67f0fc7edc443eb1cbd4d12b89314324"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a67f0fc7edc443eb1cbd4d12b89314324">DekiEditor::g_FontUIMed</a></td></tr>
+<tr class="memitem:a41c8f980892fdbe39192a896ebb85d0b" id="r_a41c8f980892fdbe39192a896ebb85d0b"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#a41c8f980892fdbe39192a896ebb85d0b">DekiEditor::g_FontUISmall</a></td></tr>
+<tr class="memitem:a8bea5a79dfada4030bd918fbdbd74b5c" id="r_a8bea5a79dfada4030bd918fbdbd74b5c"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a8bea5a79dfada4030bd918fbdbd74b5c">DekiEditor::Palette::Green</a> = ImVec4(0.451f, 0.831f, 0.451f, 1.0f)</td></tr>
+<tr class="memitem:ab4eb049bd7c485e23034e19b75526c5a" id="r_ab4eb049bd7c485e23034e19b75526c5a"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html#ab4eb049bd7c485e23034e19b75526c5a">DekiEditor::Metrics::kFieldPadding</a> = 8.0f</td></tr>
+<tr class="memitem:afd5185cb36415f908528119247aa5c0d" id="r_afd5185cb36415f908528119247aa5c0d"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html#afd5185cb36415f908528119247aa5c0d">DekiEditor::Metrics::kInspectorIndent</a> = 18.0f</td></tr>
+<tr class="memitem:a9e520781dec339e3c154d82ecc210ac6" id="r_a9e520781dec339e3c154d82ecc210ac6"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html#a9e520781dec339e3c154d82ecc210ac6">DekiEditor::Metrics::kInspectorRightPad</a> = 14.0f</td></tr>
+<tr class="memitem:a98947fc71c2bf740c7c11ea86b59e200" id="r_a98947fc71c2bf740c7c11ea86b59e200"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html#a98947fc71c2bf740c7c11ea86b59e200">DekiEditor::Metrics::kPreviewMaxHeight</a> = 200.0f</td></tr>
+<tr class="memitem:a86a98d75166cc2cacba1c9a8347b7a6c" id="r_a86a98d75166cc2cacba1c9a8347b7a6c"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html#a86a98d75166cc2cacba1c9a8347b7a6c">DekiEditor::Metrics::kRowSpacing</a> = 12.0f</td></tr>
+<tr class="memitem:a5853f0e6d727ec304d9843b1051a76cc" id="r_a5853f0e6d727ec304d9843b1051a76cc"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html#a5853f0e6d727ec304d9843b1051a76cc">DekiEditor::Metrics::kSectionHeaderMargin</a> = 8.0f</td></tr>
+<tr class="memitem:ab515b3e553d1c8627941f83e5e8957df" id="r_ab515b3e553d1c8627941f83e5e8957df"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html#ab515b3e553d1c8627941f83e5e8957df">DekiEditor::Metrics::kSectionHeaderOutdent</a> = 10.0f</td></tr>
+<tr class="memitem:a1036ab4acd5f7235c8fdd68829b6015f" id="r_a1036ab4acd5f7235c8fdd68829b6015f"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Metrics.html#a1036ab4acd5f7235c8fdd68829b6015f">DekiEditor::Metrics::kSectionLabelIndent</a> = 22.0f</td></tr>
+<tr class="memitem:aef2f17beb824b9dc0a3e525eb31ae2f2" id="r_aef2f17beb824b9dc0a3e525eb31ae2f2"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor.html#aef2f17beb824b9dc0a3e525eb31ae2f2">DekiEditor::kTooltipDelaySeconds</a> = 1.0f</td></tr>
+<tr class="memdesc:aef2f17beb824b9dc0a3e525eb31ae2f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every tooltip in the editor goes through here.  <br /></td></tr>
+<tr class="memitem:a0c9bc727b34a87409a26b44b21ad2a55" id="r_a0c9bc727b34a87409a26b44b21ad2a55"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a0c9bc727b34a87409a26b44b21ad2a55">DekiEditor::Palette::Line</a> = ImVec4(0.114f, 0.122f, 0.137f, 1.0f)</td></tr>
+<tr class="memitem:a9e65f50ca92f098ac35b5b6b310677c6" id="r_a9e65f50ca92f098ac35b5b6b310677c6"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a9e65f50ca92f098ac35b5b6b310677c6">DekiEditor::Palette::Line2</a> = ImVec4(0.149f, 0.157f, 0.176f, 1.0f)</td></tr>
+<tr class="memitem:a917f0d28788c976bd7b080577dc28af6" id="r_a917f0d28788c976bd7b080577dc28af6"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a917f0d28788c976bd7b080577dc28af6">DekiEditor::Palette::Line3</a> = ImVec4(0.200f, 0.212f, 0.235f, 1.0f)</td></tr>
+<tr class="memitem:a4fb10ee7f9f4594b2a94a1c0b536753b" id="r_a4fb10ee7f9f4594b2a94a1c0b536753b"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#a4fb10ee7f9f4594b2a94a1c0b536753b">DekiEditor::Palette::Panel</a> = ImVec4(0.047f, 0.051f, 0.063f, 1.0f)</td></tr>
+<tr class="memitem:ac0dc9a31cc6b237a8bc5324e1c745715" id="r_ac0dc9a31cc6b237a8bc5324e1c745715"><td class="memItemLeft">constexpr ImVec4&#160;</td><td class="memItemRight"><a class="el" href="namespaceDekiEditor_1_1Palette.html#ac0dc9a31cc6b237a8bc5324e1c745715">DekiEditor::Palette::Red</a> = ImVec4(0.910f, 0.420f, 0.310f, 1.0f)</td></tr>
+</table>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_ebcd90cd4b3e9eed61e4a227b612715e.html">deki-editor</a></li><li class="navelem"><a href="dir_45c1ef3ab5fa8ce603385616d3fe70f2.html">include</a></li><li class="navelem"><a href="dir_7572e2af4f8efb0b324517b38d84511f.html">deki-editor</a></li><li class="navelem"><a href="EditorTheme_8h.html">EditorTheme.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

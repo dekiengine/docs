@@ -10,12 +10,11 @@ var searchData=
   ['bodies_7',['Bodies',['../guide-physics.html#guide-physics-bodies',1,'']]],
   ['boot_8',['What the engine decides at boot',['../guide-performance.html#guide-performance-what-the-engine-decides-at-boot',1,'']]],
   ['both_9',['Using both',['../guide-coming-from-lvgl.html#guide-coming-from-lvgl-using-both',1,'']]],
-  ['branch_20onto_20master_10',['4.1 Each repo&apos;s branch onto master',['../guide-releasing.html#guide-releasing-41-each-repos-branch-onto-master',1,'']]],
-  ['branch_20ready_11',['2. Get every branch ready',['../guide-releasing.html#guide-releasing-2-get-every-branch-ready',1,'']]],
-  ['build_12',['build',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-first-build',1,'First build'],['../guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-first-build',1,'First build'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-first-build',1,'First build'],['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-first-build',1,'First build']]],
-  ['build_20and_20flash_13',['1. Build and flash',['../guide-hardware-checklist.html#guide-hardware-checklist-1-build-and-flash',1,'']]],
-  ['build_20it_14',['Build it',['../guide-your-own-device.html#guide-your-own-device-build-it',1,'']]],
-  ['buses_15',['Pins and buses',['../section-packages.html#autotoc_md3',1,'']]],
-  ['button_16',['The button',['../guide-first-app.html#guide-first-app-the-button',1,'']]],
-  ['buttons_20and_20gamepads_17',['Buttons and gamepads',['../guide-input.html#guide-input-buttons-and-gamepads',1,'']]]
+  ['branch_20ready_10',['2. Get every branch ready',['../guide-releasing.html#guide-releasing-2-get-every-branch-ready',1,'']]],
+  ['build_11',['build',['../guide-device-anbernic-rg40xx-h.html#guide-device-anbernic-rg40xx-h-first-build',1,'First build'],['../guide-device-elecrow-crowpanel-advanced-9-p4.html#guide-device-elecrow-crowpanel-advanced-9-p4-first-build',1,'First build'],['../guide-device-miyoo-mini.html#guide-device-miyoo-mini-first-build',1,'First build'],['../guide-device-picocalc-pico.html#guide-device-picocalc-pico-first-build',1,'First build']]],
+  ['build_20and_20flash_12',['1. Build and flash',['../guide-hardware-checklist.html#guide-hardware-checklist-1-build-and-flash',1,'']]],
+  ['build_20it_13',['Build it',['../guide-your-own-device.html#guide-your-own-device-build-it',1,'']]],
+  ['buses_14',['Pins and buses',['../section-packages.html#autotoc_md3',1,'']]],
+  ['button_15',['button',['../guide-releasing.html#guide-releasing-41-to-47-the-release-button',1,'4.1 to 4.7: the Release button'],['../guide-first-app.html#guide-first-app-the-button',1,'The button']]],
+  ['buttons_20and_20gamepads_16',['Buttons and gamepads',['../guide-input.html#guide-input-buttons-and-gamepads',1,'']]]
 ];

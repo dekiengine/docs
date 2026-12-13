@@ -107,13 +107,9 @@ var section_working_on_deki =
       [ "2. Get every branch ready", "guide-releasing.html#guide-releasing-2-get-every-branch-ready", null ],
       [ "3. Check it", "guide-releasing.html#guide-releasing-3-check-it", null ],
       [ "4. Release, in this order", "guide-releasing.html#guide-releasing-4-release-in-this-order", [
-        [ "4.1 Each repo's branch onto master", "guide-releasing.html#guide-releasing-41-each-repos-branch-onto-master", null ],
-        [ "4.2 The engine", "guide-releasing.html#guide-releasing-42-the-engine", null ],
-        [ "4.3 The editor", "guide-releasing.html#guide-releasing-43-the-editor", null ],
-        [ "4.4 The packages", "guide-releasing.html#guide-releasing-44-the-packages", null ],
-        [ "4.5 The registry", "guide-releasing.html#guide-releasing-45-the-registry", null ],
-        [ "4.6 The demo", "guide-releasing.html#guide-releasing-46-the-demo", null ],
-        [ "4.7 The docs and the site", "guide-releasing.html#guide-releasing-47-the-docs-and-the-site", null ],
+        [ "4.1 to 4.7: the Release button", "guide-releasing.html#guide-releasing-41-to-47-the-release-button", [
+          [ "Setting up the release app (once)", "guide-releasing.html#guide-releasing-setting-up-the-release-app-once", null ]
+        ] ],
         [ "4.8 Clean up", "guide-releasing.html#guide-releasing-48-clean-up", null ]
       ] ],
       [ "5. Right after", "guide-releasing.html#guide-releasing-5-right-after", null ],

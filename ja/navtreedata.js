@@ -52,7 +52,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "engine-core.html",
-"guide-sprite-system.html#guide-sprite-system-frame-resolution-flow"
+"guide-sprite-system.html#guide-sprite-system-import-pipeline-textureimporter"
 ];
 
 const SYNCONMSG = 'クリックで同期表示が無効になります';

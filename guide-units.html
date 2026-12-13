@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -242,8 +242,8 @@ Datasheets do not use SI, and that is fine</h1>
 <div class="line"><span class="comment">// the two disagree</span></div>
 <div class="line">DekiVec3f ReadGyroDegreesPerSecond() <span class="keyword">const</span>;</div>
 </div><!-- fragment --><p>Both names carry their unit, so neither can be misread. Debugging against the chip's ±245 dps figure uses the datasheet spelling; anything that integrates a reading uses SI. The conversion lives once, in the driver's scale constant, with the datasheet figure still visible in the expression:</p>
-<div class="fragment"><div class="line"><span class="keywordtype">float</span> m_GyroScale = (245.0f / 32768.0f) * <a class="code hl_variable" href="namespace_deki_1_1_math.html#a75dcffbbf423789010d23aefe0d5b536">Deki::Math::kDegToRad</a>;  <span class="comment">// LSB -&gt; rad/s</span></div>
-<div class="ttc" id="anamespace_deki_1_1_math_html_a75dcffbbf423789010d23aefe0d5b536"><div class="ttname"><a href="namespace_deki_1_1_math.html#a75dcffbbf423789010d23aefe0d5b536">Deki::Math::kDegToRad</a></div><div class="ttdeci">constexpr float kDegToRad</div><div class="ttdef"><b>Definition</b> Math.h:15</div></div>
+<div class="fragment"><div class="line"><span class="keywordtype">float</span> m_GyroScale = (245.0f / 32768.0f) * <a class="code hl_variable" href="namespaceDeki_1_1Math.html#a75dcffbbf423789010d23aefe0d5b536">Deki::Math::kDegToRad</a>;  <span class="comment">// LSB -&gt; rad/s</span></div>
+<div class="ttc" id="anamespaceDeki_1_1Math_html_a75dcffbbf423789010d23aefe0d5b536"><div class="ttname"><a href="namespaceDeki_1_1Math.html#a75dcffbbf423789010d23aefe0d5b536">Deki::Math::kDegToRad</a></div><div class="ttdeci">constexpr float kDegToRad</div><div class="ttdef"><b>Definition</b> Math.h:15</div></div>
 </div><!-- fragment --><p>The same applies to <span class="tt">ReadAccelMetersPerSecondSquared()</span> and <span class="tt">ReadAccelG()</span>.</p>
 <p><b>If you add a sensor API, name the unit in the method.</b> <span class="tt">ReadGyro()</span> returning a bare vector is the thing this rule exists to prevent: it was documented as dps while every other angular value in the engine was radians, and a reading fed into a rotation on the wrong assumption is out by 57.3×.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-units-display-conversion"></a>
@@ -273,11 +273,11 @@ Positions shown in pixels in the Inspector</div></div>
 <p>Changing any of them changes <b>nothing</b> on disk or in memory.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-units-adding-a-unit-to-a-property"></a>
 Adding a unit to a property</h1>
-<div class="fragment"><div class="line"><a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a5c1b50b3c63c105d9892d82fcf0135a4">DEKI_UNIT</a>(Distance)</div>
+<div class="fragment"><div class="line"><a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a5c1b50b3c63c105d9892d82fcf0135a4">DEKI_UNIT</a>(Distance)</div>
 <div class="line"><span class="keywordtype">float</span> width;        <span class="comment">// metres, like every other Distance</span></div>
-<div class="ttc" id="a_property_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
-<div class="ttc" id="a_property_8h_html_a5c1b50b3c63c105d9892d82fcf0135a4"><div class="ttname"><a href="_property_8h.html#a5c1b50b3c63c105d9892d82fcf0135a4">DEKI_UNIT</a></div><div class="ttdeci">#define DEKI_UNIT(unit)</div><div class="ttdef"><b>Definition</b> Property.h:137</div></div>
+<div class="ttc" id="aProperty_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
+<div class="ttc" id="aProperty_8h_html_a5c1b50b3c63c105d9892d82fcf0135a4"><div class="ttname"><a href="Property_8h.html#a5c1b50b3c63c105d9892d82fcf0135a4">DEKI_UNIT</a></div><div class="ttdeci">#define DEKI_UNIT(unit)</div><div class="ttdef"><b>Definition</b> Property.h:137</div></div>
 </div><!-- fragment --><p> 
 <nav class="deki-steps"><a class="deki-step deki-step-back" href="guide-screens.html"><span>Previous</span>Screens</a><a class="deki-step deki-step-on" href="guide-localization.html"><span>Next</span>Languages</a></nav>
  </p>

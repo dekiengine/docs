@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -228,8 +228,8 @@ The Profiler</div></div>
 The Flame Graph</div></div>
     <p>The GPU's results come a few frames after the work, so the Timeline of the latest frame shows the newest one whose GPU work is in.</p>
 <p>The Profiler measures your computer. It shows what runs and in what proportion. For what a frame costs on a device, ask the device.</p>
-<p>Mark your own code with the engine's profiling macros (<span class="tt"><a class="el" href="_profiler_8h.html">deki/profiling/Profiler.h</a></span>) and it shows up in the Timeline and the Hierarchy while the Profiler records: <span class="tt"><a class="el" href="_profiler_8h.html#ab8116e8194a5af48d728249ed321d740">DEKI_PROFILE_SCOPE_C</a>("rendering", "Shadows")</span> for a section, <span class="tt"><a class="el" href="_profiler_8h.html#a6ce05d9cdbe82eb22768b37ccf9e4915">DEKI_PROFILE_SCOPE</a></span> for a whole function. In a game build they are nothing. The render system, its passes, deki-3d's mesh pass, the terrain and the trees are marked already.</p>
-<p>Packages can add their own lanes of work the CPU does not see: a <span class="tt">ProfilerSource</span> (<span class="tt"><a class="el" href="_profiler_sources_8h.html">deki-editor/ProfilerSources.h</a></span>) is told when the Profiler records, and hands it spans on the Profiler's clock once a frame. deki-rendering's is the GPU lane.</p>
+<p>Mark your own code with the engine's profiling macros (<span class="tt"><a class="el" href="Profiler_8h.html">deki/profiling/Profiler.h</a></span>) and it shows up in the Timeline and the Hierarchy while the Profiler records: <span class="tt"><a class="el" href="Profiler_8h.html#ab8116e8194a5af48d728249ed321d740">DEKI_PROFILE_SCOPE_C</a>("rendering", "Shadows")</span> for a section, <span class="tt"><a class="el" href="Profiler_8h.html#a6ce05d9cdbe82eb22768b37ccf9e4915">DEKI_PROFILE_SCOPE</a></span> for a whole function. In a game build they are nothing. The render system, its passes, deki-3d's mesh pass, the terrain and the trees are marked already.</p>
+<p>Packages can add their own lanes of work the CPU does not see: a <span class="tt">ProfilerSource</span> (<span class="tt"><a class="el" href="ProfilerSources_8h.html">deki-editor/ProfilerSources.h</a></span>) is told when the Profiler records, and hands it spans on the Profiler's clock once a frame. deki-rendering's is the GPU lane.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-performance-on-a-device"></a>
 On a device</h1>
 <p>Open <b>View → Serial Monitor</b>, connect, and send one of these lines. ESP32 devices answer all of them.</p>

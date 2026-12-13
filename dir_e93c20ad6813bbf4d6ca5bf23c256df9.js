@@ -1,11 +1,11 @@
 var dir_e93c20ad6813bbf4d6ca5bf23c256df9 =
 [
-    [ "ComponentFactory.h", "_component_factory_8h.html", "_component_factory_8h" ],
-    [ "ComponentRegistry.h", "_component_registry_8h.html", "_component_registry_8h" ],
-    [ "NodeRef.h", "_node_ref_8h.html", "_node_ref_8h" ],
-    [ "ObjectRef.h", "_object_ref_8h.html", "_object_ref_8h" ],
-    [ "Property.h", "_property_8h.html", "_property_8h" ],
-    [ "PropertyRef.h", "_property_ref_8h.html", "_property_ref_8h" ],
-    [ "Serialization.h", "_serialization_8h.html", "_serialization_8h" ],
-    [ "SettingsRegistry.h", "_settings_registry_8h.html", "_settings_registry_8h" ]
+    [ "ComponentFactory.h", "ComponentFactory_8h.html", "ComponentFactory_8h" ],
+    [ "ComponentRegistry.h", "ComponentRegistry_8h.html", "ComponentRegistry_8h" ],
+    [ "NodeRef.h", "NodeRef_8h.html", "NodeRef_8h" ],
+    [ "ObjectRef.h", "ObjectRef_8h.html", "ObjectRef_8h" ],
+    [ "Property.h", "Property_8h.html", "Property_8h" ],
+    [ "PropertyRef.h", "PropertyRef_8h.html", "PropertyRef_8h" ],
+    [ "Serialization.h", "Serialization_8h.html", "Serialization_8h" ],
+    [ "SettingsRegistry.h", "SettingsRegistry_8h.html", "SettingsRegistry_8h" ]
 ];

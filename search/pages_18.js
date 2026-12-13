@@ -5,7 +5,7 @@ var searchData=
   ['package_20assets_2',['Package assets',['../guide-asset-system.html#guide-asset-system-package-assets',1,'']]],
   ['package_20s_20own_20names_3',['A package&apos;s own names',['../guide-localization.html#guide-localization-a-packages-own-names',1,'']]],
   ['packages_4',['Packages',['../section-packages.html',1,'index']]],
-  ['packages_5',['packages',['../guide-releasing.html#guide-releasing-44-the-packages',1,'4.4 The packages'],['../guide-platforms.html#guide-platforms-features-that-need-other-packages',1,'Features that need other packages']]],
+  ['packages_5',['Features that need other packages',['../guide-platforms.html#guide-platforms-features-that-need-other-packages',1,'']]],
   ['packages_20can_20add_20their_20own_6',['A region is a name, so packages can add their own',['../guide-memory.html#guide-memory-a-region-is-a-name-so-packages-can-add-their-own',1,'']]],
   ['panel_7',['panel',['../guide-performance.html#guide-performance-memory-panel',1,'Memory panel'],['../guide-memory.html#guide-memory-what-takes-it-call-sites-and-the-memory-panel',1,'What takes it: call sites, and the Memory panel']]],
   ['parent_20source_20frame_8',['Why guid = parent, source = frame',['../guide-sprite-system.html#guide-sprite-system-why-guid--parent-source--frame',1,'']]],

@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -192,7 +192,7 @@ AssetRef&lt;T&gt; Template</h1>
 <img src="asset-settings.png" alt=""/>
 <div class="caption">
 An image's settings in the Inspector</div></div>
-    <p><b>File:</b> <span class="tt"><a class="el" href="_asset_ref_8h.html">deki-engine/include/deki/assets/AssetRef.h</a></span></p>
+    <p><b>File:</b> <span class="tt"><a class="el" href="AssetRef_8h.html">deki-engine/include/deki/assets/AssetRef.h</a></span></p>
 <p>Every component that references an asset uses <span class="tt">AssetRef&lt;T&gt;</span>. It has four fields:</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -306,7 +306,7 @@ Hash function (FNV-1a 32-bit)</h2>
 <div class="line">prime = 16777619</div>
 </div><!-- fragment --><p><b>NEVER change these constants.</b> They must match between:</p><ul>
 <li><span class="tt">src/services/AssetExporter.cpp</span> (export side)</li>
-<li><span class="tt"><a class="el" href="_asset_lookup_table_8h.html">deki-engine/include/deki/assets/AssetLookupTable.h</a></span> (runtime side)</li>
+<li><span class="tt"><a class="el" href="AssetLookupTable_8h.html">deki-engine/include/deki/assets/AssetLookupTable.h</a></span> (runtime side)</li>
 <li><span class="tt">deki-editor/src/AssetPipeline.cpp</span> (editor cache)</li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="guide-asset-system-key-types-in-the-table"></a>
@@ -345,11 +345,11 @@ Key Files</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">File  </th><th class="markdownTableHeadNone">Purpose  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="_asset_ref_8h.html">deki-engine/include/deki/assets/AssetRef.h</a></span>  </td><td class="markdownTableBodyNone">AssetRef template  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="AssetRef_8h.html">deki-engine/include/deki/assets/AssetRef.h</a></span>  </td><td class="markdownTableBodyNone">AssetRef template  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">deki-engine/src/assets/AssetManager.cpp</span>  </td><td class="markdownTableBodyNone">GUID lookup, asset loading  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="_asset_lookup_table_8h.html">deki-engine/include/deki/assets/AssetLookupTable.h</a></span>  </td><td class="markdownTableBodyNone">Binary table format + FNV-1a  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="AssetLookupTable_8h.html">deki-engine/include/deki/assets/AssetLookupTable.h</a></span>  </td><td class="markdownTableBodyNone">Binary table format + FNV-1a  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">deki-engine/src/Guid.h</span> / <span class="tt">.cpp</span>  </td><td class="markdownTableBodyNone">Deterministic GUID generation  </td></tr>
 <tr class="markdownTableRowOdd">

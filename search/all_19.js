@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['query_0',['Query',['../namespace_deki_1_1_component_interface_adapters.html#ae5923b30d6906703d9835d61ec94ef8a',1,'Deki::ComponentInterfaceAdapters']]],
-  ['querydeviceprofile_1',['QueryDeviceProfile',['../namespace_deki_editor.html#af8186c16d2657add3d5eb35f94b9b157',1,'DekiEditor']]]
+  ['query_0',['Query',['../namespaceDeki_1_1ComponentInterfaceAdapters.html#ae5923b30d6906703d9835d61ec94ef8a',1,'Deki::ComponentInterfaceAdapters']]],
+  ['querydevicecodesamples_1',['QueryDeviceCodeSamples',['../namespaceDekiEditor.html#aacab42383acabf15a5da2a351d2054c2',1,'DekiEditor']]],
+  ['querydeviceprofile_2',['QueryDeviceProfile',['../namespaceDekiEditor.html#a8e2505ecaf4a705759735e94c97264d9',1,'DekiEditor']]]
 ];

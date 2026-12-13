@@ -99,7 +99,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">带可视化编辑器的模块化 C++ 引擎，支持 2D 和 3D</div>
   </td>
@@ -211,7 +211,7 @@ Elecrow CrowPanel Advanced 9" (ESP32-P4)</div></div>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">颜色格式  </td><td class="markdownTableBodyNone">RGB565  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">其他功能  </td><td class="markdownTableBodyNone">Wi-Fi  </td></tr>
+<td class="markdownTableBodyNone">其他功能  </td><td class="markdownTableBodyNone">Wi-Fi, SD card  </td></tr>
 </table>
 <h1 class="doxsection"><a class="anchor" id="guide-device-elecrow-crowpanel-advanced-9-p4-使用这块设备"></a>
 使用这块设备</h1>
@@ -223,8 +223,8 @@ Elecrow CrowPanel Advanced 9" (ESP32-P4)</div></div>
 <h1 class="doxsection"><a class="anchor" id="guide-device-elecrow-crowpanel-advanced-9-p4-status"></a>
 Status</h1>
 <ul>
-<li><b>Works:</b> display, backlight, touch, Wi-Fi.</li>
-<li><b>Not yet:</b> SD card, sound (speaker and microphone), Bluetooth, the wireless module slot, battery reading.</li>
+<li><b>Works:</b> display, backlight, touch, Wi-Fi, SD card, speaker.</li>
+<li><b>Not yet:</b> microphone, Bluetooth, the wireless module slot, battery reading.</li>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="guide-device-elecrow-crowpanel-advanced-9-p4-first-build"></a>
 First build</h1>
@@ -237,7 +237,9 @@ First build</h1>
 Tips</h1>
 <ul>
 <li>The panel refreshes 56 times a second, so 56 frames a second is the top.</li>
-<li>Frames are drawn in strips in internal RAM. Here a strip height of 20 rows, set in the project's <b>Rendering</b> settings, is as fast as the default 40 and frees 83 KB.</li>
+<li>Frames are drawn in strips of 20 rows in internal RAM; the board sets that height itself.</li>
+<li>Fades (pictures drawn partly see-through) are drawn by the chip's hardware. A game made mostly of fades is smoother with <b>Draw On Both Cores</b> off, in the project's <b>ESP32</b> settings.</li>
+<li>The SD card is <span class="tt">S:/</span>. The board starts without one too.</li>
 <li>Wi-Fi works through <span class="tt">deki-wifi</span>. A scan takes about 2.5 seconds; the link uses about 114 KB of internal RAM. A game without Wi-Fi leaves the C6 off.</li>
 <li>The build is for chip revisions before 3.0, like Elecrow's firmware; the flash log names yours. On revision 3, remove <span class="tt">CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y</span> from your platform copy's sdkconfig list to run at 400 MHz instead of 360.</li>
 </ul>
@@ -261,6 +263,12 @@ Pins</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Touch (GT911)  </td><td class="markdownTableBodyNone">Address 0x5D, interrupt 42, reset 40  </td></tr>
 <tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">SD card (SDMMC, 1 data line)  </td><td class="markdownTableBodyNone">CLK 43, CMD 44, D0 39  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Speaker (I2S amplifier)  </td><td class="markdownTableBodyNone">BCLK 22, LRCLK 21, data 23, enable 30 (low is on)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Microphone (PDM, not set up)  </td><td class="markdownTableBodyNone">Clock 24, data 26  </td></tr>
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Wi-Fi (ESP32-C6 over SDIO)  </td><td class="markdownTableBodyNone">CMD 19, CLK 18, D0 17, D1 16, D2 15, D3 14, enable 32  </td></tr>
 </table>
 </div></div><!-- contents -->

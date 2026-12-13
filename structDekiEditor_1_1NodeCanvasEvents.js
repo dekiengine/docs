@@ -1,0 +1,27 @@
+var structDekiEditor_1_1NodeCanvasEvents =
+[
+    [ "activatedNode", "structDekiEditor_1_1NodeCanvasEvents.html#aab8bfacef801d2fe9c9c3651a4178129", null ],
+    [ "backgroundClicked", "structDekiEditor_1_1NodeCanvasEvents.html#a5d5ca1599c57ab6c15ad55b5ae7f11c5", null ],
+    [ "contextMenu", "structDekiEditor_1_1NodeCanvasEvents.html#aa3454398f380af23d11f13c66cc76e4c", null ],
+    [ "deleteRequested", "structDekiEditor_1_1NodeCanvasEvents.html#aa264f73fbf981bbc2e63f2cff33588cf", null ],
+    [ "fromNode", "structDekiEditor_1_1NodeCanvasEvents.html#afc6305aef12e55d51a3fbaca33446acf", null ],
+    [ "fromPin", "structDekiEditor_1_1NodeCanvasEvents.html#aafcbbab122567b2dc25435fc2a00540f", null ],
+    [ "graphX", "structDekiEditor_1_1NodeCanvasEvents.html#af040c79e37fe981cd9dd36e35ae121fa", null ],
+    [ "graphY", "structDekiEditor_1_1NodeCanvasEvents.html#a57d5910b3e04db12845f3a5f2b659fe0", null ],
+    [ "linkClicked", "structDekiEditor_1_1NodeCanvasEvents.html#a74cdd29f6f6b8a6e77f42f2ed34a7e85", null ],
+    [ "linkCreated", "structDekiEditor_1_1NodeCanvasEvents.html#af196a7bc143bdf31a9dcae34720c743b", null ],
+    [ "linkIndex", "structDekiEditor_1_1NodeCanvasEvents.html#a35e505f038b54fe7a7b9d83796172eba", null ],
+    [ "movedNode", "structDekiEditor_1_1NodeCanvasEvents.html#a38ca24f70aed04a1fad91c6b2c53786e", null ],
+    [ "moveEndedNode", "structDekiEditor_1_1NodeCanvasEvents.html#a2b256b043fa2c62877995e9a2722cb7f", null ],
+    [ "newX", "structDekiEditor_1_1NodeCanvasEvents.html#a41a40625ca2c37e735e3b8c7f5f81a3b", null ],
+    [ "newY", "structDekiEditor_1_1NodeCanvasEvents.html#a3da2e6aba3995c7df5c4b2f164165e13", null ],
+    [ "node", "structDekiEditor_1_1NodeCanvasEvents.html#a16c1fc8fa3bb2df2dd6dec9caf8ca1f9", null ],
+    [ "nodeActivated", "structDekiEditor_1_1NodeCanvasEvents.html#a71790a4412d1c83919e76970b980b302", null ],
+    [ "nodeClicked", "structDekiEditor_1_1NodeCanvasEvents.html#aaa8de5ec6b880eb0ffdbee0200fa534b", null ],
+    [ "nodeMoveEnded", "structDekiEditor_1_1NodeCanvasEvents.html#a9a9cc746f26e8810d4e8d85a1f4f2a87", null ],
+    [ "nodeMoving", "structDekiEditor_1_1NodeCanvasEvents.html#aa4b5c006a3c66cb9b426b0a7209c53e3", null ],
+    [ "startX", "structDekiEditor_1_1NodeCanvasEvents.html#a54c00254b2def94f83348bf21a86036d", null ],
+    [ "startY", "structDekiEditor_1_1NodeCanvasEvents.html#a180b4a64b50bc97146c62cb772431ee3", null ],
+    [ "toNode", "structDekiEditor_1_1NodeCanvasEvents.html#abca5907b6ada133b3eba98b76c36f987", null ],
+    [ "toPin", "structDekiEditor_1_1NodeCanvasEvents.html#a148215e284018af6ef7d38cd94745c2a", null ]
+];

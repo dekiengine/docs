@@ -1,10 +1,5 @@
 var NAVTREEINDEX1 =
 {
-"guide-sprite-system.html#guide-sprite-system-frame-resolution-flow":[6,2,6],
-"guide-sprite-system.html#guide-sprite-system-framelist-chunk-type-2":[6,2,2,1],
-"guide-sprite-system.html#guide-sprite-system-generated-resolveobjectrefs":[6,2,6,0],
-"guide-sprite-system.html#guide-sprite-system-guid-generation":[6,2,1],
-"guide-sprite-system.html#guide-sprite-system-guid-registration-editor":[6,2,8],
 "guide-sprite-system.html#guide-sprite-system-import-pipeline-textureimporter":[6,2,4],
 "guide-sprite-system.html#guide-sprite-system-key-files":[6,2,11],
 "guide-sprite-system.html#guide-sprite-system-overview":[6,2,0],

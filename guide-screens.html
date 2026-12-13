@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -251,7 +251,7 @@ Previewing</h1>
 </ul>
 <p>Next to it is the screen's pixel format. Play runs at that size and format, and the Scene view draws in it too, so both show what that screen can (a dark gradient bands in RGB565 in both). The Scene view's toolbar has the same picker; a choice in either is the choice for both. The size can change while playing, as if the device's screen changed; the format is fixed until Stop.</p>
 <p>The picker also has e-ink panels: <b>black and white</b>, <b>4 greys</b>, <b>16 greys</b> and <b>black, white and red</b>. The views draw in full colour and show the picture in the panel's inks, ordered-dithered so gradients keep their shape; red is kept for what is clearly red. It is a preview of the look only: the game still draws in colour. The camera's gizmo in the scene view outlines what that screen sees; with no camera, the scene view draws the screen around the origin. The Play view remembers the choice per project.</p>
-<p><span class="tt"><a class="el" href="namespace_deki_editor.html">DekiEditor</a> --render-scenes</span> renders at the active platform's screen in RGB565; <span class="tt">DEKI_RENDER_SIZE=WxH</span> renders another size and <span class="tt">DEKI_RENDER_FORMAT</span> another format. <span class="tt">--export --platform &lt;id&gt;</span> exports for a target other than the active one.</p>
+<p><span class="tt"><a class="el" href="namespaceDekiEditor.html">DekiEditor</a> --render-scenes</span> renders at the active platform's screen in RGB565; <span class="tt">DEKI_RENDER_SIZE=WxH</span> renders another size and <span class="tt">DEKI_RENDER_FORMAT</span> another format. <span class="tt">--export --platform &lt;id&gt;</span> exports for a target other than the active one.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-screens-colour-formats"></a>
 Colour formats</h1>
 <p>Every screen also has its own pixel format: RGB565 on most small panels, full colour on a desktop. Two things follow it.</p>
@@ -268,7 +268,7 @@ Size on the glass</h1>
 <p>A panel cannot report its own size, so the device says: a platform's <span class="tt">screenDiagonalInches</span> (<a href="guide-platforms.html">platforms.md</a>). The build carries it to the device, and a script reads it from the engine:</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
-<th class="markdownTableHeadNone"><span class="tt"><a class="el" href="class_deki_1_1_engine.html" title="Engine singleton: owns the scene system, lifecycle and frame loop.">Deki::Engine</a></span>  </th><th class="markdownTableHeadNone"></th></tr>
+<th class="markdownTableHeadNone"><span class="tt"><a class="el" href="classDeki_1_1Engine.html" title="Engine singleton: owns the scene system, lifecycle and frame loop.">Deki::Engine</a></span>  </th><th class="markdownTableHeadNone"></th></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">GetScreenDiagonalInches()</span>  </td><td class="markdownTableBodyNone">As the platform gives it; 0 when unknown  </td></tr>
 <tr class="markdownTableRowEven">
@@ -279,7 +279,7 @@ Size on the glass</h1>
 <p>The camera does not use it: every screen still shows the camera's ortho height. What changes on a small screen is the layout, which is the scene's to decide.</p>
 <p>With the camera's pixels per meter, one meter of world is <span class="tt">ppm / ppi * 0.0254</span> meters of glass, so a script can tell whether a button comes out big enough to tap (about 9 mm) and lay the screen out differently when it does not.</p>
 <p>The demo's menu is a 4x2 grid on the T-Deck and on a desktop, and a row of tiles twice the size, swiped left and right, on the AMOLED.</p>
-<p>A screen of unknown size (a desktop window, a platform that does not say) reports 0, and a layout should keep its usual form there. The Play view uses the previewed platform's diagonal; a resolution added with Add... can be given one. <span class="tt"><a class="el" href="namespace_deki_editor.html">DekiEditor</a> --render-scenes</span> uses the platform's, and <span class="tt">DEKI_RENDER_INCHES</span> gives another.</p>
+<p>A screen of unknown size (a desktop window, a platform that does not say) reports 0, and a layout should keep its usual form there. The Play view uses the previewed platform's diagonal; a resolution added with Add... can be given one. <span class="tt"><a class="el" href="namespaceDekiEditor.html">DekiEditor</a> --render-scenes</span> uses the platform's, and <span class="tt">DEKI_RENDER_INCHES</span> gives another.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-screens-on-the-device"></a>
 On the device</h1>
 <p>The framebuffer is the display's own size and format, read when the display starts. One build runs on screens of different sizes. A platform's <span class="tt">screenWidth</span>, <span class="tt">screenHeight</span> and <span class="tt">colorFormat</span> are what the editor previews and what the desktop build opens its window as.</p>

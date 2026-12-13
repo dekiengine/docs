@@ -1,0 +1,662 @@
+<!-- HTML header for doxygen 1.18.0 - Deki.
+     Doxygen's own template plus the site's webfonts and the dekiengine.com
+     bar. The $-placeholders and the BEGIN/END comment markers are Doxygen's
+     template language, not commentary. See README.md in this directory. -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Deki: Deki::HostFileSystem Class Reference</title>
+<link rel="icon" href="https://dekiengine.com/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="https://dekiengine.com/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://dekiengine.com/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="deki.css" rel="stylesheet" type="text/css"/>
+<!--DEKI_TAB_SCRIPT-->
+<script type="text/javascript">
+/* The docs have two halves, each with its own tab and sidebar. Set before the
+   page draws, so the sidebar does not flash the other half. deki.css does the
+   rest from this attribute. */
+(function () {
+  var page = location.pathname.split('/').pop();
+  var api = /^(annotated|classes|hierarchy|inherits|functions|namespace|class_|struct_|union_|dir_)|_8h|-members/;
+  document.documentElement.setAttribute('data-deki-tab', api.test(page) ? 'api' : 'manual');
+})();
+</script>
+<!--/DEKI_TAB_SCRIPT-->
+<script type="text/javascript">
+/* Pressing a group in the sidebar opens the page and its list too. The tree is
+   built after load, hence the retries. */
+window.addEventListener('load', function () {
+  var tries = 0;
+  var timer = setInterval(function () {
+    var closed = document.querySelector('#nav-tree-contents .selected .arrowhead.closed');
+    if (closed) {
+      closed.closest('a').click();
+    }
+    if (closed || ++tries > 30) {
+      clearInterval(timer);
+    }
+  }, 100);
+});
+</script>
+</head>
+<body>
+<div class="deki-bar">
+  <a class="deki-brand" href="https://dekiengine.com/" aria-label="Deki">
+    <!-- The Deki icon and wordmark, as on the site (deki-web/layouts/partials/deki-logo.html),
+         from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
+         every link here loads a whole page. -->
+    <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
+    <svg class="deki-wordmark" aria-hidden="true" focusable="false" viewBox="-4 -4 298.0 78.9"><g transform="translate(0.00 58.08) skewX(-10)"><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(8.80 8.80)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.92 7.92)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.04 7.04)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(6.16 6.16)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(5.28 5.28)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(4.40 4.40)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(3.52 3.52)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(2.64 2.64)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(1.76 1.76)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(0.88 0.88)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" fill="#E8E6E1"/></g></svg>
+  </a>
+  <span class="deki-bar-tag">docs</span>
+  <div class="deki-tabs">
+    <a class="deki-tab deki-tab-manual" href="index.html"><span class="deki-nav-label">manual</span></a>
+    <a class="deki-tab deki-tab-api" href="annotated.html"><span class="deki-nav-label">api reference</span></a>
+  </div>
+  <div class="deki-bar-links">
+    <a href="https://dekiengine.com/engine/"><span class="deki-nav-label">engine</span></a>
+    <a href="https://dekiengine.com/packages/"><span class="deki-nav-label">packages</span></a>
+    <a href="https://dekiengine.com/blog/"><span class="deki-nav-label">blog</span></a>
+    <span class="deki-bar-sep"></span>
+    <a class="deki-chip deki-chip-icon" aria-label="GitHub" title="GitHub" href="https://github.com/orgs/dekiengine/repositories" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>github</span></a>
+    <a class="deki-chip deki-chip-icon" aria-label="Discord" title="Discord" href="https://dekiengine.com/discord" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span>discord</span></a>
+    <a class="deki-chip deki-chip-icon" aria-label="Donate" title="Donate" href="https://dekiengine.com/donate/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5 3.9 12.4a4.8 4.8 0 0 1 0-6.8 4.8 4.8 0 0 1 6.8 0l1.3 1.3 1.3-1.3a4.8 4.8 0 0 1 6.8 0 4.8 4.8 0 0 1 0 6.8Z"/></svg><span>donate</span></a>
+    <a class="deki-chip deki-chip-solid" href="https://dekiengine.com/engine/#download"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg><span>download</span></a>
+    <details class="deki-lang"><summary aria-label="Language: English"><span class="deki-nav-label">English</span></summary><div class="deki-lang-menu"><a href="index.html" data-deki-root="" hreflang="en" lang="en" aria-current="true">English</a><a href="ja/index.html" data-deki-root="ja/" hreflang="ja" lang="ja">日本語</a><a href="zh/index.html" data-deki-root="zh/" hreflang="zh" lang="zh">简体中文</a><a href="ko/index.html" data-deki-root="ko/" hreflang="ko" lang="ko">한국어</a></div></details>
+    <script>(function () {
+      var page = location.pathname.split('/').pop() || 'index.html';
+      if (!/^(index|pages|engine-core|settings|guide-[a-z0-9-]+)\.html$/.test(page)) return;
+      document.querySelectorAll('[data-deki-root]').forEach(function (a) {
+        a.href = a.getAttribute('data-deki-root') + page + location.hash;
+      });
+    })();</script>
+  </div>
+</div>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
+   </div>
+   <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classDeki_1_1HostFileSystem.html','','classDeki_1_1HostFileSystem-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="classDeki_1_1HostFileSystem-members.html">List of all members</a>  </div>
+  <div class="headertitle"><div class="title">Deki::HostFileSystem Class Reference</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>The file system of a game that runs as a program on an operating system.  
+ <a href="#details">More...</a></p>
+
+<p><code>#include &lt;deki/providers/HostFileSystem.h&gt;</code></p>
+
+<p>Inherits <a class="el" href="classDeki_1_1IFileSystem.html">Deki::IFileSystem</a>.</p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:a7db2e63251c06cbde08c92fa6d288afe" id="r_a7db2e63251c06cbde08c92fa6d288afe"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7db2e63251c06cbde08c92fa6d288afe">HostFileSystem</a> ()</td></tr>
+<tr class="memitem:a69417ecb8ef5a24ac169c2abecfd2802" id="r_a69417ecb8ef5a24ac169c2abecfd2802"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a69417ecb8ef5a24ac169c2abecfd2802">~HostFileSystem</a> ()</td></tr>
+<tr class="memitem:a3f894bb66c72a04d84bdb07342cf660b" id="r_a3f894bb66c72a04d84bdb07342cf660b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3f894bb66c72a04d84bdb07342cf660b">CloseFile</a> (<a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a> handle) override</td></tr>
+<tr class="memitem:a3f4b338b94130b07e0a7507aa4d8d6c9" id="r_a3f4b338b94130b07e0a7507aa4d8d6c9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3f4b338b94130b07e0a7507aa4d8d6c9">ConvertPath</a> (const char *virtualPath, char *outBuffer, size_t bufferSize) override</td></tr>
+<tr class="memdesc:a3f4b338b94130b07e0a7507aa4d8d6c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns a virtual path (such as "S:/assets/texture.bin") into this platform's path.  <br /></td></tr>
+<tr class="memitem:ac4b681e6e74b8858f0a24db517158edd" id="r_ac4b681e6e74b8858f0a24db517158edd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac4b681e6e74b8858f0a24db517158edd">FileExists</a> (const char *path) override</td></tr>
+<tr class="memitem:ab78e8925cd151b057d00a3f5d453e390" id="r_ab78e8925cd151b057d00a3f5d453e390"><td class="memItemLeft">long&#160;</td><td class="memItemRight"><a class="el" href="#ab78e8925cd151b057d00a3f5d453e390">GetFileSize</a> (<a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a> handle) override</td></tr>
+<tr class="memdesc:ab78e8925cd151b057d00a3f5d453e390"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size in bytes, or -1 on error.  <br /></td></tr>
+<tr class="memitem:a1f6352e375248791d8be2557b2b64e58" id="r_a1f6352e375248791d8be2557b2b64e58"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1f6352e375248791d8be2557b2b64e58">Initialize</a> () override</td></tr>
+<tr class="memdesc:a1f6352e375248791d8be2557b2b64e58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns false on failure.  <br /></td></tr>
+<tr class="memitem:a8b545cd84910aa7b299c5a2583417235" id="r_a8b545cd84910aa7b299c5a2583417235"><td class="memItemLeft"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8b545cd84910aa7b299c5a2583417235">OpenFile</a> (const char *path, <a class="el" href="classDeki_1_1IFileSystem.html#ae6cae7efb7875e764bc460c465eafa2a">OpenMode</a> mode) override</td></tr>
+<tr class="memdesc:a8b545cd84910aa7b299c5a2583417235"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens <span class="tt">path</span> (in this filesystem's format). Returns nullptr on failure.  <br /></td></tr>
+<tr class="memitem:aa21a675c9c0c13592dc983cab8a05c31" id="r_aa21a675c9c0c13592dc983cab8a05c31"><td class="memItemLeft">size_t&#160;</td><td class="memItemRight"><a class="el" href="#aa21a675c9c0c13592dc983cab8a05c31">ReadFile</a> (<a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a> handle, void *buffer, size_t size) override</td></tr>
+<tr class="memdesc:aa21a675c9c0c13592dc983cab8a05c31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads up to <span class="tt">size</span> bytes. Returns the number read.  <br /></td></tr>
+<tr class="memitem:a41d3ab9a90c19aae89390e0507b6d9f0" id="r_a41d3ab9a90c19aae89390e0507b6d9f0"><td class="memItemLeft">long&#160;</td><td class="memItemRight"><a class="el" href="#a41d3ab9a90c19aae89390e0507b6d9f0">SeekFile</a> (<a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a> handle, long offset, <a class="el" href="classDeki_1_1IFileSystem.html#abd373c8f7fc08875c145c79c86a19cf8">SeekOrigin</a> origin) override</td></tr>
+<tr class="memdesc:a41d3ab9a90c19aae89390e0507b6d9f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the new position, or -1 on error.  <br /></td></tr>
+<tr class="memitem:aa60e22a779f44f2579e9dbdde805f94f" id="r_aa60e22a779f44f2579e9dbdde805f94f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa60e22a779f44f2579e9dbdde805f94f">Shutdown</a> () override</td></tr>
+<tr class="memitem:acf0d3620cd1fc2623d28da8c27208674" id="r_acf0d3620cd1fc2623d28da8c27208674"><td class="memItemLeft">long&#160;</td><td class="memItemRight"><a class="el" href="#acf0d3620cd1fc2623d28da8c27208674">TellFile</a> (<a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a> handle) override</td></tr>
+<tr class="memdesc:acf0d3620cd1fc2623d28da8c27208674"><td class="mdescLeft">&#160;</td><td class="mdescRight">Current position, or -1 on error.  <br /></td></tr>
+<tr class="memitem:a785254fe74e99bcd872e1dc03ef60e72" id="r_a785254fe74e99bcd872e1dc03ef60e72"><td class="memItemLeft">size_t&#160;</td><td class="memItemRight"><a class="el" href="#a785254fe74e99bcd872e1dc03ef60e72">WriteFile</a> (<a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a> handle, const void *buffer, size_t size) override</td></tr>
+<tr class="memdesc:a785254fe74e99bcd872e1dc03ef60e72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes <span class="tt">size</span> bytes. Returns the number written.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classDeki_1_1IFileSystem"><td colspan="2">Public Member Functions inherited from <a class="el" href="classDeki_1_1IFileSystem.html">Deki::IFileSystem</a></td></tr>
+<tr class="memitem:a85334c47ec33cfaf8dd9b0564a562365 pub_methods_classDeki_1_1IFileSystem" id="r_a85334c47ec33cfaf8dd9b0564a562365"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="classDeki_1_1IFileSystem.html#a85334c47ec33cfaf8dd9b0564a562365">~IFileSystem</a> ()=default</td></tr>
+<tr class="memitem:a410472d6f31d02f7f9dd8cc5d3779a72 pub_methods_classDeki_1_1IFileSystem" id="r_a410472d6f31d02f7f9dd8cc5d3779a72"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="classDeki_1_1IFileSystem.html#a410472d6f31d02f7f9dd8cc5d3779a72">IsStorageMode</a> () const</td></tr>
+<tr class="memdesc:a410472d6f31d02f7f9dd8cc5d3779a72 pub_methods_classDeki_1_1IFileSystem"><td class="mdescLeft">&#160;</td><td class="mdescRight">True while USB mass storage is active.  <br /></td></tr>
+<tr class="memitem:a332e8ff511f7142a78d988a047b4fe31 pub_methods_classDeki_1_1IFileSystem" id="r_a332e8ff511f7142a78d988a047b4fe31"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="classDeki_1_1IFileSystem.html#a332e8ff511f7142a78d988a047b4fe31">SetStorageMode</a> (bool enabled)</td></tr>
+<tr class="memdesc:a332e8ff511f7142a78d988a047b4fe31 pub_methods_classDeki_1_1IFileSystem"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enters or leaves USB mass storage mode, used to deploy assets.  <br /></td></tr>
+<tr class="memitem:a8e80bf18ecefa5857bdda7963ff2a158 pub_methods_classDeki_1_1IFileSystem" id="r_a8e80bf18ecefa5857bdda7963ff2a158"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="classDeki_1_1IFileSystem.html#a8e80bf18ecefa5857bdda7963ff2a158">SupportsStorageMode</a> () const</td></tr>
+<tr class="memdesc:a8e80bf18ecefa5857bdda7963ff2a158 pub_methods_classDeki_1_1IFileSystem"><td class="mdescLeft">&#160;</td><td class="mdescRight">True when the storage can be exposed as a USB drive (mass storage).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pub_types_classDeki_1_1IFileSystem"><td colspan="2">Public Types inherited from <a class="el" href="classDeki_1_1IFileSystem.html">Deki::IFileSystem</a></td></tr>
+<tr class="memitem:acb7aa217bb3220eaf59deb061a60122b pub_types_classDeki_1_1IFileSystem" id="r_acb7aa217bb3220eaf59deb061a60122b"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a> = void*</td></tr>
+<tr class="memdesc:acb7aa217bb3220eaf59deb061a60122b pub_types_classDeki_1_1IFileSystem"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opaque; each implementation decides what it points to.  <br /></td></tr>
+<tr class="memitem:ae6cae7efb7875e764bc460c465eafa2a pub_types_classDeki_1_1IFileSystem" id="r_ae6cae7efb7875e764bc460c465eafa2a"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="classDeki_1_1IFileSystem.html#ae6cae7efb7875e764bc460c465eafa2a">OpenMode</a> { <a class="el" href="classDeki_1_1IFileSystem.html#ae6cae7efb7875e764bc460c465eafa2aa087df96b394ba2f8b205fa9452fe2473">ReadBinary</a>
+, <a class="el" href="classDeki_1_1IFileSystem.html#ae6cae7efb7875e764bc460c465eafa2aaf3de1e6f327fc28e955c698773c74045">WriteBinary</a>
+, <a class="el" href="classDeki_1_1IFileSystem.html#ae6cae7efb7875e764bc460c465eafa2aa7ee329a9e87666c61690713c44aac54d">ReadText</a>
+, <a class="el" href="classDeki_1_1IFileSystem.html#ae6cae7efb7875e764bc460c465eafa2aa9fafe29facddc25b6579c4c5e29af7fb">WriteText</a>
+ }</td></tr>
+<tr class="memitem:abd373c8f7fc08875c145c79c86a19cf8 pub_types_classDeki_1_1IFileSystem" id="r_abd373c8f7fc08875c145c79c86a19cf8"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="classDeki_1_1IFileSystem.html#abd373c8f7fc08875c145c79c86a19cf8">SeekOrigin</a> { <a class="el" href="classDeki_1_1IFileSystem.html#abd373c8f7fc08875c145c79c86a19cf8a1a06729125544cab7cee73195fc044f0">Begin</a>
+, <a class="el" href="classDeki_1_1IFileSystem.html#abd373c8f7fc08875c145c79c86a19cf8a222a267cc5778206b253be35ee3ddab5">Current</a>
+, <a class="el" href="classDeki_1_1IFileSystem.html#abd373c8f7fc08875c145c79c86a19cf8a87557f11575c0ad78e4e28abedc13b6e">End</a>
+ }</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>The file system of a game that runs as a program on an operating system. </p>
+<p>For the desktop build and Linux handhelds, on the C standard library. Maps the device's virtual mounts to folders beside the program, on Windows, Linux and macOS alike. The hosted entry (src/hosted/HostedMain.cpp) sets it before the engine starts.</p>
+<p>F:/ is the board's flash, as on a device: the game's data (the build's export, in ./flash/) is read and never written, and the files the game writes go to ./userdata/, read from there when the game's data has no file of that name. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a7db2e63251c06cbde08c92fa6d288afe" name="a7db2e63251c06cbde08c92fa6d288afe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7db2e63251c06cbde08c92fa6d288afe">&#9670;&#160;</a></span>HostFileSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Deki::HostFileSystem::HostFileSystem </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a69417ecb8ef5a24ac169c2abecfd2802" name="a69417ecb8ef5a24ac169c2abecfd2802"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69417ecb8ef5a24ac169c2abecfd2802">&#9670;&#160;</a></span>~HostFileSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual Deki::HostFileSystem::~HostFileSystem </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a3f894bb66c72a04d84bdb07342cf660b" name="a3f894bb66c72a04d84bdb07342cf660b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f894bb66c72a04d84bdb07342cf660b">&#9670;&#160;</a></span>CloseFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::HostFileSystem::CloseFile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#a863db296fdd82ecb490fd1000b2077a5">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="a3f4b338b94130b07e0a7507aa4d8d6c9" name="a3f4b338b94130b07e0a7507aa4d8d6c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f4b338b94130b07e0a7507aa4d8d6c9">&#9670;&#160;</a></span>ConvertPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::HostFileSystem::ConvertPath </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>virtualPath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>bufferSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Turns a virtual path (such as "S:/assets/texture.bin") into this platform's path. </p>
+<p>Returns false when <span class="tt">outBuffer</span> is too small. </p>
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#a16c5bbbcd6a2a3f2efa643ab14a5ada2">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="ac4b681e6e74b8858f0a24db517158edd" name="ac4b681e6e74b8858f0a24db517158edd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4b681e6e74b8858f0a24db517158edd">&#9670;&#160;</a></span>FileExists()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::HostFileSystem::FileExists </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#ae75a6a43dfa375d9bdd834845302c012">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="ab78e8925cd151b057d00a3f5d453e390" name="ab78e8925cd151b057d00a3f5d453e390"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab78e8925cd151b057d00a3f5d453e390">&#9670;&#160;</a></span>GetFileSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">long Deki::HostFileSystem::GetFileSize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Size in bytes, or -1 on error. </p>
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#a93f3b8e2eb7f2a897856c4ccdb6b34a0">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="a1f6352e375248791d8be2557b2b64e58" name="a1f6352e375248791d8be2557b2b64e58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f6352e375248791d8be2557b2b64e58">&#9670;&#160;</a></span>Initialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::HostFileSystem::Initialize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns false on failure. </p>
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#a6fcce5f43f43a6a66a49e53592e18562">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="a8b545cd84910aa7b299c5a2583417235" name="a8b545cd84910aa7b299c5a2583417235"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b545cd84910aa7b299c5a2583417235">&#9670;&#160;</a></span>OpenFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a> Deki::HostFileSystem::OpenFile </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IFileSystem.html#ae6cae7efb7875e764bc460c465eafa2a">OpenMode</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Opens <span class="tt">path</span> (in this filesystem's format). Returns nullptr on failure. </p>
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#aaff0192aeaedbdb879bc35933d3e57ec">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="aa21a675c9c0c13592dc983cab8a05c31" name="aa21a675c9c0c13592dc983cab8a05c31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa21a675c9c0c13592dc983cab8a05c31">&#9670;&#160;</a></span>ReadFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t Deki::HostFileSystem::ReadFile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a></td>          <td class="paramname"><span class="paramname"><em>handle</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads up to <span class="tt">size</span> bytes. Returns the number read. </p>
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#a72e2dba96a5299f19526cb6a5c42875d">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="a41d3ab9a90c19aae89390e0507b6d9f0" name="a41d3ab9a90c19aae89390e0507b6d9f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41d3ab9a90c19aae89390e0507b6d9f0">&#9670;&#160;</a></span>SeekFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">long Deki::HostFileSystem::SeekFile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a></td>          <td class="paramname"><span class="paramname"><em>handle</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IFileSystem.html#abd373c8f7fc08875c145c79c86a19cf8">SeekOrigin</a></td>          <td class="paramname"><span class="paramname"><em>origin</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the new position, or -1 on error. </p>
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#acd039dcb135f9a68f57ab10c752b8767">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="aa60e22a779f44f2579e9dbdde805f94f" name="aa60e22a779f44f2579e9dbdde805f94f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa60e22a779f44f2579e9dbdde805f94f">&#9670;&#160;</a></span>Shutdown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::HostFileSystem::Shutdown </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#a148219fea1e320b1b97821d5d9cae341">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="acf0d3620cd1fc2623d28da8c27208674" name="acf0d3620cd1fc2623d28da8c27208674"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf0d3620cd1fc2623d28da8c27208674">&#9670;&#160;</a></span>TellFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">long Deki::HostFileSystem::TellFile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Current position, or -1 on error. </p>
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#a1b8cef691c0dfbb8b729ef38151170d6">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<a id="a785254fe74e99bcd872e1dc03ef60e72" name="a785254fe74e99bcd872e1dc03ef60e72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a785254fe74e99bcd872e1dc03ef60e72">&#9670;&#160;</a></span>WriteFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t Deki::HostFileSystem::WriteFile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IFileSystem.html#acb7aa217bb3220eaf59deb061a60122b">FileHandle</a></td>          <td class="paramname"><span class="paramname"><em>handle</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes <span class="tt">size</span> bytes. Returns the number written. </p>
+
+<p>Implements <a class="el" href="classDeki_1_1IFileSystem.html#ab7d6b2386ab5c1ca8b9c1034b1683139">Deki::IFileSystem</a>.</p>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>deki-engine/include/deki/providers/<a class="el" href="HostFileSystem_8h.html">HostFileSystem.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceDeki.html">Deki</a></li><li class="navelem"><a href="classDeki_1_1HostFileSystem.html">HostFileSystem</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

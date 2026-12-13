@@ -1,0 +1,1694 @@
+<!-- HTML header for doxygen 1.18.0 - Deki.
+     Doxygen's own template plus the site's webfonts and the dekiengine.com
+     bar. The $-placeholders and the BEGIN/END comment markers are Doxygen's
+     template language, not commentary. See README.md in this directory. -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Deki: Deki::Engine Class Reference</title>
+<link rel="icon" href="https://dekiengine.com/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="https://dekiengine.com/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://dekiengine.com/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="deki.css" rel="stylesheet" type="text/css"/>
+<!--DEKI_TAB_SCRIPT-->
+<script type="text/javascript">
+/* The docs have two halves, each with its own tab and sidebar. Set before the
+   page draws, so the sidebar does not flash the other half. deki.css does the
+   rest from this attribute. */
+(function () {
+  var page = location.pathname.split('/').pop();
+  var api = /^(annotated|classes|hierarchy|inherits|functions|namespace|class_|struct_|union_|dir_)|_8h|-members/;
+  document.documentElement.setAttribute('data-deki-tab', api.test(page) ? 'api' : 'manual');
+})();
+</script>
+<!--/DEKI_TAB_SCRIPT-->
+<script type="text/javascript">
+/* Pressing a group in the sidebar opens the page and its list too. The tree is
+   built after load, hence the retries. */
+window.addEventListener('load', function () {
+  var tries = 0;
+  var timer = setInterval(function () {
+    var closed = document.querySelector('#nav-tree-contents .selected .arrowhead.closed');
+    if (closed) {
+      closed.closest('a').click();
+    }
+    if (closed || ++tries > 30) {
+      clearInterval(timer);
+    }
+  }, 100);
+});
+</script>
+</head>
+<body>
+<div class="deki-bar">
+  <a class="deki-brand" href="https://dekiengine.com/" aria-label="Deki">
+    <!-- The Deki icon and wordmark, as on the site (deki-web/layouts/partials/deki-logo.html),
+         from deki-brand's icon/deki-icon.svg and logo/deki-wordmark-on-dark.svg. It stays still:
+         every link here loads a whole page. -->
+    <svg class="deki-icon" aria-hidden="true" focusable="false" viewBox="6 4 94 94"><g><path d="M20 16 L44 34 L68 34 L92 16 L92 94 L20 94 Z M14 10 L38 28 L44 34 L20 16 Z M38 28 L62 28 L68 34 L44 34 Z M62 28 L86 10 L92 16 L68 34 Z M92 16 L92 94 L86 88 L86 10 Z M92 94 L20 94 L14 88 L86 88 Z M14 88 L14 10 L20 16 L20 94 Z" fill="#2B85C4" stroke="#2B85C4" stroke-width="6" stroke-linejoin="round"/><path d="M14 10 L38 28 H62 L86 10 V88 H14 Z" fill="#3BC3FF" stroke="#3BC3FF" stroke-width="6" stroke-linejoin="round"/><path d="M26 40 H74 Q78 40 78 44 V72 Q78 76 74 76 H26 Q22 76 22 72 V44 Q22 40 26 40 Z" fill="#0A0B0D"/><path d="M34 48 h8 v16 h-8 Z M58 48 h8 v16 h-8 Z" fill="#3BC3FF" fill-rule="evenodd"/></g></svg>
+    <svg class="deki-wordmark" aria-hidden="true" focusable="false" viewBox="-4 -4 298.0 78.9"><g transform="translate(0.00 58.08) skewX(-10)"><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(8.80 8.80)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.92 7.92)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(7.04 7.04)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(6.16 6.16)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(5.28 5.28)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(4.40 4.40)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(3.52 3.52)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(2.64 2.64)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(1.76 1.76)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" transform="translate(0.88 0.88)" fill="#2B85C4"/><path d="M68.24 -29.44Q68.24 -20.56 64.24 -13.92Q60.24 -7.28 52.24 -3.64Q44.24 0.0 32.56 0.0Q25.44 0.0 18.080000000000002 0.0Q10.72 0.0 3.2 -0.08Q3.84 -15.84 3.84 -29.44Q3.84 -43.2 3.2 -58.160000000000004Q12.72 -58.96 28.8 -58.96Q43.84 -58.96 52.56 -55.32Q61.28 -51.68 64.75999999999999 -45.24Q68.24 -38.800000000000004 68.24 -29.44ZM34.800000000000004 -15.92Q42.24 -15.92 44.72 -19.52Q47.2 -23.12 47.2 -29.44Q47.2 -35.52 44.6 -39.28Q42.0 -43.04 34.800000000000004 -43.04Q27.04 -43.04 23.2 -42.56V-15.92Z M93.52 -14.64Q123.92 -14.8 137.6 -15.52Q137.04 -12.24 136.92000000000002 -8.76Q136.8 -5.28 136.8 0.0H74.64Q75.28 -15.52 75.28 -29.04Q75.28 -42.56 74.64 -58.08H136.8V-43.6H93.52V-35.92Q97.36 -35.84 104.88 -35.84Q117.6 -35.84 131.2 -36.32V-22.56Q117.6 -23.04 104.88 -23.04Q97.36 -23.04 93.52 -22.96Z M185.76000000000002 0.0Q182.0 -6.8 173.28000000000003 -20.8L163.92000000000002 -11.52V0.0H144.0Q144.64000000000001 -15.52 144.64000000000001 -29.04Q144.64000000000001 -42.56 144.0 -58.08H163.92000000000002V-34.64Q178.64000000000001 -49.2 184.88 -58.08H210.8L185.60000000000002 -33.12Q191.20000000000002 -25.28 198.20000000000002 -16.080000000000002Q205.20000000000002 -6.88 210.88 0.0Z M263.76 -42.160000000000004Q254.24 -42.64 249.68 -42.72V-15.36Q254.32000000000002 -15.44 263.76 -15.92V0.0H217.28V-15.92Q226.48000000000002 -15.44 231.28 -15.36V-42.72Q226.48000000000002 -42.64 217.28 -42.160000000000004V-58.08H263.76Z" fill="#E8E6E1"/></g></svg>
+  </a>
+  <span class="deki-bar-tag">docs</span>
+  <div class="deki-tabs">
+    <a class="deki-tab deki-tab-manual" href="index.html"><span class="deki-nav-label">manual</span></a>
+    <a class="deki-tab deki-tab-api" href="annotated.html"><span class="deki-nav-label">api reference</span></a>
+  </div>
+  <div class="deki-bar-links">
+    <a href="https://dekiengine.com/engine/"><span class="deki-nav-label">engine</span></a>
+    <a href="https://dekiengine.com/packages/"><span class="deki-nav-label">packages</span></a>
+    <a href="https://dekiengine.com/blog/"><span class="deki-nav-label">blog</span></a>
+    <span class="deki-bar-sep"></span>
+    <a class="deki-chip deki-chip-icon" aria-label="GitHub" title="GitHub" href="https://github.com/orgs/dekiengine/repositories" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>github</span></a>
+    <a class="deki-chip deki-chip-icon" aria-label="Discord" title="Discord" href="https://dekiengine.com/discord" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span>discord</span></a>
+    <a class="deki-chip deki-chip-icon" aria-label="Donate" title="Donate" href="https://dekiengine.com/donate/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5 3.9 12.4a4.8 4.8 0 0 1 0-6.8 4.8 4.8 0 0 1 6.8 0l1.3 1.3 1.3-1.3a4.8 4.8 0 0 1 6.8 0 4.8 4.8 0 0 1 0 6.8Z"/></svg><span>donate</span></a>
+    <a class="deki-chip deki-chip-solid" href="https://dekiengine.com/engine/#download"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg><span>download</span></a>
+    <details class="deki-lang"><summary aria-label="Language: English"><span class="deki-nav-label">English</span></summary><div class="deki-lang-menu"><a href="index.html" data-deki-root="" hreflang="en" lang="en" aria-current="true">English</a><a href="ja/index.html" data-deki-root="ja/" hreflang="ja" lang="ja">日本語</a><a href="zh/index.html" data-deki-root="zh/" hreflang="zh" lang="zh">简体中文</a><a href="ko/index.html" data-deki-root="ko/" hreflang="ko" lang="ko">한국어</a></div></details>
+    <script>(function () {
+      var page = location.pathname.split('/').pop() || 'index.html';
+      if (!/^(index|pages|engine-core|settings|guide-[a-z0-9-]+)\.html$/.test(page)) return;
+      document.querySelectorAll('[data-deki-root]').forEach(function (a) {
+        a.href = a.getAttribute('data-deki-root') + page + location.hash;
+      });
+    })();</script>
+  </div>
+</div>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
+   </div>
+   <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Search" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classDeki_1_1Engine.html','','classDeki_1_1Engine-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="classDeki_1_1Engine-members.html">List of all members</a>  </div>
+  <div class="headertitle"><div class="title">Deki::Engine Class Reference</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="classDeki_1_1Engine.html" title="Engine singleton: owns the scene system, lifecycle and frame loop.">Engine</a> singleton: owns the scene system, lifecycle and frame loop.  
+ <a href="#details">More...</a></p>
+
+<p><code>#include &lt;deki/Engine.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:FrameTimings" id="r_FrameTimings"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structDeki_1_1Engine_1_1FrameTimings.html">FrameTimings</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How long the parts of a frame took, in milliseconds of the engine's clock: update (input, lifecycle, update callbacks), render and present.  <a href="structDeki_1_1Engine_1_1FrameTimings.html#details">More...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:a8cec9f89c015309b85a9698b139feb25" id="r_a8cec9f89c015309b85a9698b139feb25"><td class="memItemLeft"><a class="el" href="classDeki_1_1Scene.html">Scene</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a8cec9f89c015309b85a9698b139feb25">CreateScene</a> ()</td></tr>
+<tr class="memdesc:a8cec9f89c015309b85a9698b139feb25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an empty scene.  <br /></td></tr>
+<tr class="memitem:accb0a91ea26debde81aec24438e49103" id="r_accb0a91ea26debde81aec24438e49103"><td class="memItemLeft"><a class="el" href="classDeki_1_1IDisplay.html">IDisplay</a> *&#160;</td><td class="memItemRight"><a class="el" href="#accb0a91ea26debde81aec24438e49103">GetDisplay</a> () const</td></tr>
+<tr class="memdesc:accb0a91ea26debde81aec24438e49103"><td class="mdescLeft">&#160;</td><td class="mdescRight">The active display, set by a display package through <a class="el" href="#ad279c4f1cc4adbd134b1cf2481a9dc97" title="Registers the active display; SDL3Display, LovyanGFXDisplay, EditorDisplay and the like call it when ...">SetDisplay()</a>, or nullptr when none is loaded.  <br /></td></tr>
+<tr class="memitem:a2a52f35697745b4c24f4e0404883ffa6" id="r_a2a52f35697745b4c24f4e0404883ffa6"><td class="memItemLeft">const std::string &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a2a52f35697745b4c24f4e0404883ffa6">GetDisplayName</a> () const</td></tr>
+<tr class="memdesc:a2a52f35697745b4c24f4e0404883ffa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Display name set by the registering package, such as "SDL3".  <br /></td></tr>
+<tr class="memitem:a314836fb4b16ba5c849505caa9587862" id="r_a314836fb4b16ba5c849505caa9587862"><td class="memItemLeft">const uint8_t *&#160;</td><td class="memItemRight"><a class="el" href="#a314836fb4b16ba5c849505caa9587862">GetFrameBuffer</a> () const</td></tr>
+<tr class="memitem:ab693e04a66f7286b1d1220bb8266d2fc" id="r_ab693e04a66f7286b1d1220bb8266d2fc"><td class="memItemLeft"><a class="el" href="namespaceDeki.html#adf997e436efe620d60266910d8f63061">ColorFormat</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab693e04a66f7286b1d1220bb8266d2fc">GetFrameBufferFormat</a> () const</td></tr>
+<tr class="memitem:a018d7839bb8fa8506ddacbc15470cae0" id="r_a018d7839bb8fa8506ddacbc15470cae0"><td class="memItemLeft">const <a class="el" href="structDeki_1_1EngineHost.html">EngineHost</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a018d7839bb8fa8506ddacbc15470cae0">GetHost</a> () const</td></tr>
+<tr class="memitem:a1892f185237202e4378ff8b16f7d8143" id="r_a1892f185237202e4378ff8b16f7d8143"><td class="memItemLeft"><a class="el" href="classDeki_1_1IInputSystem.html">IInputSystem</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1892f185237202e4378ff8b16f7d8143">GetInputSystem</a> () const</td></tr>
+<tr class="memdesc:a1892f185237202e4378ff8b16f7d8143"><td class="mdescLeft">&#160;</td><td class="mdescRight">The input system, or nullptr when no input package is loaded.  <br /></td></tr>
+<tr class="memitem:a8b085d607962f132ddd1245b34579208" id="r_a8b085d607962f132ddd1245b34579208"><td class="memItemLeft"><a class="el" href="structDeki_1_1Engine_1_1FrameTimings.html">FrameTimings</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8b085d607962f132ddd1245b34579208">GetLastFrameTimings</a> () const</td></tr>
+<tr class="memdesc:a8b085d607962f132ddd1245b34579208"><td class="mdescLeft">&#160;</td><td class="mdescRight">How long the parts of the last frame took: see <a class="el" href="structDeki_1_1Engine_1_1FrameTimings.html" title="How long the parts of a frame took, in milliseconds of the engine&#39;s clock: update (input,...">FrameTimings</a>.  <br /></td></tr>
+<tr class="memitem:afb485efe31d0e4421a86b51f8f425b36" id="r_afb485efe31d0e4421a86b51f8f425b36"><td class="memItemLeft">LifecycleManager *&#160;</td><td class="memItemRight"><a class="el" href="#afb485efe31d0e4421a86b51f8f425b36">GetLifecycleManager</a> () const</td></tr>
+<tr class="memitem:a0c0282b5c9f63892c2f16575cb73fab0" id="r_a0c0282b5c9f63892c2f16575cb73fab0"><td class="memItemLeft"><a class="el" href="classDeki_1_1IRenderSystem.html">IRenderSystem</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a0c0282b5c9f63892c2f16575cb73fab0">GetRenderer</a> () const</td></tr>
+<tr class="memdesc:a0c0282b5c9f63892c2f16575cb73fab0"><td class="mdescLeft">&#160;</td><td class="mdescRight">The installed render system.  <br /></td></tr>
+<tr class="memitem:a1fef725b08eabb29fe8964c923ebcbee" id="r_a1fef725b08eabb29fe8964c923ebcbee"><td class="memItemLeft"><a class="el" href="classDeki_1_1IRenderSystem.html">IRenderSystem</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1fef725b08eabb29fe8964c923ebcbee">GetRenderSystem</a> () const</td></tr>
+<tr class="memdesc:a1fef725b08eabb29fe8964c923ebcbee"><td class="mdescLeft">&#160;</td><td class="mdescRight">The render system, or nullptr when no rendering package is loaded.  <br /></td></tr>
+<tr class="memitem:ac1ee76a4d0401819bfdf362fa3a3d785" id="r_ac1ee76a4d0401819bfdf362fa3a3d785"><td class="memItemLeft"><a class="el" href="classDeki_1_1Scene.html">Scene</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ac1ee76a4d0401819bfdf362fa3a3d785">GetRootScene</a> () const</td></tr>
+<tr class="memdesc:ac1ee76a4d0401819bfdf362fa3a3d785"><td class="mdescLeft">&#160;</td><td class="mdescRight">The root scene, or nullptr when none is set.  <br /></td></tr>
+<tr class="memitem:ac4a6702a2e457370a8a04c499588db0e" id="r_ac4a6702a2e457370a8a04c499588db0e"><td class="memItemLeft"><a class="el" href="classDeki_1_1SceneSystem.html">SceneSystem</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac4a6702a2e457370a8a04c499588db0e">GetSceneSystem</a> () const</td></tr>
+<tr class="memitem:a581bf297386333c4cc558e18bdcd876b" id="r_a581bf297386333c4cc558e18bdcd876b"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a581bf297386333c4cc558e18bdcd876b">GetScreenDiagonalInches</a> () const</td></tr>
+<tr class="memdesc:a581bf297386333c4cc558e18bdcd876b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The screen's diagonal in inches, 0 when unknown.  <br /></td></tr>
+<tr class="memitem:af02796b9de90366c6f7a43bd5b24ef3b" id="r_af02796b9de90366c6f7a43bd5b24ef3b"><td class="memItemLeft">int32_t&#160;</td><td class="memItemRight"><a class="el" href="#af02796b9de90366c6f7a43bd5b24ef3b">GetScreenHeight</a> () const</td></tr>
+<tr class="memitem:a924c4f66f82b74d632317c53e4ad2f72" id="r_a924c4f66f82b74d632317c53e4ad2f72"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a924c4f66f82b74d632317c53e4ad2f72">GetScreenHeightMeters</a> () const</td></tr>
+<tr class="memitem:a5417442513b5482aa479d6cfcead40d9" id="r_a5417442513b5482aa479d6cfcead40d9"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a5417442513b5482aa479d6cfcead40d9">GetScreenPixelsPerInch</a> () const</td></tr>
+<tr class="memdesc:a5417442513b5482aa479d6cfcead40d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pixels per inch of the screen at its current size, 0 when its diagonal or size is unknown.  <br /></td></tr>
+<tr class="memitem:a653a48b6ad469d3f3532ed10844fad39" id="r_a653a48b6ad469d3f3532ed10844fad39"><td class="memItemLeft">int32_t&#160;</td><td class="memItemRight"><a class="el" href="#a653a48b6ad469d3f3532ed10844fad39">GetScreenWidth</a> () const</td></tr>
+<tr class="memitem:ab14ae69910c913041659ab39812921b8" id="r_ab14ae69910c913041659ab39812921b8"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ab14ae69910c913041659ab39812921b8">GetScreenWidthMeters</a> () const</td></tr>
+<tr class="memdesc:ab14ae69910c913041659ab39812921b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The screen's size on the glass in meters, 0 when unknown.  <br /></td></tr>
+<tr class="memitem:ac86bc8707bbf59bc346b84147fcf570b" id="r_ac86bc8707bbf59bc346b84147fcf570b"><td class="memItemLeft"><a class="el" href="structDeki_1_1EngineSettings.html">EngineSettings</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac86bc8707bbf59bc346b84147fcf570b">GetSettings</a> ()</td></tr>
+<tr class="memitem:a04c7170e729eefc88d88b8f7a30c70ec" id="r_a04c7170e729eefc88d88b8f7a30c70ec"><td class="memItemLeft">const <a class="el" href="structDeki_1_1EngineSettings.html">EngineSettings</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a04c7170e729eefc88d88b8f7a30c70ec">GetSettings</a> () const</td></tr>
+<tr class="memitem:ae05f48bde487c615d836e8632e1a1fd2" id="r_ae05f48bde487c615d836e8632e1a1fd2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae05f48bde487c615d836e8632e1a1fd2">IsDirty</a> () const</td></tr>
+<tr class="memdesc:ae05f48bde487c615d836e8632e1a1fd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">True when a redraw is needed.  <br /></td></tr>
+<tr class="memitem:a1464e6ac6f4e71e4eca3a5db08a077ba" id="r_a1464e6ac6f4e71e4eca3a5db08a077ba"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1464e6ac6f4e71e4eca3a5db08a077ba">IsDisplayInitialized</a> () const</td></tr>
+<tr class="memdesc:a1464e6ac6f4e71e4eca3a5db08a077ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">True when a display is registered and its <a class="el" href="#ad61eca5b5be1fbbfce2619a6ceea48c8">IsInitialized()</a> is true.  <br /></td></tr>
+<tr class="memitem:ad61eca5b5be1fbbfce2619a6ceea48c8" id="r_ad61eca5b5be1fbbfce2619a6ceea48c8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad61eca5b5be1fbbfce2619a6ceea48c8">IsInitialized</a> () const</td></tr>
+<tr class="memitem:af7c8ce9a2f742b1e78bc6bdf902d2813" id="r_af7c8ce9a2f742b1e78bc6bdf902d2813"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af7c8ce9a2f742b1e78bc6bdf902d2813">IsPaused</a> () const</td></tr>
+<tr class="memitem:a7f563762340f0614675f0aa63431f404" id="r_a7f563762340f0614675f0aa63431f404"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7f563762340f0614675f0aa63431f404">IsRunning</a> () const</td></tr>
+<tr class="memitem:ae16ed24050e6b65679465fb10cdb4687" id="r_ae16ed24050e6b65679465fb10cdb4687"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae16ed24050e6b65679465fb10cdb4687">MarkDirty</a> ()</td></tr>
+<tr class="memdesc:ae16ed24050e6b65679465fb10cdb4687"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asks for a redraw.  <br /></td></tr>
+<tr class="memitem:aa911854b72a1f40fe93cab51b8a713d3" id="r_aa911854b72a1f40fe93cab51b8a713d3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa911854b72a1f40fe93cab51b8a713d3">OpenRequestedScene</a> ()</td></tr>
+<tr class="memdesc:aa911854b72a1f40fe93cab51b8a713d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Carries out an OpenScene request, if there is one.  <br /></td></tr>
+<tr class="memitem:af5fca93ae3d9ec6de6f31cedd8137aac" id="r_af5fca93ae3d9ec6de6f31cedd8137aac"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af5fca93ae3d9ec6de6f31cedd8137aac">OpenScene</a> (const <a class="el" href="structDeki_1_1AssetRefBase.html">AssetRefBase</a> &amp;scene)</td></tr>
+<tr class="memdesc:af5fca93ae3d9ec6de6f31cedd8137aac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the scene <span class="tt">scene</span> refers to (an <a class="el" href="structDeki_1_1AssetRef.html" title="Typed asset reference: use it like a T*.">AssetRef&lt;Scene&gt;</a>) once this frame's updates are done: the scene being left is freed first, then the new one is loaded and started before it is drawn.  <br /></td></tr>
+<tr class="memitem:a015e9b32eac330f93ee3919cd5769593" id="r_a015e9b32eac330f93ee3919cd5769593"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a015e9b32eac330f93ee3919cd5769593">OpenScene</a> (const std::string &amp;guid)</td></tr>
+<tr class="memdesc:a015e9b32eac330f93ee3919cd5769593"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the scene asset <span class="tt">guid</span>, as OpenScene above.  <br /></td></tr>
+<tr class="memitem:a822a52de412dea6adacd8d4b4f205b29" id="r_a822a52de412dea6adacd8d4b4f205b29"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a822a52de412dea6adacd8d4b4f205b29">PresentFrame</a> ()</td></tr>
+<tr class="memdesc:a822a52de412dea6adacd8d4b4f205b29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends the render system's framebuffer to the display.  <br /></td></tr>
+<tr class="memitem:a871edbe49446a474bf01ce33ac46cb08" id="r_a871edbe49446a474bf01ce33ac46cb08"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a871edbe49446a474bf01ce33ac46cb08">ProcessLifecycle</a> ()</td></tr>
+<tr class="memdesc:a871edbe49446a474bf01ce33ac46cb08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs Awake, Start and Update on the active scene, and handles a scene change made during them.  <br /></td></tr>
+<tr class="memitem:a2525bfff6b9460a12cb085ae17534e52" id="r_a2525bfff6b9460a12cb085ae17534e52"><td class="memItemLeft">size_t&#160;</td><td class="memItemRight"><a class="el" href="#a2525bfff6b9460a12cb085ae17534e52">RegisterLoopPoll</a> (const std::function&lt; void()&gt; &amp;poll)</td></tr>
+<tr class="memdesc:a2525bfff6b9460a12cb085ae17534e52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <span class="tt">poll</span> on every pass of the main loop, paused or not, before its frame.  <br /></td></tr>
+<tr class="memitem:abe04495f260fba16be76de7e19b2e233" id="r_abe04495f260fba16be76de7e19b2e233"><td class="memItemLeft">size_t&#160;</td><td class="memItemRight"><a class="el" href="#abe04495f260fba16be76de7e19b2e233">RegisterUpdate</a> (const <a class="el" href="namespaceDeki.html#a587eed65587c28fcaa1cc6ca2d15a5dd">UpdateCallback</a> &amp;callback)</td></tr>
+<tr class="memdesc:abe04495f260fba16be76de7e19b2e233"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <span class="tt">callback</span> every frame. Returns an id for UnregisterUpdate.  <br /></td></tr>
+<tr class="memitem:a3a1b4d4617a17a2881f9320f71c7a53c" id="r_a3a1b4d4617a17a2881f9320f71c7a53c"><td class="memItemLeft">size_t&#160;</td><td class="memItemRight"><a class="el" href="#a3a1b4d4617a17a2881f9320f71c7a53c">ReleaseUnusedAssets</a> ()</td></tr>
+<tr class="memdesc:a3a1b4d4617a17a2881f9320f71c7a53c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frees the cached assets nothing uses any more: those no <a class="el" href="structDeki_1_1AssetRef.html" title="Typed asset reference: use it like a T*.">AssetRef</a> field of a component on a live object (the root scene and the persistent objects) names.  <br /></td></tr>
+<tr class="memitem:a04fb0c8ceba0ac711d1a57bc5b7a32b6" id="r_a04fb0c8ceba0ac711d1a57bc5b7a32b6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a04fb0c8ceba0ac711d1a57bc5b7a32b6">Render</a> ()</td></tr>
+<tr class="memdesc:a04fb0c8ceba0ac711d1a57bc5b7a32b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Renders the current scene into the render system's framebuffer.  <br /></td></tr>
+<tr class="memitem:a5cf81001a1c805148c1ac6c41e0bcadf" id="r_a5cf81001a1c805148c1ac6c41e0bcadf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5cf81001a1c805148c1ac6c41e0bcadf">RequestFullRefresh</a> ()</td></tr>
+<tr class="memdesc:a5cf81001a1c805148c1ac6c41e0bcadf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes the next present cover the whole screen, including the display's own RequestFullRefresh.  <br /></td></tr>
+<tr class="memitem:a46dad9b0664792515cac8884ccdf54b6" id="r_a46dad9b0664792515cac8884ccdf54b6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a46dad9b0664792515cac8884ccdf54b6">RunLoopPolls</a> ()</td></tr>
+<tr class="memdesc:a46dad9b0664792515cac8884ccdf54b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the loop polls once.  <br /></td></tr>
+<tr class="memitem:a77cc93d4f64e7dff9c68fa9f7da20e67" id="r_a77cc93d4f64e7dff9c68fa9f7da20e67"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a77cc93d4f64e7dff9c68fa9f7da20e67">RunMainLoop</a> ()</td></tr>
+<tr class="memdesc:a77cc93d4f64e7dff9c68fa9f7da20e67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the main loop (timing, platform updates, rendering, callbacks) until <a class="el" href="#a115758fbb0b037dc2e651746ea25bca8">StopMainLoop()</a>.  <br /></td></tr>
+<tr class="memitem:ac51f7f84a5c4b04b3c6f3c2fb9b3ba18" id="r_ac51f7f84a5c4b04b3c6f3c2fb9b3ba18"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac51f7f84a5c4b04b3c6f3c2fb9b3ba18">RunUpdateCallbacks</a> (uint32_t deltaTime)</td></tr>
+<tr class="memdesc:ac51f7f84a5c4b04b3c6f3c2fb9b3ba18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the registered update callbacks once.  <br /></td></tr>
+<tr class="memitem:ad279c4f1cc4adbd134b1cf2481a9dc97" id="r_ad279c4f1cc4adbd134b1cf2481a9dc97"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad279c4f1cc4adbd134b1cf2481a9dc97">SetDisplay</a> (<a class="el" href="classDeki_1_1IDisplay.html">IDisplay</a> *display, const std::string &amp;name=&quot;&quot;)</td></tr>
+<tr class="memdesc:ad279c4f1cc4adbd134b1cf2481a9dc97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers the active display; SDL3Display, LovyanGFXDisplay, EditorDisplay and the like call it when their package loads.  <br /></td></tr>
+<tr class="memitem:a1888204565b289959b5a30752b22c53d" id="r_a1888204565b289959b5a30752b22c53d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1888204565b289959b5a30752b22c53d">SetGameUpdateCallback</a> (const <a class="el" href="namespaceDeki.html#a103f7cb2b6266861a3487322e84d2e7a">GameUpdateCallback</a> &amp;callback)</td></tr>
+<tr class="memdesc:a1888204565b289959b5a30752b22c53d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the callback that runs game logic each frame.  <br /></td></tr>
+<tr class="memitem:a7ccefcee40f2ed08910890b3abe7e7f1" id="r_a7ccefcee40f2ed08910890b3abe7e7f1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7ccefcee40f2ed08910890b3abe7e7f1">SetInputSystem</a> (<a class="el" href="classDeki_1_1IInputSystem.html">IInputSystem</a> *is)</td></tr>
+<tr class="memdesc:a7ccefcee40f2ed08910890b3abe7e7f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by an input package when it registers. The package owns <span class="tt">is</span>.  <br /></td></tr>
+<tr class="memitem:a51ec0a843769aff5c7c07d7153f76bd4" id="r_a51ec0a843769aff5c7c07d7153f76bd4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a51ec0a843769aff5c7c07d7153f76bd4">SetPaused</a> (bool paused)</td></tr>
+<tr class="memdesc:a51ec0a843769aff5c7c07d7153f76bd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pauses the game, or lets it go on.  <br /></td></tr>
+<tr class="memitem:ad9c3f6b9e26c6ce75111e835ac87e18f" id="r_ad9c3f6b9e26c6ce75111e835ac87e18f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad9c3f6b9e26c6ce75111e835ac87e18f">SetRenderSystem</a> (<a class="el" href="classDeki_1_1IRenderSystem.html">IRenderSystem</a> *rs)</td></tr>
+<tr class="memdesc:ad9c3f6b9e26c6ce75111e835ac87e18f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by a rendering package when it registers. The package owns <span class="tt">rs</span>.  <br /></td></tr>
+<tr class="memitem:ab422813f44ae7e4bae9fa64a4ea27364" id="r_ab422813f44ae7e4bae9fa64a4ea27364"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab422813f44ae7e4bae9fa64a4ea27364">SetRootScene</a> (<a class="el" href="classDeki_1_1Scene.html">Scene</a> *scene, bool takeOwnership=true)</td></tr>
+<tr class="memdesc:ab422813f44ae7e4bae9fa64a4ea27364"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes <span class="tt">scene</span> the root scene.  <br /></td></tr>
+<tr class="memitem:a27379f8ce3b69a08bd6c2372fb0ca819" id="r_a27379f8ce3b69a08bd6c2372fb0ca819"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a27379f8ce3b69a08bd6c2372fb0ca819">SetScreenDiagonalInches</a> (float inches)</td></tr>
+<tr class="memitem:a5f80489bb62c150b407b519c32f130ef" id="r_a5f80489bb62c150b407b519c32f130ef"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5f80489bb62c150b407b519c32f130ef">SetTargetFPS</a> (uint32_t fps)</td></tr>
+<tr class="memdesc:a5f80489bb62c150b407b519c32f130ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frame rate the main loop aims for. The default is 30.  <br /></td></tr>
+<tr class="memitem:a7c84d67fb6c58a08bc099ddc86d1d864" id="r_a7c84d67fb6c58a08bc099ddc86d1d864"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7c84d67fb6c58a08bc099ddc86d1d864">Shutdown</a> ()</td></tr>
+<tr class="memdesc:a7c84d67fb6c58a08bc099ddc86d1d864"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shuts the engine down and frees its resources.  <br /></td></tr>
+<tr class="memitem:a02541c640998eeaf04a1eb9cd5ddfca6" id="r_a02541c640998eeaf04a1eb9cd5ddfca6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a02541c640998eeaf04a1eb9cd5ddfca6">StepFrame</a> ()</td></tr>
+<tr class="memdesc:a02541c640998eeaf04a1eb9cd5ddfca6"><td class="mdescLeft">&#160;</td><td class="mdescRight">While paused: runs one more frame, then is paused again, as a debugger stepping through frames does.  <br /></td></tr>
+<tr class="memitem:ad12ba05aed908f5b3771ddbcf3fd3257" id="r_ad12ba05aed908f5b3771ddbcf3fd3257"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad12ba05aed908f5b3771ddbcf3fd3257">StepMainLoop</a> ()</td></tr>
+<tr class="memdesc:ad12ba05aed908f5b3771ddbcf3fd3257"><td class="mdescLeft">&#160;</td><td class="mdescRight">One frame of RunMainLoop: false once the loop should end.  <br /></td></tr>
+<tr class="memitem:a115758fbb0b037dc2e651746ea25bca8" id="r_a115758fbb0b037dc2e651746ea25bca8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a115758fbb0b037dc2e651746ea25bca8">StopMainLoop</a> ()</td></tr>
+<tr class="memitem:af0450119df5e079574b78249832d7121" id="r_af0450119df5e079574b78249832d7121"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af0450119df5e079574b78249832d7121">TakeStepFrame</a> ()</td></tr>
+<tr class="memdesc:af0450119df5e079574b78249832d7121"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a paused game has a frame to run (StepFrame), taking it.  <br /></td></tr>
+<tr class="memitem:a748bb99c8e3c56f8c9246c99da634520" id="r_a748bb99c8e3c56f8c9246c99da634520"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a748bb99c8e3c56f8c9246c99da634520">UnregisterLoopPoll</a> (size_t id)</td></tr>
+<tr class="memitem:aca66b772420ed1d6c00305a837d71b28" id="r_aca66b772420ed1d6c00305a837d71b28"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aca66b772420ed1d6c00305a837d71b28">UnregisterUpdate</a> (size_t id)</td></tr>
+<tr class="memdesc:aca66b772420ed1d6c00305a837d71b28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the callback that RegisterUpdate returned <span class="tt">id</span> for.  <br /></td></tr>
+<tr class="memitem:a50aa325effbdfd8df81f6ef8260683f0" id="r_a50aa325effbdfd8df81f6ef8260683f0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a50aa325effbdfd8df81f6ef8260683f0">Update</a> (float deltaMs)</td></tr>
+<tr class="memdesc:a50aa325effbdfd8df81f6ef8260683f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs one frame. <span class="tt">deltaMs</span> is milliseconds since the last call.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a40915f4a293d3b18e9d4fc98b88f206b" id="r_a40915f4a293d3b18e9d4fc98b88f206b"><td class="memItemLeft">static Engine &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a40915f4a293d3b18e9d4fc98b88f206b">GetInstance</a> ()</td></tr>
+<tr class="memitem:acb73ab416fc26ec65e5a36ada5e847a2" id="r_acb73ab416fc26ec65e5a36ada5e847a2"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#acb73ab416fc26ec65e5a36ada5e847a2">Initialize</a> ()</td></tr>
+<tr class="memdesc:acb73ab416fc26ec65e5a36ada5e847a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the engine from the active project settings, with <a class="el" href="structDeki_1_1EngineHost.html#a0c8695d439cb25d81031be0048bf32e0">EngineHost::Editor()</a> in editor builds and <a class="el" href="structDeki_1_1EngineHost.html#af81140f9f25d67ac1ce73c1658fe2005">EngineHost::Device()</a> otherwise.  <br /></td></tr>
+<tr class="memitem:af14a991be52404909d2ed9918398e4ef" id="r_af14a991be52404909d2ed9918398e4ef"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#af14a991be52404909d2ed9918398e4ef">Initialize</a> (const <a class="el" href="structDeki_1_1EngineHost.html">EngineHost</a> &amp;host)</td></tr>
+<tr class="memdesc:af14a991be52404909d2ed9918398e4ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the engine with the given host configuration.  <br /></td></tr>
+<tr class="memitem:a181738d14fc6c50f385634eb26a420be" id="r_a181738d14fc6c50f385634eb26a420be"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a181738d14fc6c50f385634eb26a420be">IsRuntimeMode</a> ()</td></tr>
+<tr class="memdesc:a181738d14fc6c50f385634eb26a420be"><td class="mdescLeft">&#160;</td><td class="mdescRight">True on a device, and in the editor during play mode.  <br /></td></tr>
+<tr class="memitem:af28cb6b5d2eaa634f8d239fd4a0eb31e" id="r_af28cb6b5d2eaa634f8d239fd4a0eb31e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af28cb6b5d2eaa634f8d239fd4a0eb31e">SetRuntimeMode</a> (bool runtime)</td></tr>
+<tr class="memdesc:af28cb6b5d2eaa634f8d239fd4a0eb31e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the editor's play mode when it starts and stops.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p><a class="el" href="classDeki_1_1Engine.html" title="Engine singleton: owns the scene system, lifecycle and frame loop.">Engine</a> singleton: owns the scene system, lifecycle and frame loop. </p>
+<p>Holds the active scene graph through <a class="el" href="classDeki_1_1SceneSystem.html" title="Loads and owns the root scene, the scene that is running, and keeps the persistent objects that outli...">SceneSystem</a>, drives the component lifecycle (Awake, Start, Update) through LifecycleManager, and calls whichever render, input and display providers packages have installed. The providers are optional, so a headless or editor-hosted engine is the same class with null providers. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a8cec9f89c015309b85a9698b139feb25" name="a8cec9f89c015309b85a9698b139feb25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8cec9f89c015309b85a9698b139feb25">&#9670;&#160;</a></span>CreateScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDeki_1_1Scene.html">Scene</a> * Deki::Engine::CreateScene </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates an empty scene. </p>
+
+</div>
+</div>
+<a id="accb0a91ea26debde81aec24438e49103" name="accb0a91ea26debde81aec24438e49103"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accb0a91ea26debde81aec24438e49103">&#9670;&#160;</a></span>GetDisplay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDeki_1_1IDisplay.html">IDisplay</a> * Deki::Engine::GetDisplay </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The active display, set by a display package through <a class="el" href="#ad279c4f1cc4adbd134b1cf2481a9dc97" title="Registers the active display; SDL3Display, LovyanGFXDisplay, EditorDisplay and the like call it when ...">SetDisplay()</a>, or nullptr when none is loaded. </p>
+
+</div>
+</div>
+<a id="a2a52f35697745b4c24f4e0404883ffa6" name="a2a52f35697745b4c24f4e0404883ffa6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a52f35697745b4c24f4e0404883ffa6">&#9670;&#160;</a></span>GetDisplayName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; Deki::Engine::GetDisplayName </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Display name set by the registering package, such as "SDL3". </p>
+
+</div>
+</div>
+<a id="a314836fb4b16ba5c849505caa9587862" name="a314836fb4b16ba5c849505caa9587862"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a314836fb4b16ba5c849505caa9587862">&#9670;&#160;</a></span>GetFrameBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t * Deki::Engine::GetFrameBuffer </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab693e04a66f7286b1d1220bb8266d2fc" name="ab693e04a66f7286b1d1220bb8266d2fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab693e04a66f7286b1d1220bb8266d2fc">&#9670;&#160;</a></span>GetFrameBufferFormat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespaceDeki.html#adf997e436efe620d60266910d8f63061">ColorFormat</a> Deki::Engine::GetFrameBufferFormat </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a018d7839bb8fa8506ddacbc15470cae0" name="a018d7839bb8fa8506ddacbc15470cae0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a018d7839bb8fa8506ddacbc15470cae0">&#9670;&#160;</a></span>GetHost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structDeki_1_1EngineHost.html">EngineHost</a> &amp; Deki::Engine::GetHost </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1892f185237202e4378ff8b16f7d8143" name="a1892f185237202e4378ff8b16f7d8143"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1892f185237202e4378ff8b16f7d8143">&#9670;&#160;</a></span>GetInputSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDeki_1_1IInputSystem.html">IInputSystem</a> * Deki::Engine::GetInputSystem </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The input system, or nullptr when no input package is loaded. </p>
+
+</div>
+</div>
+<a id="a40915f4a293d3b18e9d4fc98b88f206b" name="a40915f4a293d3b18e9d4fc98b88f206b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40915f4a293d3b18e9d4fc98b88f206b">&#9670;&#160;</a></span>GetInstance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Engine &amp; Deki::Engine::GetInstance </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8b085d607962f132ddd1245b34579208" name="a8b085d607962f132ddd1245b34579208"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b085d607962f132ddd1245b34579208">&#9670;&#160;</a></span>GetLastFrameTimings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structDeki_1_1Engine_1_1FrameTimings.html">FrameTimings</a> Deki::Engine::GetLastFrameTimings </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>How long the parts of the last frame took: see <a class="el" href="structDeki_1_1Engine_1_1FrameTimings.html" title="How long the parts of a frame took, in milliseconds of the engine&#39;s clock: update (input,...">FrameTimings</a>. </p>
+
+</div>
+</div>
+<a id="afb485efe31d0e4421a86b51f8f425b36" name="afb485efe31d0e4421a86b51f8f425b36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb485efe31d0e4421a86b51f8f425b36">&#9670;&#160;</a></span>GetLifecycleManager()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">LifecycleManager * Deki::Engine::GetLifecycleManager </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0c0282b5c9f63892c2f16575cb73fab0" name="a0c0282b5c9f63892c2f16575cb73fab0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c0282b5c9f63892c2f16575cb73fab0">&#9670;&#160;</a></span>GetRenderer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDeki_1_1IRenderSystem.html">IRenderSystem</a> &amp; Deki::Engine::GetRenderer </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The installed render system. </p>
+<p>Call it only when one is installed (see GetRenderSystem). </p>
+
+</div>
+</div>
+<a id="a1fef725b08eabb29fe8964c923ebcbee" name="a1fef725b08eabb29fe8964c923ebcbee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fef725b08eabb29fe8964c923ebcbee">&#9670;&#160;</a></span>GetRenderSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDeki_1_1IRenderSystem.html">IRenderSystem</a> * Deki::Engine::GetRenderSystem </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The render system, or nullptr when no rendering package is loaded. </p>
+
+</div>
+</div>
+<a id="ac1ee76a4d0401819bfdf362fa3a3d785" name="ac1ee76a4d0401819bfdf362fa3a3d785"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac1ee76a4d0401819bfdf362fa3a3d785">&#9670;&#160;</a></span>GetRootScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDeki_1_1Scene.html">Scene</a> * Deki::Engine::GetRootScene </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The root scene, or nullptr when none is set. </p>
+
+</div>
+</div>
+<a id="ac4a6702a2e457370a8a04c499588db0e" name="ac4a6702a2e457370a8a04c499588db0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4a6702a2e457370a8a04c499588db0e">&#9670;&#160;</a></span>GetSceneSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDeki_1_1SceneSystem.html">SceneSystem</a> &amp; Deki::Engine::GetSceneSystem </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a581bf297386333c4cc558e18bdcd876b" name="a581bf297386333c4cc558e18bdcd876b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a581bf297386333c4cc558e18bdcd876b">&#9670;&#160;</a></span>GetScreenDiagonalInches()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Deki::Engine::GetScreenDiagonalInches </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The screen's diagonal in inches, 0 when unknown. </p>
+<p>A panel cannot report its size, so it comes from the board's platform file: a device build reads it from project_data.bin, and the editor sets it for the screen the Play view shows. </p>
+
+</div>
+</div>
+<a id="af02796b9de90366c6f7a43bd5b24ef3b" name="af02796b9de90366c6f7a43bd5b24ef3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af02796b9de90366c6f7a43bd5b24ef3b">&#9670;&#160;</a></span>GetScreenHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32_t Deki::Engine::GetScreenHeight </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a924c4f66f82b74d632317c53e4ad2f72" name="a924c4f66f82b74d632317c53e4ad2f72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a924c4f66f82b74d632317c53e4ad2f72">&#9670;&#160;</a></span>GetScreenHeightMeters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Deki::Engine::GetScreenHeightMeters </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5417442513b5482aa479d6cfcead40d9" name="a5417442513b5482aa479d6cfcead40d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5417442513b5482aa479d6cfcead40d9">&#9670;&#160;</a></span>GetScreenPixelsPerInch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Deki::Engine::GetScreenPixelsPerInch </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pixels per inch of the screen at its current size, 0 when its diagonal or size is unknown. </p>
+<p>See ScreenPixelsPerInch. </p>
+
+</div>
+</div>
+<a id="a653a48b6ad469d3f3532ed10844fad39" name="a653a48b6ad469d3f3532ed10844fad39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a653a48b6ad469d3f3532ed10844fad39">&#9670;&#160;</a></span>GetScreenWidth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int32_t Deki::Engine::GetScreenWidth </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab14ae69910c913041659ab39812921b8" name="ab14ae69910c913041659ab39812921b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab14ae69910c913041659ab39812921b8">&#9670;&#160;</a></span>GetScreenWidthMeters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Deki::Engine::GetScreenWidthMeters </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The screen's size on the glass in meters, 0 when unknown. </p>
+<p>For laying out for a physically small screen: the 1.91" T-Display S3 AMOLED is
+0.044 x 0.020 m, the 2.8" T-Deck 0.057 x 0.043 m. </p>
+
+</div>
+</div>
+<a id="ac86bc8707bbf59bc346b84147fcf570b" name="ac86bc8707bbf59bc346b84147fcf570b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac86bc8707bbf59bc346b84147fcf570b">&#9670;&#160;</a></span>GetSettings() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structDeki_1_1EngineSettings.html">EngineSettings</a> &amp; Deki::Engine::GetSettings </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a04c7170e729eefc88d88b8f7a30c70ec" name="a04c7170e729eefc88d88b8f7a30c70ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04c7170e729eefc88d88b8f7a30c70ec">&#9670;&#160;</a></span>GetSettings() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structDeki_1_1EngineSettings.html">EngineSettings</a> &amp; Deki::Engine::GetSettings </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acb73ab416fc26ec65e5a36ada5e847a2" name="acb73ab416fc26ec65e5a36ada5e847a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb73ab416fc26ec65e5a36ada5e847a2">&#9670;&#160;</a></span>Initialize() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::Initialize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Starts the engine from the active project settings, with <a class="el" href="structDeki_1_1EngineHost.html#a0c8695d439cb25d81031be0048bf32e0">EngineHost::Editor()</a> in editor builds and <a class="el" href="structDeki_1_1EngineHost.html#af81140f9f25d67ac1ce73c1658fe2005">EngineHost::Device()</a> otherwise. </p>
+<p>Returns false on failure. </p>
+
+</div>
+</div>
+<a id="af14a991be52404909d2ed9918398e4ef" name="af14a991be52404909d2ed9918398e4ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af14a991be52404909d2ed9918398e4ef">&#9670;&#160;</a></span>Initialize() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::Initialize </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structDeki_1_1EngineHost.html">EngineHost</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>host</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Starts the engine with the given host configuration. </p>
+
+</div>
+</div>
+<a id="ae05f48bde487c615d836e8632e1a1fd2" name="ae05f48bde487c615d836e8632e1a1fd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae05f48bde487c615d836e8632e1a1fd2">&#9670;&#160;</a></span>IsDirty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::IsDirty </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True when a redraw is needed. </p>
+
+</div>
+</div>
+<a id="a1464e6ac6f4e71e4eca3a5db08a077ba" name="a1464e6ac6f4e71e4eca3a5db08a077ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1464e6ac6f4e71e4eca3a5db08a077ba">&#9670;&#160;</a></span>IsDisplayInitialized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::IsDisplayInitialized </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True when a display is registered and its <a class="el" href="#ad61eca5b5be1fbbfce2619a6ceea48c8">IsInitialized()</a> is true. </p>
+
+</div>
+</div>
+<a id="ad61eca5b5be1fbbfce2619a6ceea48c8" name="ad61eca5b5be1fbbfce2619a6ceea48c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad61eca5b5be1fbbfce2619a6ceea48c8">&#9670;&#160;</a></span>IsInitialized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::IsInitialized </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af7c8ce9a2f742b1e78bc6bdf902d2813" name="af7c8ce9a2f742b1e78bc6bdf902d2813"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7c8ce9a2f742b1e78bc6bdf902d2813">&#9670;&#160;</a></span>IsPaused()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::IsPaused </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7f563762340f0614675f0aa63431f404" name="a7f563762340f0614675f0aa63431f404"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f563762340f0614675f0aa63431f404">&#9670;&#160;</a></span>IsRunning()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::IsRunning </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a181738d14fc6c50f385634eb26a420be" name="a181738d14fc6c50f385634eb26a420be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a181738d14fc6c50f385634eb26a420be">&#9670;&#160;</a></span>IsRuntimeMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::IsRuntimeMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True on a device, and in the editor during play mode. </p>
+<p>In runtime mode components follow the device code path: no editor GUID sync, no font preview, no on-demand baking. </p>
+
+</div>
+</div>
+<a id="ae16ed24050e6b65679465fb10cdb4687" name="ae16ed24050e6b65679465fb10cdb4687"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae16ed24050e6b65679465fb10cdb4687">&#9670;&#160;</a></span>MarkDirty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::MarkDirty </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Asks for a redraw. </p>
+
+</div>
+</div>
+<a id="aa911854b72a1f40fe93cab51b8a713d3" name="aa911854b72a1f40fe93cab51b8a713d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa911854b72a1f40fe93cab51b8a713d3">&#9670;&#160;</a></span>OpenRequestedScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::OpenRequestedScene </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Carries out an OpenScene request, if there is one. </p>
+<p><a class="el" href="#a50aa325effbdfd8df81f6ef8260683f0" title="Runs one frame. deltaMs is milliseconds since the last call.">Update()</a> does this itself; hosts that drive the lifecycle by hand (the editor's play mode) call it after their updates. </p>
+
+</div>
+</div>
+<a id="af5fca93ae3d9ec6de6f31cedd8137aac" name="af5fca93ae3d9ec6de6f31cedd8137aac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5fca93ae3d9ec6de6f31cedd8137aac">&#9670;&#160;</a></span>OpenScene() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::OpenScene </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structDeki_1_1AssetRefBase.html">AssetRefBase</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>scene</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Opens the scene <span class="tt">scene</span> refers to (an <a class="el" href="structDeki_1_1AssetRef.html" title="Typed asset reference: use it like a T*.">AssetRef&lt;Scene&gt;</a>) once this frame's updates are done: the scene being left is freed first, then the new one is loaded and started before it is drawn. </p>
+<p>The way for a game to change scenes: loading the next one itself and calling SetRootScene holds both in memory at once, more than a small board may have. A scene that does not exist is not opened, and the game stays where it is. </p>
+
+</div>
+</div>
+<a id="a015e9b32eac330f93ee3919cd5769593" name="a015e9b32eac330f93ee3919cd5769593"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a015e9b32eac330f93ee3919cd5769593">&#9670;&#160;</a></span>OpenScene() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::OpenScene </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>guid</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Opens the scene asset <span class="tt">guid</span>, as OpenScene above. </p>
+
+</div>
+</div>
+<a id="a822a52de412dea6adacd8d4b4f205b29" name="a822a52de412dea6adacd8d4b4f205b29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a822a52de412dea6adacd8d4b4f205b29">&#9670;&#160;</a></span>PresentFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::PresentFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sends the render system's framebuffer to the display. </p>
+<p>When the display can present partial frames, only the changed rectangles are sent (<a class="el" href="classDeki_1_1IRenderSystem.html#a5389605e99a36c3aec4484080760d007" title="The rectangles the last Render() changed, which Engine::PresentFrame passes to IDisplay::PresentRegio...">IRenderSystem::GetPresentRects</a> + <a class="el" href="classDeki_1_1IDisplay.html#abc40d95a208de0c5913178981404a36f" title="Shows only rects of the framebuffer: framebuffer pixels, half-open, already clipped,...">IDisplay::PresentRegions</a>); otherwise the whole frame. Every present in the engine goes through here. </p>
+
+</div>
+</div>
+<a id="a871edbe49446a474bf01ce33ac46cb08" name="a871edbe49446a474bf01ce33ac46cb08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a871edbe49446a474bf01ce33ac46cb08">&#9670;&#160;</a></span>ProcessLifecycle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::ProcessLifecycle </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Runs Awake, Start and Update on the active scene, and handles a scene change made during them. </p>
+
+</div>
+</div>
+<a id="a2525bfff6b9460a12cb085ae17534e52" name="a2525bfff6b9460a12cb085ae17534e52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2525bfff6b9460a12cb085ae17534e52">&#9670;&#160;</a></span>RegisterLoopPoll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t Deki::Engine::RegisterLoopPoll </td>
+          <td>(</td>
+          <td class="paramtype">const std::function&lt; void()&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>poll</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calls <span class="tt">poll</span> on every pass of the main loop, paused or not, before its frame. </p>
+<p>Returns an id for UnregisterLoopPoll. A package DLL must unregister it before it unloads. </p>
+
+</div>
+</div>
+<a id="abe04495f260fba16be76de7e19b2e233" name="abe04495f260fba16be76de7e19b2e233"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe04495f260fba16be76de7e19b2e233">&#9670;&#160;</a></span>RegisterUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t Deki::Engine::RegisterUpdate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceDeki.html#a587eed65587c28fcaa1cc6ca2d15a5dd">UpdateCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>callback</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calls <span class="tt">callback</span> every frame. Returns an id for UnregisterUpdate. </p>
+
+</div>
+</div>
+<a id="a3a1b4d4617a17a2881f9320f71c7a53c" name="a3a1b4d4617a17a2881f9320f71c7a53c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a1b4d4617a17a2881f9320f71c7a53c">&#9670;&#160;</a></span>ReleaseUnusedAssets()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t Deki::Engine::ReleaseUnusedAssets </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Frees the cached assets nothing uses any more: those no <a class="el" href="structDeki_1_1AssetRef.html" title="Typed asset reference: use it like a T*.">AssetRef</a> field of a component on a live object (the root scene and the persistent objects) names. </p>
+<p>An <a class="el" href="structDeki_1_1AssetRef.html" title="Typed asset reference: use it like a T*.">AssetRef</a> held elsewhere loads its asset again when next asked, so keep assets in AssetRefs, not in raw pointers kept across frames. On a device OpenScene does this after every scene change; a game can call it after removing many objects. Returns how many assets were freed. </p>
+
+</div>
+</div>
+<a id="a04fb0c8ceba0ac711d1a57bc5b7a32b6" name="a04fb0c8ceba0ac711d1a57bc5b7a32b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04fb0c8ceba0ac711d1a57bc5b7a32b6">&#9670;&#160;</a></span>Render()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::Render </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Renders the current scene into the render system's framebuffer. </p>
+
+</div>
+</div>
+<a id="a5cf81001a1c805148c1ac6c41e0bcadf" name="a5cf81001a1c805148c1ac6c41e0bcadf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cf81001a1c805148c1ac6c41e0bcadf">&#9670;&#160;</a></span>RequestFullRefresh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::RequestFullRefresh </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Makes the next present cover the whole screen, including the display's own RequestFullRefresh. </p>
+
+</div>
+</div>
+<a id="a46dad9b0664792515cac8884ccdf54b6" name="a46dad9b0664792515cac8884ccdf54b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46dad9b0664792515cac8884ccdf54b6">&#9670;&#160;</a></span>RunLoopPolls()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::RunLoopPolls </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Runs the loop polls once. </p>
+<p>RunMainLoop does on every pass; a host that drives the frames itself calls it. </p>
+
+</div>
+</div>
+<a id="a77cc93d4f64e7dff9c68fa9f7da20e67" name="a77cc93d4f64e7dff9c68fa9f7da20e67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77cc93d4f64e7dff9c68fa9f7da20e67">&#9670;&#160;</a></span>RunMainLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::RunMainLoop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Runs the main loop (timing, platform updates, rendering, callbacks) until <a class="el" href="#a115758fbb0b037dc2e651746ea25bca8">StopMainLoop()</a>. </p>
+
+</div>
+</div>
+<a id="ac51f7f84a5c4b04b3c6f3c2fb9b3ba18" name="ac51f7f84a5c4b04b3c6f3c2fb9b3ba18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac51f7f84a5c4b04b3c6f3c2fb9b3ba18">&#9670;&#160;</a></span>RunUpdateCallbacks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::RunUpdateCallbacks </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>deltaTime</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Runs the registered update callbacks once. </p>
+<p><span class="tt">deltaTime</span> is milliseconds since the previous call. <a class="el" href="#a50aa325effbdfd8df81f6ef8260683f0" title="Runs one frame. deltaMs is milliseconds since the last call.">Update()</a> does this itself; hosts that drive the lifecycle by hand (the editor's play mode) call it so package systems (tweens, ...) tick there as they do on a device. </p>
+
+</div>
+</div>
+<a id="ad279c4f1cc4adbd134b1cf2481a9dc97" name="ad279c4f1cc4adbd134b1cf2481a9dc97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad279c4f1cc4adbd134b1cf2481a9dc97">&#9670;&#160;</a></span>SetDisplay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetDisplay </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IDisplay.html">IDisplay</a> *</td>          <td class="paramname"><span class="paramname"><em>display</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Registers the active display; SDL3Display, LovyanGFXDisplay, EditorDisplay and the like call it when their package loads. </p>
+<p>The package owns the display. The engine keeps the pointer and a name for diagnostics, and sizes the framebuffer to the display, so every target renders at its own native resolution. </p>
+
+</div>
+</div>
+<a id="a1888204565b289959b5a30752b22c53d" name="a1888204565b289959b5a30752b22c53d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1888204565b289959b5a30752b22c53d">&#9670;&#160;</a></span>SetGameUpdateCallback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetGameUpdateCallback </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceDeki.html#a103f7cb2b6266861a3487322e84d2e7a">GameUpdateCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>callback</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the callback that runs game logic each frame. </p>
+
+</div>
+</div>
+<a id="a7ccefcee40f2ed08910890b3abe7e7f1" name="a7ccefcee40f2ed08910890b3abe7e7f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ccefcee40f2ed08910890b3abe7e7f1">&#9670;&#160;</a></span>SetInputSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetInputSystem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IInputSystem.html">IInputSystem</a> *</td>          <td class="paramname"><span class="paramname"><em>is</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by an input package when it registers. The package owns <span class="tt">is</span>. </p>
+
+</div>
+</div>
+<a id="a51ec0a843769aff5c7c07d7153f76bd4" name="a51ec0a843769aff5c7c07d7153f76bd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51ec0a843769aff5c7c07d7153f76bd4">&#9670;&#160;</a></span>SetPaused()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetPaused </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>paused</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pauses the game, or lets it go on. </p>
+<p>Paused, the main loop runs no updates and draws nothing: the screen keeps its last frame and the game's clock stands still, so it goes on from where it stopped. It still reads the input, so a quit still quits, and runs the loop polls (RegisterLoopPoll): a debugger connected to the game keeps answering. The editor's play mode pauses with it. </p>
+
+</div>
+</div>
+<a id="ad9c3f6b9e26c6ce75111e835ac87e18f" name="ad9c3f6b9e26c6ce75111e835ac87e18f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9c3f6b9e26c6ce75111e835ac87e18f">&#9670;&#160;</a></span>SetRenderSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetRenderSystem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1IRenderSystem.html">IRenderSystem</a> *</td>          <td class="paramname"><span class="paramname"><em>rs</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by a rendering package when it registers. The package owns <span class="tt">rs</span>. </p>
+
+</div>
+</div>
+<a id="ab422813f44ae7e4bae9fa64a4ea27364" name="ab422813f44ae7e4bae9fa64a4ea27364"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab422813f44ae7e4bae9fa64a4ea27364">&#9670;&#160;</a></span>SetRootScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetRootScene </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classDeki_1_1Scene.html">Scene</a> *</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>takeOwnership</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Makes <span class="tt">scene</span> the root scene. </p>
+<p>With <span class="tt">takeOwnership</span>, the engine deletes it when it is replaced or on shutdown. </p>
+
+</div>
+</div>
+<a id="af28cb6b5d2eaa634f8d239fd4a0eb31e" name="af28cb6b5d2eaa634f8d239fd4a0eb31e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af28cb6b5d2eaa634f8d239fd4a0eb31e">&#9670;&#160;</a></span>SetRuntimeMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetRuntimeMode </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by the editor's play mode when it starts and stops. </p>
+
+</div>
+</div>
+<a id="a27379f8ce3b69a08bd6c2372fb0ca819" name="a27379f8ce3b69a08bd6c2372fb0ca819"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27379f8ce3b69a08bd6c2372fb0ca819">&#9670;&#160;</a></span>SetScreenDiagonalInches()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetScreenDiagonalInches </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>inches</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5f80489bb62c150b407b519c32f130ef" name="a5f80489bb62c150b407b519c32f130ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f80489bb62c150b407b519c32f130ef">&#9670;&#160;</a></span>SetTargetFPS()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::SetTargetFPS </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>fps</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Frame rate the main loop aims for. The default is 30. </p>
+
+</div>
+</div>
+<a id="a7c84d67fb6c58a08bc099ddc86d1d864" name="a7c84d67fb6c58a08bc099ddc86d1d864"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c84d67fb6c58a08bc099ddc86d1d864">&#9670;&#160;</a></span>Shutdown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::Shutdown </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Shuts the engine down and frees its resources. </p>
+
+</div>
+</div>
+<a id="a02541c640998eeaf04a1eb9cd5ddfca6" name="a02541c640998eeaf04a1eb9cd5ddfca6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02541c640998eeaf04a1eb9cd5ddfca6">&#9670;&#160;</a></span>StepFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::StepFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>While paused: runs one more frame, then is paused again, as a debugger stepping through frames does. </p>
+
+</div>
+</div>
+<a id="ad12ba05aed908f5b3771ddbcf3fd3257" name="ad12ba05aed908f5b3771ddbcf3fd3257"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad12ba05aed908f5b3771ddbcf3fd3257">&#9670;&#160;</a></span>StepMainLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::StepMainLoop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>One frame of RunMainLoop: false once the loop should end. </p>
+<p>A browser build calls it once per frame instead of looping. </p>
+
+</div>
+</div>
+<a id="a115758fbb0b037dc2e651746ea25bca8" name="a115758fbb0b037dc2e651746ea25bca8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a115758fbb0b037dc2e651746ea25bca8">&#9670;&#160;</a></span>StopMainLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::StopMainLoop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af0450119df5e079574b78249832d7121" name="af0450119df5e079574b78249832d7121"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0450119df5e079574b78249832d7121">&#9670;&#160;</a></span>TakeStepFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Deki::Engine::TakeStepFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Whether a paused game has a frame to run (StepFrame), taking it. </p>
+<p>For a host that drives the frames itself (the editor's play mode). </p>
+
+</div>
+</div>
+<a id="a748bb99c8e3c56f8c9246c99da634520" name="a748bb99c8e3c56f8c9246c99da634520"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a748bb99c8e3c56f8c9246c99da634520">&#9670;&#160;</a></span>UnregisterLoopPoll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::UnregisterLoopPoll </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aca66b772420ed1d6c00305a837d71b28" name="aca66b772420ed1d6c00305a837d71b28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca66b772420ed1d6c00305a837d71b28">&#9670;&#160;</a></span>UnregisterUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::UnregisterUpdate </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes the callback that RegisterUpdate returned <span class="tt">id</span> for. </p>
+<p>A package DLL that registers a callback must unregister it before it unloads, or the engine calls into unmapped code on the next frame. </p>
+
+</div>
+</div>
+<a id="a50aa325effbdfd8df81f6ef8260683f0" name="a50aa325effbdfd8df81f6ef8260683f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50aa325effbdfd8df81f6ef8260683f0">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Deki::Engine::Update </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>deltaMs</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Runs one frame. <span class="tt">deltaMs</span> is milliseconds since the last call. </p>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>deki-engine/include/deki/<a class="el" href="Engine_8h.html">Engine.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceDeki.html">Deki</a></li><li class="navelem"><a href="classDeki_1_1Engine.html">Engine</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

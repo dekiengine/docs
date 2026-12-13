@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -245,11 +245,11 @@ Changing how it looks</h1>
 <h1 class="doxsection"><a class="anchor" id="guide-ui-widgets-reacting-in-code"></a>
 Reacting in code</h1>
 <p>Point a component of your own at the widget with an object reference, and add a callback in <span class="tt">Start</span>:</p>
-<div class="fragment"><div class="line"><span class="keyword">class </span>Settings : <span class="keyword">public</span> <a class="code hl_class" href="class_deki_1_1_component.html">Deki::Component</a></div>
+<div class="fragment"><div class="line"><span class="keyword">class </span>Settings : <span class="keyword">public</span> <a class="code hl_class" href="classDeki_1_1Component.html">Deki::Component</a></div>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::SliderComponent&gt;</a> volume;</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::SliderComponent&gt;</a> volume;</div>
 <div class="line"> </div>
 <div class="line">    <span class="keywordtype">void</span> Start()<span class="keyword"> override</span></div>
 <div class="line"><span class="keyword">    </span>{</div>
@@ -259,9 +259,9 @@ Reacting in code</h1>
 <div class="line">        }</div>
 <div class="line">    }</div>
 <div class="line">};</div>
-<div class="ttc" id="a_property_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
-<div class="ttc" id="aclass_deki_1_1_component_html"><div class="ttname"><a href="class_deki_1_1_component.html">Deki::Component</a></div><div class="ttdoc">The base class of every component.</div><div class="ttdef"><b>Definition</b> Component.h:70</div></div>
-<div class="ttc" id="astruct_deki_1_1_object_ref_html"><div class="ttname"><a href="struct_deki_1_1_object_ref.html">Deki::ObjectRef</a></div><div class="ttdoc">An object reference the user assigns in the editor.</div><div class="ttdef"><b>Definition</b> ObjectRef.h:49</div></div>
+<div class="ttc" id="aProperty_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
+<div class="ttc" id="aclassDeki_1_1Component_html"><div class="ttname"><a href="classDeki_1_1Component.html">Deki::Component</a></div><div class="ttdoc">The base class of every component.</div><div class="ttdef"><b>Definition</b> Component.h:70</div></div>
+<div class="ttc" id="astructDeki_1_1ObjectRef_html"><div class="ttname"><a href="structDeki_1_1ObjectRef.html">Deki::ObjectRef</a></div><div class="ttdoc">An object reference the user assigns in the editor.</div><div class="ttdef"><b>Definition</b> ObjectRef.h:49</div></div>
 </div><!-- fragment --><p>Drag the slider's object onto the <b>Volume</b> field in the inspector. The demo project's <span class="tt">WidgetsDemo</span> wires a whole screen of widgets this way.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-ui-widgets-keys-and-focus"></a>
 Keys and focus</h1>

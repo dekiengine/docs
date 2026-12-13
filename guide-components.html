@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -193,48 +193,48 @@ A small one</h1>
 <p><span class="tt">src/Player.h</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#pragma once</span></div>
 <div class="line"> </div>
-<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_engine_8h.html">deki/Engine.h</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Engine_8h.html">deki/Engine.h</a>&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Moves the player.&quot;</span>)</div>
-<div class="line">class Player : public <a class="code hl_namespace" href="namespace_deki.html">Deki</a>::Component</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a>(<span class="stringliteral">&quot;Game&quot;</span>)</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a>(<span class="stringliteral">&quot;Moves the player.&quot;</span>)</div>
+<div class="line">class Player : public <a class="code hl_namespace" href="namespaceDeki.html">Deki</a>::Component</div>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#a47a2d6cf976408862272dda2f46de7be">DEKI_TOOLTIP</a>(<span class="stringliteral">&quot;How fast it moves, in meters per second.&quot;</span>)</div>
-<div class="line">    <a class="code hl_define" href="_property_8h.html#aad9b96e0e5258939a09d5adad1a02cef">DEKI_RANGE</a>(0, 20)</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#a47a2d6cf976408862272dda2f46de7be">DEKI_TOOLTIP</a>(<span class="stringliteral">&quot;How fast it moves, in meters per second.&quot;</span>)</div>
+<div class="line">    <a class="code hl_define" href="Property_8h.html#aad9b96e0e5258939a09d5adad1a02cef">DEKI_RANGE</a>(0, 20)</div>
 <div class="line">    <span class="keywordtype">float</span> speed = 4.0f;</div>
 <div class="line"> </div>
 <div class="line">    <span class="keywordtype">void</span> Update() override;</div>
 <div class="line">};</div>
-<div class="ttc" id="a_engine_8h_html"><div class="ttname"><a href="_engine_8h.html">Engine.h</a></div></div>
-<div class="ttc" id="a_property_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
-<div class="ttc" id="a_property_8h_html_a43f35439cb2726989f3e76e2c6f10f09"><div class="ttname"><a href="_property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a></div><div class="ttdeci">#define DEKI_DESCRIPTION(text)</div><div class="ttdef"><b>Definition</b> Property.h:600</div></div>
-<div class="ttc" id="a_property_8h_html_a444f6843fb928d729e8a900abd7e187d"><div class="ttname"><a href="_property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a></div><div class="ttdeci">#define DEKI_CATEGORY(text)</div><div class="ttdef"><b>Definition</b> Property.h:599</div></div>
-<div class="ttc" id="a_property_8h_html_a47a2d6cf976408862272dda2f46de7be"><div class="ttname"><a href="_property_8h.html#a47a2d6cf976408862272dda2f46de7be">DEKI_TOOLTIP</a></div><div class="ttdeci">#define DEKI_TOOLTIP(text)</div><div class="ttdef"><b>Definition</b> Property.h:106</div></div>
-<div class="ttc" id="a_property_8h_html_aad9b96e0e5258939a09d5adad1a02cef"><div class="ttname"><a href="_property_8h.html#aad9b96e0e5258939a09d5adad1a02cef">DEKI_RANGE</a></div><div class="ttdeci">#define DEKI_RANGE(minVal, maxVal)</div><div class="ttdef"><b>Definition</b> Property.h:110</div></div>
-<div class="ttc" id="anamespace_deki_html"><div class="ttname"><a href="namespace_deki.html">Deki</a></div><div class="ttdef"><b>Definition</b> AssetLookupTable.h:17</div></div>
+<div class="ttc" id="aEngine_8h_html"><div class="ttname"><a href="Engine_8h.html">Engine.h</a></div></div>
+<div class="ttc" id="aProperty_8h_html_a0cf2760751553ecc4784df4298f0b8da"><div class="ttname"><a href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div><div class="ttdeci">#define DEKI_EXPORT</div><div class="ttdef"><b>Definition</b> Property.h:104</div></div>
+<div class="ttc" id="aProperty_8h_html_a43f35439cb2726989f3e76e2c6f10f09"><div class="ttname"><a href="Property_8h.html#a43f35439cb2726989f3e76e2c6f10f09">DEKI_DESCRIPTION</a></div><div class="ttdeci">#define DEKI_DESCRIPTION(text)</div><div class="ttdef"><b>Definition</b> Property.h:600</div></div>
+<div class="ttc" id="aProperty_8h_html_a444f6843fb928d729e8a900abd7e187d"><div class="ttname"><a href="Property_8h.html#a444f6843fb928d729e8a900abd7e187d">DEKI_CATEGORY</a></div><div class="ttdeci">#define DEKI_CATEGORY(text)</div><div class="ttdef"><b>Definition</b> Property.h:599</div></div>
+<div class="ttc" id="aProperty_8h_html_a47a2d6cf976408862272dda2f46de7be"><div class="ttname"><a href="Property_8h.html#a47a2d6cf976408862272dda2f46de7be">DEKI_TOOLTIP</a></div><div class="ttdeci">#define DEKI_TOOLTIP(text)</div><div class="ttdef"><b>Definition</b> Property.h:106</div></div>
+<div class="ttc" id="aProperty_8h_html_aad9b96e0e5258939a09d5adad1a02cef"><div class="ttname"><a href="Property_8h.html#aad9b96e0e5258939a09d5adad1a02cef">DEKI_RANGE</a></div><div class="ttdeci">#define DEKI_RANGE(minVal, maxVal)</div><div class="ttdef"><b>Definition</b> Property.h:110</div></div>
+<div class="ttc" id="anamespaceDeki_html"><div class="ttname"><a href="namespaceDeki.html">Deki</a></div><div class="ttdef"><b>Definition</b> AssetLookupTable.h:17</div></div>
 </div><!-- fragment --><p><span class="tt">src/Player.cpp</span>:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;Player.h&quot;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> Player::Update()</div>
 <div class="line">{</div>
 <div class="line">    <span class="comment">// The time since the last frame is in milliseconds.</span></div>
-<div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> seconds = <a class="code hl_function" href="class_deki_1_1_time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a>() * 0.001f;</div>
-<div class="line">    <a class="code hl_class" href="class_deki_1_1_object.html">Deki::Object</a>* me = GetOwner();</div>
+<div class="line">    <span class="keyword">const</span> <span class="keywordtype">float</span> seconds = <a class="code hl_function" href="classDeki_1_1Time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a>() * 0.001f;</div>
+<div class="line">    <a class="code hl_class" href="classDeki_1_1Object.html">Deki::Object</a>* me = GetOwner();</div>
 <div class="line">    me-&gt;SetWorldPosition(me-&gt;GetWorldX() + speed * seconds, me-&gt;GetWorldY());</div>
 <div class="line">}</div>
-<div class="ttc" id="aclass_deki_1_1_object_html"><div class="ttname"><a href="class_deki_1_1_object.html">Deki::Object</a></div><div class="ttdoc">A node in the scene: a name, components, children and, in most builds, a transform.</div><div class="ttdef"><b>Definition</b> Object.h:66</div></div>
-<div class="ttc" id="aclass_deki_1_1_time_html_a38abea23eef892af5f8132a6bd624ece"><div class="ttname"><a href="class_deki_1_1_time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a></div><div class="ttdeci">static float GetDeltaTimeF()</div><div class="ttdoc">Duration of the last frame in milliseconds, with sub-millisecond precision.</div></div>
+<div class="ttc" id="aclassDeki_1_1Object_html"><div class="ttname"><a href="classDeki_1_1Object.html">Deki::Object</a></div><div class="ttdoc">A node in the scene: a name, components, children and, in most builds, a transform.</div><div class="ttdef"><b>Definition</b> Object.h:66</div></div>
+<div class="ttc" id="aclassDeki_1_1Time_html_a38abea23eef892af5f8132a6bd624ece"><div class="ttname"><a href="classDeki_1_1Time.html#a38abea23eef892af5f8132a6bd624ece">Deki::Time::GetDeltaTimeF</a></div><div class="ttdeci">static float GetDeltaTimeF()</div><div class="ttdoc">Duration of the last frame in milliseconds, with sub-millisecond precision.</div></div>
 </div><!-- fragment --><p>Save, and the editor rebuilds your code. <b>Add Component</b> now lists <b>Player</b>.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-components-fields-in-the-inspector"></a>
 Fields in the Inspector</h1>
-<p><span class="tt"><a class="el" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></span> shows a field in the Inspector and saves it in the scene. It works on numbers, <span class="tt">bool</span>, <span class="tt">std::string</span>, <span class="tt"><a class="el" href="class_deki_1_1_color.html" title="An RGBA colour, 8 bits per channel, with conversions to and from packed formats (RGB565,...">Deki::Color</a></span> and references to objects and assets.</p>
+<p><span class="tt"><a class="el" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></span> shows a field in the Inspector and saves it in the scene. It works on numbers, <span class="tt">bool</span>, <span class="tt">std::string</span>, <span class="tt"><a class="el" href="classDeki_1_1Color.html" title="An RGBA colour, 8 bits per channel, with conversions to and from packed formats (RGB565,...">Deki::Color</a></span> and references to objects and assets.</p>
 <div class="image">
 <img src="component-fields.png" alt=""/>
 <div class="caption">
 A component's fields in the Inspector</div></div>
-    <p><span class="tt"><a class="el" href="_property_8h.html#a47a2d6cf976408862272dda2f46de7be">DEKI_TOOLTIP</a></span> adds the text shown on hover, and <span class="tt"><a class="el" href="_property_8h.html#aad9b96e0e5258939a09d5adad1a02cef">DEKI_RANGE</a></span> limits the value.</p>
+    <p><span class="tt"><a class="el" href="Property_8h.html#a47a2d6cf976408862272dda2f46de7be">DEKI_TOOLTIP</a></span> adds the text shown on hover, and <span class="tt"><a class="el" href="Property_8h.html#aad9b96e0e5258939a09d5adad1a02cef">DEKI_RANGE</a></span> limits the value.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-components-when-your-code-runs"></a>
 When your code runs</h1>
 <table class="markdownTable">
@@ -255,48 +255,48 @@ Other components</h1>
 <div class="line"> </div>
 <div class="line"><span class="keyword">auto</span>* sprite = GetOwner()-&gt;GetComponent&lt;Deki2D::SpriteComponent&gt;();</div>
 </div><!-- fragment --><p>To reach another object, add a field and pick the object in the Inspector:</p>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_object_ref_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="ObjectRef_8h.html">deki/reflection/ObjectRef.h</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &quot;TextComponent.h&quot;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line"><a class="code hl_struct" href="struct_deki_1_1_object_ref.html">Deki::ObjectRef&lt;Deki2D::TextComponent&gt;</a> scoreText;</div>
-<div class="ttc" id="a_object_ref_8h_html"><div class="ttname"><a href="_object_ref_8h.html">ObjectRef.h</a></div></div>
-<div class="ttc" id="astruct_deki_1_1_object_ref_html"><div class="ttname"><a href="struct_deki_1_1_object_ref.html">Deki::ObjectRef</a></div><div class="ttdoc">An object reference the user assigns in the editor.</div><div class="ttdef"><b>Definition</b> ObjectRef.h:49</div></div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line"><a class="code hl_struct" href="structDeki_1_1ObjectRef.html">Deki::ObjectRef&lt;Deki2D::TextComponent&gt;</a> scoreText;</div>
+<div class="ttc" id="aObjectRef_8h_html"><div class="ttname"><a href="ObjectRef_8h.html">ObjectRef.h</a></div></div>
+<div class="ttc" id="astructDeki_1_1ObjectRef_html"><div class="ttname"><a href="structDeki_1_1ObjectRef.html">Deki::ObjectRef</a></div><div class="ttdoc">An object reference the user assigns in the editor.</div><div class="ttdef"><b>Definition</b> ObjectRef.h:49</div></div>
 </div><!-- fragment --><div class="fragment"><div class="line">scoreText.Get()-&gt;SetText(<span class="stringliteral">&quot;Score: 10&quot;</span>);</div>
 </div><!-- fragment --><p><span class="tt">Get()</span> returns nothing if the field is empty or the object has gone, so check it when either can happen. You can also find an object by name:</p>
-<div class="fragment"><div class="line"><a class="code hl_class" href="class_deki_1_1_scene.html">Deki::Scene</a>* scene = GetOwner()-&gt;GetOwnerScene();</div>
-<div class="line"><a class="code hl_class" href="class_deki_1_1_object.html">Deki::Object</a>* door = scene-&gt;<a class="code hl_function" href="class_deki_1_1_scene.html#ae1d9ed50d26c561da35b6dcedf89513a">FindDekiObject</a>(<span class="stringliteral">&quot;Door&quot;</span>);</div>
-<div class="ttc" id="aclass_deki_1_1_scene_html"><div class="ttname"><a href="class_deki_1_1_scene.html">Deki::Scene</a></div><div class="ttdoc">A scene: objects with components, and Deki&#39;s basic unit of content.</div><div class="ttdef"><b>Definition</b> Scene.h:33</div></div>
-<div class="ttc" id="aclass_deki_1_1_scene_html_ae1d9ed50d26c561da35b6dcedf89513a"><div class="ttname"><a href="class_deki_1_1_scene.html#ae1d9ed50d26c561da35b6dcedf89513a">Deki::Scene::FindDekiObject</a></div><div class="ttdeci">Object * FindDekiObject(const std::string &amp;name)</div><div class="ttdoc">The first object with this name, or this id, anywhere in the scene.</div></div>
+<div class="fragment"><div class="line"><a class="code hl_class" href="classDeki_1_1Scene.html">Deki::Scene</a>* scene = GetOwner()-&gt;GetOwnerScene();</div>
+<div class="line"><a class="code hl_class" href="classDeki_1_1Object.html">Deki::Object</a>* door = scene-&gt;<a class="code hl_function" href="classDeki_1_1Scene.html#ae1d9ed50d26c561da35b6dcedf89513a">FindDekiObject</a>(<span class="stringliteral">&quot;Door&quot;</span>);</div>
+<div class="ttc" id="aclassDeki_1_1Scene_html"><div class="ttname"><a href="classDeki_1_1Scene.html">Deki::Scene</a></div><div class="ttdoc">A scene: objects with components, and Deki&#39;s basic unit of content.</div><div class="ttdef"><b>Definition</b> Scene.h:33</div></div>
+<div class="ttc" id="aclassDeki_1_1Scene_html_ae1d9ed50d26c561da35b6dcedf89513a"><div class="ttname"><a href="classDeki_1_1Scene.html#ae1d9ed50d26c561da35b6dcedf89513a">Deki::Scene::FindDekiObject</a></div><div class="ttdeci">Object * FindDekiObject(const std::string &amp;name)</div><div class="ttdoc">The first object with this name, or this id, anywhere in the scene.</div></div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="guide-components-making-and-removing-objects"></a>
 Making and removing objects</h1>
-<div class="fragment"><div class="line"><a class="code hl_class" href="class_deki_1_1_object.html">Deki::Object</a>* coin = scene-&gt;<a class="code hl_function" href="class_deki_1_1_scene.html#a99125f1d00a0dd04978fa9af5156e6dd">CreateDekiObject</a>(<span class="stringliteral">&quot;Coin&quot;</span>);</div>
+<div class="fragment"><div class="line"><a class="code hl_class" href="classDeki_1_1Object.html">Deki::Object</a>* coin = scene-&gt;<a class="code hl_function" href="classDeki_1_1Scene.html#a99125f1d00a0dd04978fa9af5156e6dd">CreateDekiObject</a>(<span class="stringliteral">&quot;Coin&quot;</span>);</div>
 <div class="line">coin-&gt;SetWorldPosition(1.0f, 2.0f);</div>
-<div class="line">coin-&gt;<a class="code hl_function" href="class_deki_1_1_object.html#af5fc9dcf728c8990c6ee91d535c56f45">AddComponent</a>&lt;Spin&gt;();</div>
-<div class="ttc" id="aclass_deki_1_1_object_html_af5fc9dcf728c8990c6ee91d535c56f45"><div class="ttname"><a href="class_deki_1_1_object.html#af5fc9dcf728c8990c6ee91d535c56f45">Deki::Object::AddComponent</a></div><div class="ttdeci">T * AddComponent(Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> Object.h:335</div></div>
-<div class="ttc" id="aclass_deki_1_1_scene_html_a99125f1d00a0dd04978fa9af5156e6dd"><div class="ttname"><a href="class_deki_1_1_scene.html#a99125f1d00a0dd04978fa9af5156e6dd">Deki::Scene::CreateDekiObject</a></div><div class="ttdeci">Object * CreateDekiObject(const std::string &amp;name=&quot;DekiObject&quot;)</div></div>
+<div class="line">coin-&gt;<a class="code hl_function" href="classDeki_1_1Object.html#af5fc9dcf728c8990c6ee91d535c56f45">AddComponent</a>&lt;Spin&gt;();</div>
+<div class="ttc" id="aclassDeki_1_1Object_html_af5fc9dcf728c8990c6ee91d535c56f45"><div class="ttname"><a href="classDeki_1_1Object.html#af5fc9dcf728c8990c6ee91d535c56f45">Deki::Object::AddComponent</a></div><div class="ttdeci">T * AddComponent(Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> Object.h:335</div></div>
+<div class="ttc" id="aclassDeki_1_1Scene_html_a99125f1d00a0dd04978fa9af5156e6dd"><div class="ttname"><a href="classDeki_1_1Scene.html#a99125f1d00a0dd04978fa9af5156e6dd">Deki::Scene::CreateDekiObject</a></div><div class="ttdeci">Object * CreateDekiObject(const std::string &amp;name=&quot;DekiObject&quot;)</div></div>
 </div><!-- fragment --><p>To make many copies of something you built in the editor, save it as its own scene and point a field at it. Each call makes a copy and returns its root:</p>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="_asset_ref_8h.html">deki/assets/AssetRef.h</a>&gt;</span></div>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="AssetRef_8h.html">deki/assets/AssetRef.h</a>&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line"><a class="code hl_struct" href="struct_deki_1_1_asset_ref.html">Deki::AssetRef&lt;Deki::Scene&gt;</a> coinScene;</div>
-<div class="ttc" id="a_asset_ref_8h_html"><div class="ttname"><a href="_asset_ref_8h.html">AssetRef.h</a></div></div>
-<div class="ttc" id="astruct_deki_1_1_asset_ref_html"><div class="ttname"><a href="struct_deki_1_1_asset_ref.html">Deki::AssetRef</a></div><div class="ttdoc">Typed asset reference: use it like a T*.</div><div class="ttdef"><b>Definition</b> AssetRef.h:40</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><a class="code hl_class" href="class_deki_1_1_object.html">Deki::Object</a>* copy = coinScene-&gt;Instantiate(scene, 3.0f, 1.0f);</div>
+<div class="line"><a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line"><a class="code hl_struct" href="structDeki_1_1AssetRef.html">Deki::AssetRef&lt;Deki::Scene&gt;</a> coinScene;</div>
+<div class="ttc" id="aAssetRef_8h_html"><div class="ttname"><a href="AssetRef_8h.html">AssetRef.h</a></div></div>
+<div class="ttc" id="astructDeki_1_1AssetRef_html"><div class="ttname"><a href="structDeki_1_1AssetRef.html">Deki::AssetRef</a></div><div class="ttdoc">Typed asset reference: use it like a T*.</div><div class="ttdef"><b>Definition</b> AssetRef.h:40</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><a class="code hl_class" href="classDeki_1_1Object.html">Deki::Object</a>* copy = coinScene-&gt;Instantiate(scene, 3.0f, 1.0f);</div>
 </div><!-- fragment --><p>Remove an object with <span class="tt">scene-&gt;DestroyDekiObject(coin)</span>. It is safe from inside any component, including one on that object.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-components-changing-scene"></a>
 Changing scene</h1>
-<div class="fragment"><div class="line"><a class="code hl_define" href="_property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
-<div class="line"><a class="code hl_struct" href="struct_deki_1_1_asset_ref.html">Deki::AssetRef&lt;Deki::Scene&gt;</a> nextLevel;</div>
-</div><!-- fragment --><div class="fragment"><div class="line"><a class="code hl_function" href="class_deki_1_1_engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a>().<a class="code hl_function" href="class_deki_1_1_engine.html#af5fca93ae3d9ec6de6f31cedd8137aac">OpenScene</a>(nextLevel);</div>
-<div class="ttc" id="aclass_deki_1_1_engine_html_a40915f4a293d3b18e9d4fc98b88f206b"><div class="ttname"><a href="class_deki_1_1_engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a></div><div class="ttdeci">static Engine &amp; GetInstance()</div></div>
-<div class="ttc" id="aclass_deki_1_1_engine_html_af5fca93ae3d9ec6de6f31cedd8137aac"><div class="ttname"><a href="class_deki_1_1_engine.html#af5fca93ae3d9ec6de6f31cedd8137aac">Deki::Engine::OpenScene</a></div><div class="ttdeci">void OpenScene(const AssetRefBase &amp;scene)</div><div class="ttdoc">Opens the scene scene refers to (an AssetRef&lt;Scene&gt;) once this frame&#39;s updates are done: the scene be...</div></div>
+<div class="fragment"><div class="line"><a class="code hl_define" href="Property_8h.html#a0cf2760751553ecc4784df4298f0b8da">DEKI_EXPORT</a></div>
+<div class="line"><a class="code hl_struct" href="structDeki_1_1AssetRef.html">Deki::AssetRef&lt;Deki::Scene&gt;</a> nextLevel;</div>
+</div><!-- fragment --><div class="fragment"><div class="line"><a class="code hl_function" href="classDeki_1_1Engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a>().<a class="code hl_function" href="classDeki_1_1Engine.html#af5fca93ae3d9ec6de6f31cedd8137aac">OpenScene</a>(nextLevel);</div>
+<div class="ttc" id="aclassDeki_1_1Engine_html_a40915f4a293d3b18e9d4fc98b88f206b"><div class="ttname"><a href="classDeki_1_1Engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a></div><div class="ttdeci">static Engine &amp; GetInstance()</div></div>
+<div class="ttc" id="aclassDeki_1_1Engine_html_af5fca93ae3d9ec6de6f31cedd8137aac"><div class="ttname"><a href="classDeki_1_1Engine.html#af5fca93ae3d9ec6de6f31cedd8137aac">Deki::Engine::OpenScene</a></div><div class="ttdeci">void OpenScene(const AssetRefBase &amp;scene)</div><div class="ttdoc">Opens the scene scene refers to (an AssetRef&lt;Scene&gt;) once this frame&#39;s updates are done: the scene be...</div></div>
 </div><!-- fragment --><p>The old scene is freed before the next one loads, so the two are never in memory together.</p>
 <h1 class="doxsection"><a class="anchor" id="guide-components-printing-to-the-console"></a>
 Printing to the Console</h1>
-<div class="fragment"><div class="line"><a class="code hl_define" href="_log_system_8h.html#a4555928101e01d25ec8f006def3eb7ed">DEKI_LOG_INFO</a>(<span class="stringliteral">&quot;Score: %d&quot;</span>, score);</div>
-<div class="ttc" id="a_log_system_8h_html_a4555928101e01d25ec8f006def3eb7ed"><div class="ttname"><a href="_log_system_8h.html#a4555928101e01d25ec8f006def3eb7ed">DEKI_LOG_INFO</a></div><div class="ttdeci">#define DEKI_LOG_INFO(fmt,...)</div><div class="ttdef"><b>Definition</b> LogSystem.h:60</div></div>
-</div><!-- fragment --><p><span class="tt"><a class="el" href="_log_system_8h.html#ae92a440abe0580d432cdb91c4cb0c192">DEKI_LOG_WARNING</a></span> and <span class="tt"><a class="el" href="_log_system_8h.html#aa049175c9a04ee33486a881babb4d2c7">DEKI_LOG_ERROR</a></span> work the same way. They need <span class="tt">#include &lt;<a class="el" href="_log_system_8h.html">deki/LogSystem.h</a>&gt;</span>. On a device the text goes to the serial port.</p>
+<div class="fragment"><div class="line"><a class="code hl_define" href="LogSystem_8h.html#a4555928101e01d25ec8f006def3eb7ed">DEKI_LOG_INFO</a>(<span class="stringliteral">&quot;Score: %d&quot;</span>, score);</div>
+<div class="ttc" id="aLogSystem_8h_html_a4555928101e01d25ec8f006def3eb7ed"><div class="ttname"><a href="LogSystem_8h.html#a4555928101e01d25ec8f006def3eb7ed">DEKI_LOG_INFO</a></div><div class="ttdeci">#define DEKI_LOG_INFO(fmt,...)</div><div class="ttdef"><b>Definition</b> LogSystem.h:60</div></div>
+</div><!-- fragment --><p><span class="tt"><a class="el" href="LogSystem_8h.html#ae92a440abe0580d432cdb91c4cb0c192">DEKI_LOG_WARNING</a></span> and <span class="tt"><a class="el" href="LogSystem_8h.html#aa049175c9a04ee33486a881babb4d2c7">DEKI_LOG_ERROR</a></span> work the same way. They need <span class="tt">#include &lt;<a class="el" href="LogSystem_8h.html">deki/LogSystem.h</a>&gt;</span>. On a device the text goes to the serial port.</p>
 <p> 
 <nav class="deki-steps"><a class="deki-step deki-step-back" href="guide-coming-from-lvgl.html"><span>Previous</span>Coming from LVGL</a><a class="deki-step deki-step-on" href="guide-sprites.html"><span>Next</span>Sprites</a></nav>
  </p>

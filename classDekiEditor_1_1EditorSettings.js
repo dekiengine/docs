@@ -1,0 +1,27 @@
+var classDekiEditor_1_1EditorSettings =
+[
+    [ "PackageDepInfo", "structDekiEditor_1_1EditorSettings_1_1PackageDepInfo.html", "structDekiEditor_1_1EditorSettings_1_1PackageDepInfo" ],
+    [ "FlushIfDirty", "classDekiEditor_1_1EditorSettings.html#a9b9833531e8deab56d4fb2d03eac0943", null ],
+    [ "GetBool", "classDekiEditor_1_1EditorSettings.html#af087bc8e1383ee6356a9b56badecbb50", null ],
+    [ "GetBuildDir", "classDekiEditor_1_1EditorSettings.html#a80e49286295f52fdd6cb5a03facba739", null ],
+    [ "GetCMakeLocationArgs", "classDekiEditor_1_1EditorSettings.html#a72a8fc634d987f9a96133c6b44a2965a", null ],
+    [ "GetDepsDir", "classDekiEditor_1_1EditorSettings.html#a3a512723fb513593625b721b32d59ea9", null ],
+    [ "GetEnginePath", "classDekiEditor_1_1EditorSettings.html#ac3a1fa27ff07f95c84f639f8dd20b643", null ],
+    [ "GetFocusedWindow", "classDekiEditor_1_1EditorSettings.html#a0c78a1b1e85d43aff3407197f09e37ce", null ],
+    [ "GetImGuiIniPath", "classDekiEditor_1_1EditorSettings.html#a0015682ed017c2cb368aaf4c9ad3a8f8", null ],
+    [ "GetLastProjectPath", "classDekiEditor_1_1EditorSettings.html#a00564ba4dc67b78fb916cea327eee082", null ],
+    [ "GetPanelOpen", "classDekiEditor_1_1EditorSettings.html#a3ba88772ae610f5791f79e909ae42453", null ],
+    [ "GetPlatformDependencies", "classDekiEditor_1_1EditorSettings.html#a50efa1750fe0a1a8115a8f068a0b58d5", null ],
+    [ "GetSdkDir", "classDekiEditor_1_1EditorSettings.html#a7583c0088c98b4d13283971f33722af9", null ],
+    [ "GetSdl3IncludeDir", "classDekiEditor_1_1EditorSettings.html#a7c474b3d9b4e8905d26d41abfdc7be41", null ],
+    [ "GetSdl3LibDir", "classDekiEditor_1_1EditorSettings.html#ae58c8f9277702ef6ecb1fcf302562c44", null ],
+    [ "GetSettingsDir", "classDekiEditor_1_1EditorSettings.html#a3ee043793de74a2026ade1e694a81745", null ],
+    [ "GetString", "classDekiEditor_1_1EditorSettings.html#a599c471b05b023e813425745bc5ea389", null ],
+    [ "Load", "classDekiEditor_1_1EditorSettings.html#ad9f9c08bd516a5f757d75ece220d7d76", null ],
+    [ "Save", "classDekiEditor_1_1EditorSettings.html#a4c94117712bfa4a0c137a3915f492c36", null ],
+    [ "SetBool", "classDekiEditor_1_1EditorSettings.html#a8f604c4807052dd7cf9f28bbf24d1c94", null ],
+    [ "SetFocusedWindow", "classDekiEditor_1_1EditorSettings.html#ac5617d4d3cb344ec9f58ff9d95e1a768", null ],
+    [ "SetLastProjectPath", "classDekiEditor_1_1EditorSettings.html#a4dabedd3d98da9b0f3f4ebb16fdc1216", null ],
+    [ "SetPanelOpen", "classDekiEditor_1_1EditorSettings.html#ab549b881ebb155b2aab86103dcf0ed79", null ],
+    [ "SetString", "classDekiEditor_1_1EditorSettings.html#a523f77f5de4e242c11c10a24a6056b38", null ]
+];

@@ -1,0 +1,7 @@
+var classDekiEditor_1_1CreateMenuRegistry =
+[
+    [ "Clear", "classDekiEditor_1_1CreateMenuRegistry.html#a30b36e7e4dfe0b1f881c3edc519ccef5", null ],
+    [ "GetEntries", "classDekiEditor_1_1CreateMenuRegistry.html#aa13668b3155df0c97d47015cd77ad780", null ],
+    [ "Instance", "classDekiEditor_1_1CreateMenuRegistry.html#a5dffce358fe04bb1948453886d761a31", null ],
+    [ "Register", "classDekiEditor_1_1CreateMenuRegistry.html#a6dc38de555e71007064c3da4567f6a15", null ]
+];

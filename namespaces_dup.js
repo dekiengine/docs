@@ -1,8 +1,8 @@
 var namespaces_dup =
 [
-    [ "Deki", "namespace_deki.html", "namespace_deki" ],
-    [ "Deki2D", "namespace_deki2_d.html", null ],
-    [ "DekiEditor", "namespace_deki_editor.html", "namespace_deki_editor" ],
-    [ "DekiNodeGraph", "namespace_deki_node_graph.html", null ],
-    [ "DekiRendering", "namespace_deki_rendering.html", null ]
+    [ "Deki", "namespaceDeki.html", "namespaceDeki" ],
+    [ "Deki2D", "namespaceDeki2D.html", null ],
+    [ "DekiEditor", "namespaceDekiEditor.html", "namespaceDekiEditor" ],
+    [ "DekiNodeGraph", "namespaceDekiNodeGraph.html", null ],
+    [ "DekiRendering", "namespaceDekiRendering.html", null ]
 ];

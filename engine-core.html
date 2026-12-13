@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.50.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -264,7 +264,7 @@ MeshStandInComponent</h2>
 <h2 class="doxsection"><a class="anchor" id="engine-platformsetupcomponent"></a>
 PlatformSetupComponent</h2>
 <p>Runs each Setup Component in order at boot, then loads the startup scene.</p>
-<p>Inspector name: Platform Setup Component · Category: System · Type: <span class="tt"><a class="el" href="class_deki_1_1_platform_setup_component.html" title="Runs the boot scene&#39;s SetupComponents (such as SDCardComponent) one at a time, in order,...">Deki::PlatformSetupComponent</a></span> · Flags: boot scene only</p>
+<p>Inspector name: Platform Setup Component · Category: System · Type: <span class="tt"><a class="el" href="classDeki_1_1PlatformSetupComponent.html" title="Runs the boot scene&#39;s SetupComponents (such as SDCardComponent) one at a time, in order,...">Deki::PlatformSetupComponent</a></span> · Flags: boot scene only</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Property  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Default  </th></tr>
@@ -282,14 +282,12 @@ RendererComponent</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">ignoreClip</span>  </td><td class="markdownTableBodyNone">bool  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Draw even when an ancestor clips its children. For something that must escape its container, like a dropdown.  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">pixelSnap</span>  </td><td class="markdownTableBodyNone">bool  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">Round the final position to whole pixels. Keeps pixel art crisp; leave it off for something that should move smoothly at small steps.  </td></tr>
-<tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">alphaMode</span>  </td><td class="markdownTableBodyNone">enum  </td><td class="markdownTableBodyNone"><span class="tt">Blend</span>, <span class="tt">OrderedDither</span>  </td><td class="markdownTableBodyNone">How partial-alpha pixels are rendered. Blend = smooth alpha blend (slower, no artifacts). OrderedDither = stippling pattern (much faster, visible dither — best for fades and retro pixel art).  </td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="engine-screenanchor"></a>
 ScreenAnchor</h2>
 <p>Keeps the object at a point on the screen, such as a corner, on every screen size.</p>
-<p>Inspector name: Screen Anchor · Category: Core · Type: <span class="tt"><a class="el" href="class_deki_1_1_screen_anchor.html" title="Keeps its object at a point on the screen, such as the top-left corner, on every screen size and whil...">Deki::ScreenAnchor</a></span></p>
+<p>Inspector name: Screen Anchor · Category: Core · Type: <span class="tt"><a class="el" href="classDeki_1_1ScreenAnchor.html" title="Keeps its object at a point on the screen, such as the top-left corner, on every screen size and whil...">Deki::ScreenAnchor</a></span></p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Property  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Default  </th><th class="markdownTableHeadNone">Constraints  </th><th class="markdownTableHeadNone">Description  </th></tr>
@@ -304,14 +302,14 @@ ScreenAnchor</h2>
 </table>
 <h2 class="doxsection"><a class="anchor" id="engine-setupcomponent"></a>
 SetupComponent</h2>
-<p>Inspector name: Setup Component · Category: System · Type: <span class="tt"><a class="el" href="class_deki_1_1_setup_component.html" title="Base class for components that need asynchronous setup at boot.">Deki::SetupComponent</a></span> · Flags: abstract</p>
+<p>Inspector name: Setup Component · Category: System · Type: <span class="tt"><a class="el" href="classDeki_1_1SetupComponent.html" title="Base class for components that need asynchronous setup at boot.">Deki::SetupComponent</a></span> · Flags: abstract</p>
 <p>No reflected properties.</p>
 <h1 class="doxsection"><a class="anchor" id="engine-project-settings"></a>
 Project settings</h1>
 <h2 class="doxsection"><a class="anchor" id="engine-core-settings"></a>
 Core settings</h2>
 <p>Project settings section <span class="tt">Core</span> (CoreProjectSettings).</p>
-<p>Category: Settings · Type: <span class="tt"><a class="el" href="class_deki_1_1_core_project_settings.html" title="The Core section of the project settings: FPS cap and target frame rate.">Deki::CoreProjectSettings</a></span></p>
+<p>Category: Settings · Type: <span class="tt"><a class="el" href="classDeki_1_1CoreProjectSettings.html" title="The Core section of the project settings: FPS cap and target frame rate.">Deki::CoreProjectSettings</a></span></p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Property  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Default  </th><th class="markdownTableHeadNone">Constraints  </th><th class="markdownTableHeadNone">Description  </th></tr>
@@ -323,7 +321,7 @@ Core settings</h2>
 <h2 class="doxsection"><a class="anchor" id="engine-units-settings"></a>
 Units settings</h2>
 <p>Project settings section <span class="tt">Units</span> (UnitProjectSettings).</p>
-<p>Category: Settings · Type: <span class="tt"><a class="el" href="class_deki_1_1_unit_project_settings.html" title="The Units section of the project settings: inspector units and world scale.">Deki::UnitProjectSettings</a></span></p>
+<p>Category: Settings · Type: <span class="tt"><a class="el" href="classDeki_1_1UnitProjectSettings.html" title="The Units section of the project settings: inspector units and world scale.">Deki::UnitProjectSettings</a></span></p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Property  </th><th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Default  </th><th class="markdownTableHeadNone">Constraints  </th><th class="markdownTableHeadNone">Description  </th></tr>

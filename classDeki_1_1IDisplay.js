@@ -1,0 +1,27 @@
+var classDeki_1_1IDisplay =
+[
+    [ "~IDisplay", "classDeki_1_1IDisplay.html#a45331ac37b72d54727b97ddc2c7d2153", null ],
+    [ "ClearActiveUIOverlay", "classDeki_1_1IDisplay.html#a77e6b359312a0c6fc2e7d2bd4a37222a", null ],
+    [ "CreateUIOverlay", "classDeki_1_1IDisplay.html#a00ac0f8939bf8d1d7d4f195820021866", null ],
+    [ "DestroyUIOverlay", "classDeki_1_1IDisplay.html#a2476207c3440689e8be668ae21e971d3", null ],
+    [ "GetColorFormat", "classDeki_1_1IDisplay.html#ac9a7fdf60a12e4bb3b45aeb79a47c92e", null ],
+    [ "GetDisplaySize", "classDeki_1_1IDisplay.html#a22561fd38eee67d10e4b79ec7d16e080", null ],
+    [ "GetFramesShown", "classDeki_1_1IDisplay.html#a5f38e2d61c772fcea7d4b03f02ee7957", null ],
+    [ "GetRefreshPeriodUs", "classDeki_1_1IDisplay.html#a7a76ba09fbaeb9484da956bf5587b259", null ],
+    [ "GetRenderBuffer", "classDeki_1_1IDisplay.html#a3e5d83297941951d661b9eabffc338da", null ],
+    [ "HasBrightness", "classDeki_1_1IDisplay.html#a29ce5efed134e643db903f2359966485", null ],
+    [ "Initialize", "classDeki_1_1IDisplay.html#a6fc2d7ae724b41cd1ac212f5e0401888", null ],
+    [ "IsInitialized", "classDeki_1_1IDisplay.html#aeb236ab0c5867bc5545efb5bd9bbf96f", null ],
+    [ "Present", "classDeki_1_1IDisplay.html#a3d173edc4398d2d2a667c6c08805cdb8", null ],
+    [ "PresentRegions", "classDeki_1_1IDisplay.html#abc40d95a208de0c5913178981404a36f", null ],
+    [ "ProcessEvents", "classDeki_1_1IDisplay.html#a11b55c481eae1c67112fb537388df2a3", null ],
+    [ "RequestFullRefresh", "classDeki_1_1IDisplay.html#a93392c7d59e1e577d1a79ad5d9e8d4e8", null ],
+    [ "SetActiveUIOverlay", "classDeki_1_1IDisplay.html#aa38c6db454384b481f15645deffb5000", null ],
+    [ "SetBacklight", "classDeki_1_1IDisplay.html#ac43afb8bae1bbd35505d0f5e6f13f3cf", null ],
+    [ "SetBrightness", "classDeki_1_1IDisplay.html#a8e6c9f848c23aaad47bde1d748f8e13c", null ],
+    [ "SetRefreshesPerFrame", "classDeki_1_1IDisplay.html#a1044251d2d47399b7501e33f8612bb9b", null ],
+    [ "Shutdown", "classDeki_1_1IDisplay.html#a4a55efde692e971b27ed4ca192372c81", null ],
+    [ "SupportsPartialPresent", "classDeki_1_1IDisplay.html#a4992939c99125ae6db1f367d4263d20e", null ],
+    [ "UpdateUIOverlay", "classDeki_1_1IDisplay.html#a56ee21df1608396d8b2f6aabeacdbf3e", null ],
+    [ "UpdateUIOverlayRGB565A8", "classDeki_1_1IDisplay.html#a3fd3b948b6534dc3eae7eb30996655e4", null ]
+];

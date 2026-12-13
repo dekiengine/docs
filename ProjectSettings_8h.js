@@ -1,0 +1,27 @@
+var ProjectSettings_8h =
+[
+    [ "Deki::ProjectSettings::DisplaySettings", "structDeki_1_1ProjectSettings_1_1DisplaySettings.html", "structDeki_1_1ProjectSettings_1_1DisplaySettings" ],
+    [ "Deki::ProjectSettings::FileHeader", "structDeki_1_1ProjectSettings_1_1FileHeader.html", "structDeki_1_1ProjectSettings_1_1FileHeader" ],
+    [ "Deki::ProjectSettings::RuntimeSettings", "structDeki_1_1ProjectSettings_1_1RuntimeSettings.html", "structDeki_1_1ProjectSettings_1_1RuntimeSettings" ],
+    [ "Deki::ProjectSettings::GetAssetStorage", "namespaceDeki_1_1ProjectSettings.html#a53b9fe8e2a8d4eb8629bdd44f5e36be6", null ],
+    [ "Deki::ProjectSettings::GetPassCount", "namespaceDeki_1_1ProjectSettings.html#af40d68695cc65e961d3cc2616d202aa1", null ],
+    [ "Deki::ProjectSettings::GetPassName", "namespaceDeki_1_1ProjectSettings.html#ad64bb5928fb4b3bfb71516c82fa04edd", null ],
+    [ "Deki::ProjectSettings::GetRenderPipeline", "namespaceDeki_1_1ProjectSettings.html#a2567174a33b1829969a67f85a855fe8b", null ],
+    [ "Deki::ProjectSettings::GetScreenDiagonalInches", "namespaceDeki_1_1ProjectSettings.html#ae80d1fb466eed82946b156921c86b60d", null ],
+    [ "Deki::ProjectSettings::GetStartupScene", "namespaceDeki_1_1ProjectSettings.html#a3ede2597091ba3cbec425d5fbdd4899d", null ],
+    [ "Deki::ProjectSettings::GetTargetFPS", "namespaceDeki_1_1ProjectSettings.html#aa3a74675706af66cae659f467f493e1d", null ],
+    [ "Deki::ProjectSettings::Load", "namespaceDeki_1_1ProjectSettings.html#afe0de3076b39d760eed2c6968ad6bc92", null ],
+    [ "Deki::ProjectSettings::LoadFromFile", "namespaceDeki_1_1ProjectSettings.html#a9b8fd73b7762fa6abb6f083aaa0a0c50", null ],
+    [ "Deki::ProjectSettings::ReadPackageSettingBool", "namespaceDeki_1_1ProjectSettings.html#a888af89782768d83693cf5c8fd3b8041", null ],
+    [ "Deki::ProjectSettings::ReadPackageSettingEnum", "namespaceDeki_1_1ProjectSettings.html#ad15785c1336fae8be4d93ec29e43cfaf", null ],
+    [ "Deki::ProjectSettings::ReadPackageSettingFloat", "namespaceDeki_1_1ProjectSettings.html#a176b5cfa6939b893dc28d08b305fbb0f", null ],
+    [ "Deki::ProjectSettings::ReadPackageSettingInt32", "namespaceDeki_1_1ProjectSettings.html#af0e60e7c6f701d39e142589bac712755", null ],
+    [ "Deki::ProjectSettings::Unload", "namespaceDeki_1_1ProjectSettings.html#ae1a9d6720f93186eb2fa7811820f1b0f", null ],
+    [ "Deki::ProjectSettings::Write", "namespaceDeki_1_1ProjectSettings.html#a5bf396f22a269a1a0b9f3940906c7c87", null ],
+    [ "Deki::ProjectSettings::kExportFilename", "namespaceDeki_1_1ProjectSettings.html#a16c29618660cc2ae6f0aae3a055c9c3f", null ],
+    [ "Deki::ProjectSettings::kFilename", "namespaceDeki_1_1ProjectSettings.html#a72ead5030e6136bbb1dbfb47bd518a50", null ],
+    [ "Deki::ProjectSettings::kFlagAssetsExternal", "namespaceDeki_1_1ProjectSettings.html#a687200d312f379d10f691f63d726cd48", null ],
+    [ "Deki::ProjectSettings::kMagic", "namespaceDeki_1_1ProjectSettings.html#aaebb0cbd826fd18e71744c878a0be4ef", null ],
+    [ "Deki::ProjectSettings::kMaxFileSize", "namespaceDeki_1_1ProjectSettings.html#a164d481ac003af90ac05f7e4d9b3467d", null ],
+    [ "Deki::ProjectSettings::kVersion", "namespaceDeki_1_1ProjectSettings.html#a01897366c074aa852f99e8c896b6c19d", null ]
+];
