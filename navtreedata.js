@@ -51,7 +51,8 @@ var NAVTREE =
       [ "Pins and buses", "section-packages.html#autotoc_md3", null ],
       [ "Sensors and storage", "section-packages.html#autotoc_md4", null ],
       [ "Networks and radio", "section-packages.html#autotoc_md5", null ],
-      [ "Other", "section-packages.html#autotoc_md6", null ]
+      [ "Codes", "section-packages.html#autotoc_md6", null ],
+      [ "Other", "section-packages.html#autotoc_md7", null ]
     ] ],
     [ "Reference", "section-reference.html", "section-reference" ],
     [ "Working on Deki", "section-working-on-deki.html", "section-working-on-deki" ],
@@ -120,21 +121,21 @@ var NAVTREEINDEX =
 "classDeki_1_1Component.html#a9e36ca6322236193d121968db72ed2b9",
 "classDeki_1_1FileImage.html#a3fcc21fdb5a1d47f0ee2006007b97548",
 "classDeki_1_1IInputSystem.html#a511251d6cc416b104da312a26eaafc2a",
-"classDeki_1_1Object.html#a70bbf06c8d9890e2b8e181e7c61605f9",
-"classDeki_1_1SceneFormat_1_1SceneMsgPackWriter.html#a92e17dfc9d8e46e9a46ef134547a6b80",
-"classDeki_1_1Vector.html#ad066aebe87f8c513fe3c1a5b71575855",
-"guide-performance.html#guide-performance-profiler",
-"namespaceDeki.html#ace9c0fee5b0c655878f4657ecdf1244dab9f5c797ebbf55adccdd8539a65a0241",
-"namespaceDekiEditor.html#aaf7c4d4a830420db63a30d992d937642a3c5e891bff07947cbae2fda89162df9f",
-"namespaceDeki_1_1Profiling.html#afb039534f43fbfe0f73c73decd8a321f",
-"structDekiEditor_1_1AssetTypeHandler.html#a693205cbda792688b3946ef77600801f",
-"structDekiEditor_1_1DeviceProfile.html#a68084d2b7cb5292f8335bfa366c1c39e",
-"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#ac2bde91b11f044b294e6241077d8e931",
-"structDekiEditor_1_1PlatformConfig.html#a5f25f9506fd0fbd9f4d314e0e4fdee39",
-"structDekiEditor_1_1TargetContentConflict.html#a722cb8e1b6b343da349a657ded15a4c0",
-"structDeki_1_1ComponentTypeInfo.html#ad5185bb00c4eedfee70cc1ab1677ee4b",
-"structDeki_1_1ProjectSettings_1_1RuntimeSettings.html",
-"structDeki_1_1Vector3.html#a9000e8fd093e4b38f5ae0df64aa17943"
+"classDeki_1_1Object.html#a5f83ebfb748dcf7c3740aa3c66b0e3b1",
+"classDeki_1_1SceneFormat_1_1SceneMsgPackParser.html#afbc44927e1b910c3058f4b281b4dbd2b",
+"classDeki_1_1Vector.html#aae23824858e79b36c9137fe6704a34f0",
+"guide-performance.html#guide-performance-frame-debugger",
+"namespaceDeki.html#ace9c0fee5b0c655878f4657ecdf1244d",
+"namespaceDekiEditor.html#aaf142e74798ea36d256150d58fa385a9",
+"namespaceDeki_1_1Math.html#ad3a95f2c391927e563d762364bf9e6b9",
+"structDekiEditor_1_1AssetTypeHandler.html#a265b64c335129b0d8179d2a52798b329",
+"structDekiEditor_1_1DeviceProfile.html#a356d3057724b8b9902336b8200d79f5c",
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#ab81ddb80bc0b3e5a07c13bdc249d55c1",
+"structDekiEditor_1_1PlatformConfig.html#a4e01d8756302a0e14536f165ab594d36",
+"structDekiEditor_1_1TargetCardInfo.html#ab3d10c74ecbfc5d0eb54419ac95bf089",
+"structDeki_1_1ComponentTypeInfo.html#a747bfb1e2ddf76acaf5795786fba0eb9",
+"structDeki_1_1ProjectSettings_1_1DisplaySettings.html#af5eb61cd48004dd76677600aa0765d17",
+"structDeki_1_1Vector3.html#a71cb1b01810166d3119f3e2d838f9309"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

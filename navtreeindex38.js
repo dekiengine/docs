@@ -1,5 +1,9 @@
 var NAVTREEINDEX38 =
 {
+"guide-performance.html#guide-performance-frame-debugger":[3,3],
+"guide-performance.html#guide-performance-from-a-script-or-an-ai-agent":[3,7],
+"guide-performance.html#guide-performance-memory-panel":[3,5],
+"guide-performance.html#guide-performance-on-a-device":[3,2],
 "guide-performance.html#guide-performance-profiler":[3,1],
 "guide-performance.html#guide-performance-render-profiler":[3,4],
 "guide-performance.html#guide-performance-settings":[3,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX38 =
 "namespaceDeki.html#ac03b5d23317a6338d5f51363919102d2":[7,0,0,126],
 "namespaceDeki.html#ac1a8930b53b509439baac5ea7b71948d":[7,0,0,78],
 "namespaceDeki.html#ac71f6a0a04342195f29156e09527c445":[7,0,0,123],
-"namespaceDeki.html#accd2015e657d1f51a8f90173ffaedd70":[7,0,0,119],
-"namespaceDeki.html#ace9c0fee5b0c655878f4657ecdf1244d":[7,0,0,84],
-"namespaceDeki.html#ace9c0fee5b0c655878f4657ecdf1244da59d87a4758a9d35fbaf6b204341bb399":[7,0,0,84,1],
-"namespaceDeki.html#ace9c0fee5b0c655878f4657ecdf1244da5bda814c4aedb126839228f1a3d92f09":[7,0,0,84,2],
-"namespaceDeki.html#ace9c0fee5b0c655878f4657ecdf1244da902b0d55fddef6f8d651fe1035b7d4bd":[7,0,0,84,3]
+"namespaceDeki.html#accd2015e657d1f51a8f90173ffaedd70":[7,0,0,119]
 };

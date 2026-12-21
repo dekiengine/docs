@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.70.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -201,11 +201,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a511251d6cc416b104da312a26eaafc2a" id="r_a511251d6cc416b104da312a26eaafc2a"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a511251d6cc416b104da312a26eaafc2a">DispatchKey</a> (uint32_t key, bool down)=0</td></tr>
 <tr class="memitem:a2f6398cef1855a7fc0c56cd16697dc3c" id="r_a2f6398cef1855a7fc0c56cd16697dc3c"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a2f6398cef1855a7fc0c56cd16697dc3c">DispatchPointer</a> (int32_t screenX, int32_t screenY, bool down, bool move, bool up)</td></tr>
 <tr class="memitem:aa4599393d5a32b05cdb5390269f3cf50" id="r_aa4599393d5a32b05cdb5390269f3cf50"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#aa4599393d5a32b05cdb5390269f3cf50">DispatchStick</a> (int stick, float x, float y)</td></tr>
+<tr class="memitem:ad745b65ba83ba6370910f1161f675caa" id="r_ad745b65ba83ba6370910f1161f675caa"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad745b65ba83ba6370910f1161f675caa">DispatchText</a> (const char *utf8, bool pasted)</td></tr>
 <tr class="memitem:a9ed8bab8032807b18ce89c49af184290" id="r_a9ed8bab8032807b18ce89c49af184290"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a9ed8bab8032807b18ce89c49af184290">Initialize</a> ()=0</td></tr>
 <tr class="memitem:ab76262f7854614c88e17aa8dfeecd106" id="r_ab76262f7854614c88e17aa8dfeecd106"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#ab76262f7854614c88e17aa8dfeecd106">IsInitialized</a> () const =0</td></tr>
 <tr class="memitem:aa7b53016883a1fa7f314d82e672d19c8" id="r_aa7b53016883a1fa7f314d82e672d19c8"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#aa7b53016883a1fa7f314d82e672d19c8">ShouldExit</a> () const =0</td></tr>
 <tr class="memitem:a213d67561d6b9622e2816c0a3be12636" id="r_a213d67561d6b9622e2816c0a3be12636"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a213d67561d6b9622e2816c0a3be12636">Shutdown</a> ()=0</td></tr>
 <tr class="memitem:a0b830b6c125a6d483b09b7a3baabe92f" id="r_a0b830b6c125a6d483b09b7a3baabe92f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a0b830b6c125a6d483b09b7a3baabe92f">Update</a> ()=0</td></tr>
+<tr class="memitem:afdb97dec94ebde615b71c265d9836daf" id="r_afdb97dec94ebde615b71c265d9836daf"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#afdb97dec94ebde615b71c265d9836daf">WantsText</a> () const</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The input system as the engine sees it, so it need not link to the implementation in the input package DLL. </p>
@@ -393,6 +395,35 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ad745b65ba83ba6370910f1161f675caa" name="ad745b65ba83ba6370910f1161f675caa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad745b65ba83ba6370910f1161f675caa">&#9670;&#160;</a></span>DispatchText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Deki::IInputSystem::DispatchText </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>utf8</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>pasted</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a9ed8bab8032807b18ce89c49af184290" name="a9ed8bab8032807b18ce89c49af184290"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9ed8bab8032807b18ce89c49af184290">&#9670;&#160;</a></span>Initialize()</h2>
 
@@ -512,6 +543,31 @@ Public Member Functions</h2></td></tr>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afdb97dec94ebde615b71c265d9836daf" name="afdb97dec94ebde615b71c265d9836daf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdb97dec94ebde615b71c265d9836daf">&#9670;&#160;</a></span>WantsText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Deki::IInputSystem::WantsText </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">

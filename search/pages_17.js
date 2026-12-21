@@ -20,7 +20,7 @@ var searchData=
   ['or_20an_20ai_20agent_17',['From a script or an AI agent',['../guide-performance.html#guide-performance-from-a-script-or-an-ai-agent',1,'']]],
   ['order_18',['4. Release, in this order',['../guide-releasing.html#guide-releasing-4-release-in-this-order',1,'']]],
   ['origin_3a_20edit_20update_20restore_19',['Origin: edit, update, restore',['../guide-platforms.html#guide-platforms-origin-edit-update-restore',1,'']]],
-  ['other_20',['Other',['../section-packages.html#autotoc_md6',1,'']]],
+  ['other_20',['Other',['../section-packages.html#autotoc_md7',1,'']]],
   ['other_20components_21',['Other components',['../guide-components.html#guide-components-other-components',1,'']]],
   ['other_20names_22',['The same ideas, other names',['../guide-coming-from-lvgl.html#guide-coming-from-lvgl-the-same-ideas-other-names',1,'']]],
   ['other_20packages_23',['Features that need other packages',['../guide-platforms.html#guide-platforms-features-that-need-other-packages',1,'']]],

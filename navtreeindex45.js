@@ -1,5 +1,14 @@
 var NAVTREEINDEX45 =
 {
+"structDekiEditor_1_1PlatformConfig.html#a4e01d8756302a0e14536f165ab594d36":[8,0,1,74,15],
+"structDekiEditor_1_1PlatformConfig.html#a4e4df648b142acfb5cd7be6dceb7aea8":[7,0,2,80,26],
+"structDekiEditor_1_1PlatformConfig.html#a4e4df648b142acfb5cd7be6dceb7aea8":[8,0,1,74,26],
+"structDekiEditor_1_1PlatformConfig.html#a56198b6787f23f05fa55c4fb047d68f7":[7,0,2,80,11],
+"structDekiEditor_1_1PlatformConfig.html#a56198b6787f23f05fa55c4fb047d68f7":[8,0,1,74,11],
+"structDekiEditor_1_1PlatformConfig.html#a5b5dd53af819126c932d24a61ea1071a":[7,0,2,80,23],
+"structDekiEditor_1_1PlatformConfig.html#a5b5dd53af819126c932d24a61ea1071a":[8,0,1,74,23],
+"structDekiEditor_1_1PlatformConfig.html#a5f0788d121f80e905c582f59b6ac31d3":[7,0,2,80,21],
+"structDekiEditor_1_1PlatformConfig.html#a5f0788d121f80e905c582f59b6ac31d3":[8,0,1,74,21],
 "structDekiEditor_1_1PlatformConfig.html#a5f25f9506fd0fbd9f4d314e0e4fdee39":[7,0,2,80,19],
 "structDekiEditor_1_1PlatformConfig.html#a5f25f9506fd0fbd9f4d314e0e4fdee39":[8,0,1,74,19],
 "structDekiEditor_1_1PlatformConfig.html#a6355eee263ca49bc6f3acd0e8be43b36":[7,0,2,80,24],
@@ -240,14 +249,5 @@ var NAVTREEINDEX45 =
 "structDekiEditor_1_1TargetCardInfo.html#a737a44a58067626b6b506ca72fa4ad35":[8,0,1,92,7],
 "structDekiEditor_1_1TargetCardInfo.html#a9085be847f5e8dae606b6fcb150b4d92":[7,0,2,98,6],
 "structDekiEditor_1_1TargetCardInfo.html#a9085be847f5e8dae606b6fcb150b4d92":[8,0,1,92,6],
-"structDekiEditor_1_1TargetCardInfo.html#ab3d10c74ecbfc5d0eb54419ac95bf089":[7,0,2,98,3],
-"structDekiEditor_1_1TargetCardInfo.html#ab3d10c74ecbfc5d0eb54419ac95bf089":[8,0,1,92,3],
-"structDekiEditor_1_1TargetCardInfo.html#acce859969f96266ea9f425a7a821a3cd":[7,0,2,98,5],
-"structDekiEditor_1_1TargetCardInfo.html#acce859969f96266ea9f425a7a821a3cd":[8,0,1,92,5],
-"structDekiEditor_1_1TargetCardInfo.html#aed109eddbb5e9d1150857a7ae0c4183a":[7,0,2,98,2],
-"structDekiEditor_1_1TargetCardInfo.html#aed109eddbb5e9d1150857a7ae0c4183a":[8,0,1,92,2],
-"structDekiEditor_1_1TargetContentConflict.html":[7,0,2,99],
-"structDekiEditor_1_1TargetContentConflict.html":[8,0,1,93],
-"structDekiEditor_1_1TargetContentConflict.html#a66e2a3a55e2378906bf862fec7f6a5c1":[7,0,2,99,3],
-"structDekiEditor_1_1TargetContentConflict.html#a66e2a3a55e2378906bf862fec7f6a5c1":[8,0,1,93,3]
+"structDekiEditor_1_1TargetCardInfo.html#ab3d10c74ecbfc5d0eb54419ac95bf089":[7,0,2,98,3]
 };

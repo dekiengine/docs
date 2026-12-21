@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.70.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -1744,7 +1744,7 @@ The farmer</h1>
 <div class="line">    camera.GetObject()-&gt;SetWorldPosition(me-&gt;GetWorldX(), me-&gt;GetWorldY());</div>
 <div class="line">}</div>
 <div class="ttc" id="aclassDeki_1_1Engine_html_a40915f4a293d3b18e9d4fc98b88f206b"><div class="ttname"><a href="classDeki_1_1Engine.html#a40915f4a293d3b18e9d4fc98b88f206b">Deki::Engine::GetInstance</a></div><div class="ttdeci">static Engine &amp; GetInstance()</div></div>
-<div class="ttc" id="aclassDeki_1_1Object_html_ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3"><div class="ttname"><a href="classDeki_1_1Object.html#ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3">Deki::Object::GetComponent</a></div><div class="ttdeci">T * GetComponent()</div><div class="ttdoc">The first component of type T or of a class directly derived from T.</div><div class="ttdef"><b>Definition</b> Object.h:379</div></div>
+<div class="ttc" id="aclassDeki_1_1Object_html_ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3"><div class="ttname"><a href="classDeki_1_1Object.html#ad1718d0cb3d8b8ca7fa6ada4f3a1b7b3">Deki::Object::GetComponent</a></div><div class="ttdeci">T * GetComponent()</div><div class="ttdoc">The first component of type T or of a class directly derived from T.</div><div class="ttdef"><b>Definition</b> Object.h:383</div></div>
 </div><!-- fragment --><p>Arrows and Space are the keyboard. A handheld's D-pad arrives as the arrows too, and its A button as Enter, so <span class="tt">Update</span> takes Enter as well as Space: see <a href="guide-input.html">Input</a>. She runs while B is held: the B key, or a handheld's B button, which arrives as Esc. A trackball, like the LilyGO T-Deck's, arrives as arrows pressed for a single frame at each step of the ball. <span class="tt">Steered</span> lets a press that short carry on for a moment, so rolling the ball is one walk and not a row of single steps. A key that is held stops when it is let go.</p>
 <p>A tap, a click or a touch lands on the <b>Tap Area</b>. <span class="tt">Start</span> adds a listener to its <span class="tt">onPointerDown</span>, which gets the spot in world meters, and <span class="tt">WalkTo</span> asks the farm for the way there. <span class="tt">Update</span> then walks straight to each point the farm hands out, through the gate or up the steps when that is the way, and uses the soil if the tap was on it. A tap on a fence or inside the house takes her as near as she can get.</p>
 <p>The farmer remembers how high she has climbed. Ground more than half a level higher or lower than her is refused, so the cliff stops her and only the steps take her up. Walked into the corner of something, she slips round it: when the way is clear up to half a square to one side, she glides that way, half a step forward and half to the side, instead of stopping. So a corner by a pixel does not catch her, and she slides straight along a slanted edge rather than zigzagging.</p>

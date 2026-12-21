@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.70.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -592,6 +592,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:afa2ee0286c60bcd4a733345af46a0989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reports to the sink; does nothing when none is installed.  <br /></td></tr>
 <tr class="memitem:a383b7bdae23fe03f110cc0f27d30d80b" id="r_a383b7bdae23fe03f110cc0f27d30d80b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b">BuildJobCount</a> ()</td></tr>
 <tr class="memdesc:a383b7bdae23fe03f110cc0f27d30d80b"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many compile jobs a build starting now should run: one per core, but no more than free memory holds, and at least one.  <br /></td></tr>
+<tr class="memitem:a0b1e3bd97e102ffca7d2c5c04a443c04" id="r_a0b1e3bd97e102ffca7d2c5c04a443c04"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0b1e3bd97e102ffca7d2c5c04a443c04">BuildJobsFor</a> (uint64_t availableMemory, uint64_t memoryPerJob, int cores)</td></tr>
+<tr class="memdesc:a0b1e3bd97e102ffca7d2c5c04a443c04"><td class="mdescLeft">&#160;</td><td class="mdescRight">The rule behind it: how many jobs of memoryPerJob bytes fit into the memory that is free, less what is kept for everything else.  <br /></td></tr>
 <tr class="memitem:a47c0a0ee2211584fe195adc8e4f6a5b6" id="r_a47c0a0ee2211584fe195adc8e4f6a5b6"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#a47c0a0ee2211584fe195adc8e4f6a5b6">BuildPriorityFlag</a> ()</td></tr>
 <tr class="memdesc:a47c0a0ee2211584fe195adc8e4f6a5b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows process creation flag for a build: below-normal priority, which the processes it starts inherit.  <br /></td></tr>
 <tr class="memitem:a29212f4a0a7761398e7a8d79189329d4" id="r_a29212f4a0a7761398e7a8d79189329d4"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a29212f4a0a7761398e7a8d79189329d4">BundledToolchainDir</a> ()</td></tr>
@@ -735,7 +737,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a4dd3953d577702c03f364b774a77bda9"><td class="mdescLeft">&#160;</td><td class="mdescRight">A platform as JSON text, in the one form SavePlatformToFile writes.  <br /></td></tr>
 <tr class="memitem:a462fb0492dc13176c92ee2295328e39a" id="r_a462fb0492dc13176c92ee2295328e39a"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a462fb0492dc13176c92ee2295328e39a">PlatformToJson</a> (const <a class="el" href="structDekiEditor_1_1PlatformConfig.html">PlatformConfig</a> &amp;config)</td></tr>
 <tr class="memitem:ab3f4b414ad1fc57d9d1e1899fd2590cc" id="r_ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab3f4b414ad1fc57d9d1e1899fd2590cc">PrepareBuildJobs</a> ()</td></tr>
-<tr class="memdesc:ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows: sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) to <a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a> for the processes this one starts next.  <br /></td></tr>
+<tr class="memdesc:ab3f4b414ad1fc57d9d1e1899fd2590cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows: sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) for the processes this one starts next: to <a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a>, and to the same with the smaller memory an ESP-IDF source takes.  <br /></td></tr>
 <tr class="memitem:af18534023fdadcb9ccefba86f67dc8af" id="r_af18534023fdadcb9ccefba86f67dc8af"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af18534023fdadcb9ccefba86f67dc8af">PrepareToolchainPath</a> ()</td></tr>
 <tr class="memdesc:af18534023fdadcb9ccefba86f67dc8af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows: puts <a class="el" href="#a2a9ff5b6807e82ffeb9cb0b77e730b34" title="Windows: the folder of the GNU toolchain projects are built with - the bundled toolchain&#39;s bin/,...">ToolchainBinDir()</a> at the front of this process's PATH unless it is on PATH already.  <br /></td></tr>
 <tr class="memitem:a6013ce82ec2c232030428377072f6e1a" id="r_a6013ce82ec2c232030428377072f6e1a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6013ce82ec2c232030428377072f6e1a">PreserveTargetRequirements</a> (const std::string &amp;scenePath, const nlohmann::json &amp;before)</td></tr>
@@ -906,7 +908,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:aa961893c51e42ffce16bfeb741a0f7eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks English text for translation where it is written, in a table of labels, without translating it: whatever shows it later passes it to <a class="el" href="#ab11cfb43b16d957e5c43123520cac074" title="english in the current language, or english itself when there is no translation.">Tr()</a>.  <br /></td></tr>
 <tr class="memitem:ad54788a5aca4084bc8ad50df803b3d62" id="r_ad54788a5aca4084bc8ad50df803b3d62"><td class="memItemLeft"><a class="el" href="structDekiEditor_1_1PlatformSyncResult.html">PlatformSyncResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad54788a5aca4084bc8ad50df803b3d62">UpdatePlatformFromPackage</a> (const std::string &amp;projectPath, const std::string &amp;platformId)</td></tr>
 <tr class="memitem:ae441528a88cea7dd263265c34150df25" id="r_ae441528a88cea7dd263265c34150df25"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ae441528a88cea7dd263265c34150df25">WithBuildJobs</a> (const std::string &amp;shellLine)</td></tr>
-<tr class="memdesc:ae441528a88cea7dd263265c34150df25"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shell line that runs with the job count of PrepareBuildJobs: <span class="tt">export CMAKE_BUILD_PARALLEL_LEVEL=&lt;n&gt; IDF_PY_BUILD_JOBS=&lt;n&gt;; &lt;line&gt;</span>, leaving out a variable the user set.  <br /></td></tr>
+<tr class="memdesc:ae441528a88cea7dd263265c34150df25"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shell line that runs with the job count of PrepareBuildJobs: <span class="tt">export CMAKE_BUILD_PARALLEL_LEVEL=&lt;n&gt; IDF_PY_BUILD_JOBS=&lt;m&gt;; &lt;line&gt;</span>, leaving out a variable the user set.  <br /></td></tr>
 <tr class="memitem:aef9a71605689871d2390a59b9d0178cb" id="r_aef9a71605689871d2390a59b9d0178cb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aef9a71605689871d2390a59b9d0178cb">WriteTextureTarget</a> (nlohmann::json &amp;tex, const std::string &amp;platformId, const <a class="el" href="structDekiEditor_1_1TextureTargetSettings.html">TextureTargetSettings</a> &amp;t)</td></tr>
 <tr class="memdesc:aef9a71605689871d2390a59b9d0178cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one target's values into <span class="tt">settings.texture</span>, always in the object form.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -2025,6 +2027,35 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>How many compile jobs a build starting now should run: one per core, but no more than free memory holds, and at least one. </p>
+
+</div>
+</div>
+<a id="a0b1e3bd97e102ffca7d2c5c04a443c04" name="a0b1e3bd97e102ffca7d2c5c04a443c04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b1e3bd97e102ffca7d2c5c04a443c04">&#9670;&#160;</a></span>BuildJobsFor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int DekiEditor::BuildJobsFor </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>availableMemory</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>memoryPerJob</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cores</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The rule behind it: how many jobs of memoryPerJob bytes fit into the memory that is free, less what is kept for everything else. </p>
+<p>0 bytes available means unknown, and then the cores alone decide. </p>
 
 </div>
 </div>
@@ -4023,7 +4054,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Windows: sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) to <a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a> for the processes this one starts next. </p>
+<p>Windows: sets CMAKE_BUILD_PARALLEL_LEVEL (cmake &ndash;build) and IDF_PY_BUILD_JOBS (idf.py) for the processes this one starts next: to <a class="el" href="#a383b7bdae23fe03f110cc0f27d30d80b" title="How many compile jobs a build starting now should run: one per core, but no more than free memory hol...">BuildJobCount()</a>, and to the same with the smaller memory an ESP-IDF source takes. </p>
 <p>A value the user set before the editor started is left alone.</p>
 <p>Does nothing elsewhere. There, setenv while another thread reads the environment can crash that thread (SDL_Init copies it at startup), so the count goes into the shell line instead: WithBuildJobs and AtBuildPriority. </p>
 
@@ -6647,7 +6678,7 @@ children" are different questions here, and pairing on the wrong one is an easy 
       </table>
 </div><div class="memdoc">
 
-<p>A shell line that runs with the job count of PrepareBuildJobs: <span class="tt">export CMAKE_BUILD_PARALLEL_LEVEL=&lt;n&gt; IDF_PY_BUILD_JOBS=&lt;n&gt;; &lt;line&gt;</span>, leaving out a variable the user set. </p>
+<p>A shell line that runs with the job count of PrepareBuildJobs: <span class="tt">export CMAKE_BUILD_PARALLEL_LEVEL=&lt;n&gt; IDF_PY_BUILD_JOBS=&lt;m&gt;; &lt;line&gt;</span>, leaving out a variable the user set. </p>
 <p>The line as it is on Windows. </p>
 
 </div>

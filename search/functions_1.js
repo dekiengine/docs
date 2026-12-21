@@ -33,11 +33,12 @@ var searchData=
   ['buildactivityfail_30',['BuildActivityFail',['../namespaceDekiEditor.html#ae44591c5c46a48f5fa9dc1f6329a4bae',1,'DekiEditor']]],
   ['buildactivitylog_31',['BuildActivityLog',['../namespaceDekiEditor.html#afa2ee0286c60bcd4a733345af46a0989',1,'DekiEditor']]],
   ['buildjobcount_32',['BuildJobCount',['../namespaceDekiEditor.html#a383b7bdae23fe03f110cc0f27d30d80b',1,'DekiEditor']]],
-  ['buildpath_33',['BuildPath',['../namespaceDeki_1_1Storage.html#af4f661f23375e1474951dbf9d75d72be',1,'Deki::Storage']]],
-  ['buildpriorityflag_34',['BuildPriorityFlag',['../namespaceDekiEditor.html#a47c0a0ee2211584fe195adc8e4f6a5b6',1,'DekiEditor']]],
-  ['buildsinanyfolder_35',['BuildsInAnyFolder',['../classDekiEditor_1_1ITargetBuilder.html#a7a087008467ce506b5d3723e06532c08',1,'DekiEditor::ITargetBuilder']]],
-  ['bullettext_36',['BulletText',['../classDekiEditor_1_1EditorUI.html#adfdc3fb9693bd0f0d724a24aeb77f6f5',1,'DekiEditor::EditorUI']]],
-  ['bundledtoolchaindir_37',['BundledToolchainDir',['../namespaceDekiEditor.html#a29212f4a0a7761398e7a8d79189329d4',1,'DekiEditor']]],
-  ['button_38',['Button',['../classDekiEditor_1_1EditorUI.html#a64edc85cd7b6fb4593d6eb6a19c64f71',1,'DekiEditor::EditorUI']]],
-  ['bytes_39',['Bytes',['../classDeki_1_1Buffer.html#af2481b64e87f4bd2ab7929def24e78fa',1,'Deki::Buffer']]]
+  ['buildjobsfor_33',['BuildJobsFor',['../namespaceDekiEditor.html#a0b1e3bd97e102ffca7d2c5c04a443c04',1,'DekiEditor']]],
+  ['buildpath_34',['BuildPath',['../namespaceDeki_1_1Storage.html#af4f661f23375e1474951dbf9d75d72be',1,'Deki::Storage']]],
+  ['buildpriorityflag_35',['BuildPriorityFlag',['../namespaceDekiEditor.html#a47c0a0ee2211584fe195adc8e4f6a5b6',1,'DekiEditor']]],
+  ['buildsinanyfolder_36',['BuildsInAnyFolder',['../classDekiEditor_1_1ITargetBuilder.html#a7a087008467ce506b5d3723e06532c08',1,'DekiEditor::ITargetBuilder']]],
+  ['bullettext_37',['BulletText',['../classDekiEditor_1_1EditorUI.html#adfdc3fb9693bd0f0d724a24aeb77f6f5',1,'DekiEditor::EditorUI']]],
+  ['bundledtoolchaindir_38',['BundledToolchainDir',['../namespaceDekiEditor.html#a29212f4a0a7761398e7a8d79189329d4',1,'DekiEditor']]],
+  ['button_39',['Button',['../classDekiEditor_1_1EditorUI.html#a64edc85cd7b6fb4593d6eb6a19c64f71',1,'DekiEditor::EditorUI']]],
+  ['bytes_40',['Bytes',['../classDeki_1_1Buffer.html#af2481b64e87f4bd2ab7929def24e78fa',1,'Deki::Buffer']]]
 ];

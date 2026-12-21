@@ -54,6 +54,7 @@ var NAVTREEINDEX1 =
 "section-packages.html#autotoc_md58":[4,4],
 "section-packages.html#autotoc_md59":[4,5],
 "section-packages.html#autotoc_md60":[4,6],
+"section-packages.html#autotoc_md61":[4,7],
 "section-reference.html":[5],
 "section-start-here.html":[0],
 "section-working-on-deki.html":[6],

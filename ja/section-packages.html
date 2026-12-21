@@ -99,7 +99,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.70.0</span>
    </div>
    <div id="projectbrief">ビジュアルエディターを備えた、2D と 3D のモジュール式 C++ エンジン</div>
   </td>
@@ -280,10 +280,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('section-packag
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-gps/ja/">deki-gps</a>  </td><td class="markdownTableBodyNone">GPS 周辺機器。どのトーカーの NMEA でも UART 経由で読み取り、受信機の通信速度を自分で見つけ、衛星数と高度を報告します。  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-imu/ja/">deki-imu</a>  </td><td class="markdownTableBodyNone">ハードウェア歩数計を備えた 6 軸 IMU（加速度センサー + ジャイロスコープ）。I²C で接続する LSM6DS3。  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-camera/ja/">deki-camera</a>  </td><td class="markdownTableBodyNone">カメラのインターフェース。オン、オフ、そして最新の画像。ドライバーはボードのプラットフォームパッケージが提供します。  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-rtc/ja/">deki-rtc</a>  </td><td class="markdownTableBodyNone">リアルタイムクロックの周辺機器（ペリフェラル）。シーンコンポーネントから現在時刻を読み書きでき、DS3231（I²C）用のバックエンドを備えます。  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-imu/ja/">deki-imu</a>  </td><td class="markdownTableBodyNone">ハードウェア歩数計を備えた 6 軸 IMU（加速度センサー + ジャイロスコープ）。I²C で接続する LSM6DS3。  </td></tr>
 <tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-rtc/ja/">deki-rtc</a>  </td><td class="markdownTableBodyNone">リアルタイムクロックの周辺機器（ペリフェラル）。シーンコンポーネントから現在時刻を読み書きでき、DS3231（I²C）用のバックエンドを備えます。  </td></tr>
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-sdcard/ja/">deki-sdcard</a>  </td><td class="markdownTableBodyNone">SD カード対応。カードをマウントし、アセットマネージャーが実行時にそこからストリーミングできるようにします。  </td></tr>
 </table>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md59"></a>
@@ -301,6 +303,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('section-packag
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-lora/ja/">deki-lora</a>  </td><td class="markdownTableBodyNone">LoRa 無線。パケットを送受信する Semtech SX1262 ドライバーで、デューティサイクル制限を組み込んでいます。  </td></tr>
 </table>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md60"></a>
+Codes</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">パッケージ  </th><th class="markdownTableHeadNone">概要  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-qr/ja/">deki-qr</a>  </td><td class="markdownTableBodyNone">QR コード。カメラなどの画像から読み取り、テキストから作成します。すべてのプラットフォームで動作します。  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md61"></a>
 その他</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">

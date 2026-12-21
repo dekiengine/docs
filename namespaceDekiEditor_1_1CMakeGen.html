@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.70.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -228,6 +228,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a060d99f9ed12b7a85ecee185181ceb04"><td class="mdescLeft">&#160;</td><td class="mdescRight">A name as CMake spells it after string(MAKE_C_IDENTIFIER): every character outside [A-Za-z0-9] becomes '<em>', and a leading digit gets a '</em>' in front.  <br /></td></tr>
 <tr class="memitem:a193db8ecb5c830094fd8889c943bd0ce" id="r_a193db8ecb5c830094fd8889c943bd0ce"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a193db8ecb5c830094fd8889c943bd0ce">EmitActivePackageSources</a> (std::ostream &amp;out, const std::vector&lt; PackageEntry &gt; &amp;allPackages, const std::set&lt; std::string &gt; &amp;activePackageIds, const std::vector&lt; std::string &gt; &amp;sourceExcludeRegexes={}, bool excludeGenerated=false)</td></tr>
 <tr class="memdesc:a193db8ecb5c830094fd8889c943bd0ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one GLOB_RECURSE per active package, leaving out editor/.  <br /></td></tr>
+<tr class="memitem:a2fecbd52449536125719ccf18fd6bd7c" id="r_a2fecbd52449536125719ccf18fd6bd7c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2fecbd52449536125719ccf18fd6bd7c">EmitCompilerCache</a> (std::ostream &amp;out, const std::string &amp;projectPath, bool codegenOnly=false)</td></tr>
+<tr class="memdesc:a2fecbd52449536125719ccf18fd6bd7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the compiler cache's setup (the engine's DekiCompilerCache.cmake): ccache next to the editor or on PATH serves sources compiled before, in any build folder of any project.  <br /></td></tr>
 <tr class="memitem:a2ac839bde82f8b3a9f40107cedf7354c" id="r_a2ac839bde82f8b3a9f40107cedf7354c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2ac839bde82f8b3a9f40107cedf7354c">EmitEngineCoreSourceCollection</a> (std::ostream &amp;out, const std::vector&lt; std::string &gt; &amp;extraExclusions={})</td></tr>
 <tr class="memdesc:a2ac839bde82f8b3a9f40107cedf7354c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the CMake that collects the engine core sources (GLOB_RECURSE plus the standard exclusions).  <br /></td></tr>
 <tr class="memitem:ac28626e0aa3f4c91fd6c3abac9bee1e2" id="r_ac28626e0aa3f4c91fd6c3abac9bee1e2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac28626e0aa3f4c91fd6c3abac9bee1e2">EmitGeneratedFileSources</a> (std::ostream &amp;out, const std::string &amp;enginePath, const std::vector&lt; PackageEntry &gt; &amp;allPackages, const std::set&lt; std::string &gt; &amp;activePackageIds)</td></tr>
@@ -238,6 +240,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab7ee120d93c2eda07cc5a1102604b627"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the target_compile_definitions block.  <br /></td></tr>
 <tr class="memitem:add93f4ad4a7558801cdd2970e1fc04eb" id="r_add93f4ad4a7558801cdd2970e1fc04eb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#add93f4ad4a7558801cdd2970e1fc04eb">EmitProjectSourceCollection</a> (std::ostream &amp;out, const std::string &amp;relPath=&quot;${DEKI_PROJECT_PATH}/src&quot;, bool excludePluginExports=false)</td></tr>
 <tr class="memdesc:add93f4ad4a7558801cdd2970e1fc04eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the CMake that collects the project's own sources from src/.  <br /></td></tr>
+<tr class="memitem:a623d7e8a5d2cb4f64dc36088886a2111" id="r_a623d7e8a5d2cb4f64dc36088886a2111"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a623d7e8a5d2cb4f64dc36088886a2111">EmitStandardLibraryPch</a> (std::ostream &amp;out, const std::vector&lt; std::string &gt; &amp;targets)</td></tr>
+<tr class="memdesc:a623d7e8a5d2cb4f64dc36088886a2111"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a precompiled header of the standard library headers most sources include, for each target's C++ sources.  <br /></td></tr>
 <tr class="memitem:ad925751e83ad261d0bf17478ad1dc375" id="r_ad925751e83ad261d0bf17478ad1dc375"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ad925751e83ad261d0bf17478ad1dc375">EscapeCMakeString</a> (const std::string &amp;s)</td></tr>
 <tr class="memdesc:ad925751e83ad261d0bf17478ad1dc375"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">s</span> escaped to sit between double quotes in generated CMake: backslashes, quotes, <span class="tt">$</span> and <span class="tt">;</span> escaped so it stays one literal argument.  <br /></td></tr>
 <tr class="memitem:a6343fba5f78b06bdcf572225308fe9e4" id="r_a6343fba5f78b06bdcf572225308fe9e4"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a6343fba5f78b06bdcf572225308fe9e4">EscapeCppString</a> (const std::string &amp;s)</td></tr>
@@ -250,6 +254,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a50ce38d53baba8934503a82582afb9a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates a package_init.cpp that calls each package's RegisterComponents() and registers project components with ComponentFactory, for embedded builds.  <br /></td></tr>
 <tr class="memitem:a5da71b32db273daf61f2e9392ed31481" id="r_a5da71b32db273daf61f2e9392ed31481"><td class="memItemLeft">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5da71b32db273daf61f2e9392ed31481">MissingCapabilities</a> (const PackageEntry &amp;pkg, const std::set&lt; std::string &gt; &amp;platformCapabilities)</td></tr>
 <tr class="memdesc:a5da71b32db273daf61f2e9392ed31481"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <span class="tt">pkg</span> needs that <span class="tt">platformCapabilities</span> does not offer.  <br /></td></tr>
+<tr class="memitem:a2885d519deb4cffcccd1afba108fe8aa" id="r_a2885d519deb4cffcccd1afba108fe8aa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2885d519deb4cffcccd1afba108fe8aa">NamesTheBuildTime</a> (const std::string &amp;projectPath)</td></tr>
+<tr class="memdesc:a2885d519deb4cffcccd1afba108fe8aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">True when a source or header of the project's src/ or packages/ asks the compiler for the date or time (<b>DATE</b>, <b>TIME</b>, <b>TIMESTAMP</b>).  <br /></td></tr>
 <tr class="memitem:ab58f7b9a98c6ead0aca489306a4ea9f6" id="r_ab58f7b9a98c6ead0aca489306a4ea9f6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab58f7b9a98c6ead0aca489306a4ea9f6">PackageSupportsPlatform</a> (const PackageEntry &amp;pkg, const std::set&lt; std::string &gt; &amp;platformCapabilities)</td></tr>
 <tr class="memdesc:ab58f7b9a98c6ead0aca489306a4ea9f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">True when MissingCapabilities is empty.  <br /></td></tr>
 <tr class="memitem:af57732e2f05def1f8975a510500466b0" id="r_af57732e2f05def1f8975a510500466b0"><td class="memItemLeft">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af57732e2f05def1f8975a510500466b0">ReadProjectTags</a> (const std::string &amp;projectPath)</td></tr>
@@ -463,6 +469,35 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a2fecbd52449536125719ccf18fd6bd7c" name="a2fecbd52449536125719ccf18fd6bd7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fecbd52449536125719ccf18fd6bd7c">&#9670;&#160;</a></span>EmitCompilerCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DekiEditor::CMakeGen::EmitCompilerCache </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>projectPath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>codegenOnly</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Writes the compiler cache's setup (the engine's DekiCompilerCache.cmake): ccache next to the editor or on PATH serves sources compiled before, in any build folder of any project. </p>
+<p>Needs DEKI_PROJECT_ROOT and DEKI_ENGINE_PATH set, and must come before the first target. codegenOnly keeps it to the reflection generator, for a build whose own sources must not go through it. </p>
+
+</div>
+</div>
 <a id="a2ac839bde82f8b3a9f40107cedf7354c" name="a2ac839bde82f8b3a9f40107cedf7354c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2ac839bde82f8b3a9f40107cedf7354c">&#9670;&#160;</a></span>EmitEngineCoreSourceCollection()</h2>
 
@@ -615,6 +650,30 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Writes the CMake that collects the project's own sources from src/. </p>
+
+</div>
+</div>
+<a id="a623d7e8a5d2cb4f64dc36088886a2111" name="a623d7e8a5d2cb4f64dc36088886a2111"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a623d7e8a5d2cb4f64dc36088886a2111">&#9670;&#160;</a></span>EmitStandardLibraryPch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DekiEditor::CMakeGen::EmitStandardLibraryPch </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>targets</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Writes a precompiled header of the standard library headers most sources include, for each target's C++ sources. </p>
+<p>Reading those headers is most of what an ordinary source costs to compile. The project's and the engine's own headers stay out: editing one would compile every source again. </p>
 
 </div>
 </div>
@@ -791,6 +850,26 @@ Functions</h2></td></tr>
 
 <p>What <span class="tt">pkg</span> needs that <span class="tt">platformCapabilities</span> does not offer. </p>
 <p>Empty means it can build there. A package that requires nothing builds anywhere, and so does any package when the capability set is empty (no target in hand). </p>
+
+</div>
+</div>
+<a id="a2885d519deb4cffcccd1afba108fe8aa" name="a2885d519deb4cffcccd1afba108fe8aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2885d519deb4cffcccd1afba108fe8aa">&#9670;&#160;</a></span>NamesTheBuildTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DekiEditor::CMakeGen::NamesTheBuildTime </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>projectPath</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>True when a source or header of the project's src/ or packages/ asks the compiler for the date or time (<b>DATE</b>, <b>TIME</b>, <b>TIMESTAMP</b>). </p>
+<p>Their editor/ and tests/ folders are left out: they are not part of a build. </p>
 
 </div>
 </div>

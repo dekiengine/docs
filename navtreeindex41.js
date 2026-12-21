@@ -1,5 +1,13 @@
 var NAVTREEINDEX41 =
 {
+"namespaceDeki_1_1Math.html#ad3a95f2c391927e563d762364bf9e6b9":[7,0,0,2,6],
+"namespaceDeki_1_1Math.html#af23e654fa439af666ef7ae5f278a2e0b":[7,0,0,2,2],
+"namespaceDeki_1_1Math.html#afd43af21462594ff66ece182437f0c18":[7,0,0,2,8],
+"namespaceDeki_1_1Profiling.html":[7,0,0,3],
+"namespaceDeki_1_1Profiling.html#a301fc79518fbc27ed7d676277ecd9978":[7,0,0,3,5],
+"namespaceDeki_1_1Profiling.html#a65038dbc05c30ff552756ae11c2b7519":[7,0,0,3,4],
+"namespaceDeki_1_1Profiling.html#a8ada641483ab225791782b86febe58af":[7,0,0,3,2],
+"namespaceDeki_1_1Profiling.html#aaa13298f129779e53a4923a741094909":[7,0,0,3,1],
 "namespaceDeki_1_1Profiling.html#afb039534f43fbfe0f73c73decd8a321f":[7,0,0,3,3],
 "namespaceDeki_1_1ProjectSettings.html":[7,0,0,4],
 "namespaceDeki_1_1ProjectSettings.html#a01897366c074aa852f99e8c896b6c19d":[7,0,0,4,23],
@@ -135,6 +143,7 @@ var NAVTREEINDEX41 =
 "section-packages.html#autotoc_md4":[4,4],
 "section-packages.html#autotoc_md5":[4,5],
 "section-packages.html#autotoc_md6":[4,6],
+"section-packages.html#autotoc_md7":[4,7],
 "section-reference.html":[5],
 "section-start-here.html":[0],
 "section-working-on-deki.html":[6],
@@ -240,14 +249,5 @@ var NAVTREEINDEX41 =
 "structDekiEditor_1_1AssetTypeHandler.html":[8,0,1,16],
 "structDekiEditor_1_1AssetTypeHandler.html#a105ab8d35edbee83c8803d4fa0c008a6":[7,0,2,22,1],
 "structDekiEditor_1_1AssetTypeHandler.html#a105ab8d35edbee83c8803d4fa0c008a6":[8,0,1,16,1],
-"structDekiEditor_1_1AssetTypeHandler.html#a265b64c335129b0d8179d2a52798b329":[7,0,2,22,8],
-"structDekiEditor_1_1AssetTypeHandler.html#a265b64c335129b0d8179d2a52798b329":[8,0,1,16,8],
-"structDekiEditor_1_1AssetTypeHandler.html#a32494276eb4c0898f29b2d55cdd031c9":[7,0,2,22,3],
-"structDekiEditor_1_1AssetTypeHandler.html#a32494276eb4c0898f29b2d55cdd031c9":[8,0,1,16,3],
-"structDekiEditor_1_1AssetTypeHandler.html#a34280f6732b01d1bf74474674e3cd2d9":[7,0,2,22,2],
-"structDekiEditor_1_1AssetTypeHandler.html#a34280f6732b01d1bf74474674e3cd2d9":[8,0,1,16,2],
-"structDekiEditor_1_1AssetTypeHandler.html#a3ce6e0bfd38a57f65699d3d567583609":[7,0,2,22,6],
-"structDekiEditor_1_1AssetTypeHandler.html#a3ce6e0bfd38a57f65699d3d567583609":[8,0,1,16,6],
-"structDekiEditor_1_1AssetTypeHandler.html#a65b77bd8f2b8a4034d945ad6029ed7f5":[7,0,2,22,0],
-"structDekiEditor_1_1AssetTypeHandler.html#a65b77bd8f2b8a4034d945ad6029ed7f5":[8,0,1,16,0]
+"structDekiEditor_1_1AssetTypeHandler.html#a265b64c335129b0d8179d2a52798b329":[7,0,2,22,8]
 };

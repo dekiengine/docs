@@ -99,7 +99,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.70.0</span>
    </div>
    <div id="projectbrief">带可视化编辑器的模块化 C++ 引擎，支持 2D 和 3D</div>
   </td>
@@ -280,10 +280,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('section-packag
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-gps/zh/">deki-gps</a>  </td><td class="markdownTableBodyNone">GPS 外设。通过 UART 读取任意发送端（talker）的 NMEA，自行找出接收器的通信速率，并报告卫星和海拔。  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-imu/zh/">deki-imu</a>  </td><td class="markdownTableBodyNone">6 轴 IMU（加速度计 + 陀螺仪），带硬件计步器。通过 I²C 连接 LSM6DS3。  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-camera/zh/">deki-camera</a>  </td><td class="markdownTableBodyNone">摄像头接口：开启、关闭和最新画面。驱动由开发板的平台包提供。  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-rtc/zh/">deki-rtc</a>  </td><td class="markdownTableBodyNone">实时时钟外设。通过场景组件读写实际时间，后端为 DS3231（I²C）。  </td></tr>
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-imu/zh/">deki-imu</a>  </td><td class="markdownTableBodyNone">6 轴 IMU（加速度计 + 陀螺仪），带硬件计步器。通过 I²C 连接 LSM6DS3。  </td></tr>
 <tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-rtc/zh/">deki-rtc</a>  </td><td class="markdownTableBodyNone">实时时钟外设。通过场景组件读写实际时间，后端为 DS3231（I²C）。  </td></tr>
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-sdcard/zh/">deki-sdcard</a>  </td><td class="markdownTableBodyNone">SD 卡支持。挂载 SD 卡，让资源管理器在运行时从中流式读取。  </td></tr>
 </table>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md59"></a>
@@ -301,6 +303,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('section-packag
 <td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-lora/zh/">deki-lora</a>  </td><td class="markdownTableBodyNone">LoRa 射频。Semtech SX1262 驱动，收发数据包，内置占空比限制。  </td></tr>
 </table>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md60"></a>
+Codes</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">包  </th><th class="markdownTableHeadNone">简介  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a href="https://dekiengine.github.io/deki-qr/zh/">deki-qr</a>  </td><td class="markdownTableBodyNone">QR 码：从摄像头等来源的画面中读取，并由文本生成。可在所有平台上运行。  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md61"></a>
 其他</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">

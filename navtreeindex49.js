@@ -1,5 +1,14 @@
 var NAVTREEINDEX49 =
 {
+"structDeki_1_1Vector3.html#a71cb1b01810166d3119f3e2d838f9309":[8,0,0,70,27],
+"structDeki_1_1Vector3.html#a722c924b569446fd66c9f1f0311c3bb5":[7,0,0,74,34],
+"structDeki_1_1Vector3.html#a722c924b569446fd66c9f1f0311c3bb5":[8,0,0,70,34],
+"structDeki_1_1Vector3.html#a7aaaba68bfc94021da252bedfcf2f032":[7,0,0,74,28],
+"structDeki_1_1Vector3.html#a7aaaba68bfc94021da252bedfcf2f032":[8,0,0,70,28],
+"structDeki_1_1Vector3.html#a7c4ee9d2818a919f512a7d1e488e366a":[7,0,0,74,5],
+"structDeki_1_1Vector3.html#a7c4ee9d2818a919f512a7d1e488e366a":[8,0,0,70,5],
+"structDeki_1_1Vector3.html#a8e6a778ce6a5e08d8b36e6d6e699595f":[7,0,0,74,8],
+"structDeki_1_1Vector3.html#a8e6a778ce6a5e08d8b36e6d6e699595f":[8,0,0,70,8],
 "structDeki_1_1Vector3.html#a9000e8fd093e4b38f5ae0df64aa17943":[7,0,0,74,20],
 "structDeki_1_1Vector3.html#a9000e8fd093e4b38f5ae0df64aa17943":[8,0,0,70,20],
 "structDeki_1_1Vector3.html#a934508304534bac1dd377b4c7fc357f4":[7,0,0,74,7],

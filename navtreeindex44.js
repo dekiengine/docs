@@ -1,5 +1,14 @@
 var NAVTREEINDEX44 =
 {
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#ab81ddb80bc0b3e5a07c13bdc249d55c1":[8,0,1,53,6,16],
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#ab8e60bdbfc80bf8e2a8d2e13ab16b88f":[7,0,2,59,6,12],
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#ab8e60bdbfc80bf8e2a8d2e13ab16b88f":[8,0,1,53,6,12],
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#abbafd1ae3b038432f7dbf74a0de2bf4c":[7,0,2,59,6,38],
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#abbafd1ae3b038432f7dbf74a0de2bf4c":[8,0,1,53,6,38],
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#abda6a7fb3f99aab08bebfae41a8f165f":[7,0,2,59,6,23],
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#abda6a7fb3f99aab08bebfae41a8f165f":[8,0,1,53,6,23],
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#abea617267502574c1bf9e611ec39185b":[7,0,2,59,6,18],
+"structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#abea617267502574c1bf9e611ec39185b":[8,0,1,53,6,18],
 "structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#ac2bde91b11f044b294e6241077d8e931":[7,0,2,59,6,46],
 "structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#ac2bde91b11f044b294e6241077d8e931":[8,0,1,53,6,46],
 "structDekiEditor_1_1EditorUI_1_1WidgetBackend.html#ac728b2bc709037bab48904a7b1662576":[7,0,2,59,6,51],
@@ -240,14 +249,5 @@ var NAVTREEINDEX44 =
 "structDekiEditor_1_1PlatformConfig.html#a3ee77a637cd3fcb15885b0988555682c":[8,0,1,74,9],
 "structDekiEditor_1_1PlatformConfig.html#a47617b2f08ff97be87f5371592f8efe2":[7,0,2,80,12],
 "structDekiEditor_1_1PlatformConfig.html#a47617b2f08ff97be87f5371592f8efe2":[8,0,1,74,12],
-"structDekiEditor_1_1PlatformConfig.html#a4e01d8756302a0e14536f165ab594d36":[7,0,2,80,15],
-"structDekiEditor_1_1PlatformConfig.html#a4e01d8756302a0e14536f165ab594d36":[8,0,1,74,15],
-"structDekiEditor_1_1PlatformConfig.html#a4e4df648b142acfb5cd7be6dceb7aea8":[7,0,2,80,26],
-"structDekiEditor_1_1PlatformConfig.html#a4e4df648b142acfb5cd7be6dceb7aea8":[8,0,1,74,26],
-"structDekiEditor_1_1PlatformConfig.html#a56198b6787f23f05fa55c4fb047d68f7":[7,0,2,80,11],
-"structDekiEditor_1_1PlatformConfig.html#a56198b6787f23f05fa55c4fb047d68f7":[8,0,1,74,11],
-"structDekiEditor_1_1PlatformConfig.html#a5b5dd53af819126c932d24a61ea1071a":[7,0,2,80,23],
-"structDekiEditor_1_1PlatformConfig.html#a5b5dd53af819126c932d24a61ea1071a":[8,0,1,74,23],
-"structDekiEditor_1_1PlatformConfig.html#a5f0788d121f80e905c582f59b6ac31d3":[7,0,2,80,21],
-"structDekiEditor_1_1PlatformConfig.html#a5f0788d121f80e905c582f59b6ac31d3":[8,0,1,74,21]
+"structDekiEditor_1_1PlatformConfig.html#a4e01d8756302a0e14536f165ab594d36":[7,0,2,80,15]
 };

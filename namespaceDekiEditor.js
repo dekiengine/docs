@@ -301,6 +301,7 @@ var namespaceDekiEditor =
     [ "BuildActivityFail", "namespaceDekiEditor.html#ae44591c5c46a48f5fa9dc1f6329a4bae", null ],
     [ "BuildActivityLog", "namespaceDekiEditor.html#afa2ee0286c60bcd4a733345af46a0989", null ],
     [ "BuildJobCount", "namespaceDekiEditor.html#a383b7bdae23fe03f110cc0f27d30d80b", null ],
+    [ "BuildJobsFor", "namespaceDekiEditor.html#a0b1e3bd97e102ffca7d2c5c04a443c04", null ],
     [ "BuildPriorityFlag", "namespaceDekiEditor.html#a47c0a0ee2211584fe195adc8e4f6a5b6", null ],
     [ "BundledToolchainDir", "namespaceDekiEditor.html#a29212f4a0a7761398e7a8d79189329d4", null ],
     [ "ClearRegisteredWindows", "namespaceDekiEditor.html#ab92d2167c1fa26910c17006bbdaac50b", null ],

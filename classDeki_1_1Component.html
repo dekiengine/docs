@@ -98,7 +98,7 @@ window.addEventListener('load', function () {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Deki<span id="projectnumber">&#160;0.60.1</span>
+   <div id="projectname">Deki<span id="projectnumber">&#160;0.70.0</span>
    </div>
    <div id="projectbrief">Modular C++ engine with a visual editor, for 2D and 3D</div>
   </td>
@@ -818,6 +818,7 @@ Protected Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>True when <a class="el" href="#aa838a4adb5eca6dd0b2dcabb6bba01a1" title="Engine-driven per-frame work (physics, animation, ...), separate from the script-facing Update(): it ...">RuntimeUpdate()</a> should be called each frame. </p>
+<p>Asked when the scene's objects or components change, not every frame: a component with work only at times answers true, and returns early at others. </p>
 
 </div>
 </div>

@@ -99,7 +99,7 @@ var searchData=
   ['ortho_96',['Ortho',['../structDeki_1_1Mat4.html#a1305de0ebedbdc58c85227e8c482d854',1,'Deki::Mat4']]],
   ['orthographic_97',['Orthographic',['../namespaceDeki.html#aa4a9a8c9f8aa8578ec1cac2acc9ef603a03424250432f2aa71de95579d2c0eaeb',1,'Deki']]],
   ['orthopixelspermeter_98',['OrthoPixelsPerMeter',['../namespaceDeki.html#ad8c6a44e999b023bdd129cca800250d6',1,'Deki']]],
-  ['other_99',['Other',['../section-packages.html#autotoc_md6',1,'']]],
+  ['other_99',['Other',['../section-packages.html#autotoc_md7',1,'']]],
   ['other_20components_100',['Other components',['../guide-components.html#guide-components-other-components',1,'']]],
   ['other_20names_101',['The same ideas, other names',['../guide-coming-from-lvgl.html#guide-coming-from-lvgl-the-same-ideas-other-names',1,'']]],
   ['other_20packages_102',['Features that need other packages',['../guide-platforms.html#guide-platforms-features-that-need-other-packages',1,'']]],

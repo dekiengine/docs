@@ -42,7 +42,8 @@ var NAVTREE =
       [ "핀과 버스", "section-packages.html#autotoc_md58", null ],
       [ "센서와 저장소", "section-packages.html#autotoc_md59", null ],
       [ "네트워크와 무선", "section-packages.html#autotoc_md60", null ],
-      [ "기타", "section-packages.html#autotoc_md61", null ]
+      [ "Codes", "section-packages.html#autotoc_md61", null ],
+      [ "기타", "section-packages.html#autotoc_md62", null ]
     ] ],
     [ "참조", "section-reference.html", "section-reference" ],
     [ "Deki 개발", "section-working-on-deki.html", "section-working-on-deki" ]
